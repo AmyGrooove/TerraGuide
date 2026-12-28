@@ -216,6 +216,7 @@ def variants():
    links=[]
    for j,n in enumerate(choices[k][c]):
     gear={**provisions(c,i,n,row),'armor':suits_for(c,i,k,n),**accessories_for(c,i,k,n)}
+    if c!=3:gear['support'][0]['items'].append(weapons(3,i,k)[0]['items'][0])
     if not j:b.update(gear)
     links.append({g:opts for g,opts in gear.items() if opts!=b[g]})
    if any(links):db['linked'][role][k]=links
