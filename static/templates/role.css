@@ -39,6 +39,7 @@ input[type=checkbox]{width:17px;height:17px;flex:none;accent-color:var(--mint);m
 .rail input[type=search]{width:100%;font-size:14px}.stage{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1px;padding:17px 9px 6px;font-weight:700}
 .step{display:flex;align-items:center;gap:3px;padding:0 8px;border-radius:8px}.step.active{background:#1b3937}.step.active button{color:var(--mint)}
 .step button{text-align:left;justify-content:flex-start;background:none;border:0;flex:1;font-size:13px;padding:8px 5px}.step button:hover{color:var(--mint)}.step img{width:26px;height:26px}
+.step .skipped{margin-left:auto;flex:none;width:18px;line-height:18px;text-align:center;border-radius:50%;background:var(--gold);color:var(--bg);font-weight:800}
 .step input:checked+button{color:#92adab;font-weight:400}.step input:checked+button img{opacity:.6}
 .bosshead{padding:14px 0;gap:13px}.bosshead img{width:46px;height:46px}.bosshead h2{font-size:24px}.detail{min-width:0}
 .route .kit{grid-template-columns:1fr;gap:15px}.route .kithead{margin-top:8px}.route .left{gap:15px}

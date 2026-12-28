@@ -64,10 +64,3 @@ function recipe(id='EternitySoul'){
  <div class="craftgraph">${node(id,1,[id])}</div>
  <p class="muted">С третьего уровня можно отмечать составные предметы вместе со всеми вложенными компонентами. Если все компоненты собраны, галочка ставится автоматически. Запас общий для всех веток, материалы не списываются.</p>`
 }
-let boostsOpen=false
-function collection(){
- const head=`<div class="section-head"><h1>Собрано</h1><small>${C[role].name}</small></div>
- <div class="switches collecttabs"><button class="${boostsOpen?'':'on'}" aria-pressed="${!boostsOpen}" onclick="boostsOpen=false;render(true)">Душа вечности</button>
- <button data-tab="boost" class="${boostsOpen?'on':''}" aria-pressed="${boostsOpen}" onclick="boostsOpen=true;render(true)">Усиления <small id="boostcount">${boostCount()}</small></button></div>`
- return head+(boostsOpen?boost():recipe())
-}

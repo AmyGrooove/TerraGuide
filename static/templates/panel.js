@@ -12,8 +12,7 @@ const external=(href,t,body)=>`<a href="${esc(href)}" title="Вики · ${esc(t
 const wiki=x=>external(x.url,x.ru)
 const prefix='terraguide:'+db.pack+':',roleKey=prefix+'activeClass',memory=new Map()
 const tabs={home:['Дашборд','home'],route:['Маршрут','map'],book:['Справочник','book']}
-if(db.template)tabs.boost=['Усиления','spark']
-else tabs.collection=['Собрано','box']
+tabs.boost=['Усиления','spark']
 const groups={support:['Вспомогательные предметы','box'],weapon:['Оружие','sword'],armor:['Броня','shield'],accessories:['Аксессуары','gem'],summon:['Призыв','spark']}
 const slotKeys=Array.from({length:8},(_,i)=>'slot'+(i+1))
 let role=keys(C)[0],page='home',lastPage='home',selected='',query='',state
@@ -95,7 +94,8 @@ function resetProgress(){
  state=fresh();save();$('savebox').close();selected=now();tab('home')
 }
 const killed=k=>state.kills.includes(k)
-function now(){return O[1+O.reduce((m,k,i)=>killed(k)?i:m,-1)]}
+const lastVictory=()=>O.reduce((m,k,i)=>killed(k)?i:m,-1)
+function now(){return O[lastVictory()+1]}
 function tab(p){
  if(p==='classes'){if(page==='classes')p=lastPage;else lastPage=page}
  if(p==='route'&&page!=='route'&&page!=='classes'){selected=now()||O.at(-1);query=''}
@@ -210,10 +210,11 @@ function home(){
  <div class="actions"><button class="primary"  onclick="mark('${k}',true)">${icon('check')}Отметить победу</button><button onclick="tab('route')">Маршрут ${icon('right')}</button></div></div></section>${kit(k)}`
 }
 function bossList(){
+ const skipped=new Set(O.slice(0,Math.max(0,lastVictory())).filter(k=>!killed(k)))
  let stage='',q=query.toLowerCase().trim()
  return map(O.filter(k=>(B[k].ru+' '+B[k].en).toLowerCase().includes(q)),k=>{
   const b=B[k],newStage=stage!==b.stage;stage=b.stage
-  return `${newStage?'<div class="stage">'+esc(db.stages[stage].name)+'</div>':''}<div class="step ${selected===k?'active':''}"><input type="checkbox" id="kill-${k}" title="Победа · ${esc(b.ru)}" aria-label="Победа · ${esc(b.ru)}" ${killed(k)?'checked':''} onchange="mark('${k}',this.checked)"><button data-boss="${k}" onclick="selected='${k}';render();document.querySelector('.detail').scrollTop=0">${art(b.icon)}${esc(b.ru)}</button></div>`
+  return `${newStage?'<div class="stage">'+esc(db.stages[stage].name)+'</div>':''}<div class="step ${selected===k?'active':''}"><input type="checkbox" id="kill-${k}" title="Победа · ${esc(b.ru)}" aria-label="Победа · ${esc(b.ru)}" ${killed(k)?'checked':''} onchange="mark('${k}',this.checked)"><button data-boss="${k}" onclick="selected='${k}';render();document.querySelector('.detail').scrollTop=0">${art(b.icon)}${esc(b.ru)}${skipped.has(k)?'<span class="skipped" role="img" aria-label="Пропущен" title="Пропущен">!</span>':''}</button></div>`
  })||'<p class="empty muted">Ничего не найдено</p>'
 }
 function route(){
@@ -224,7 +225,7 @@ function route(){
 }
 const boostCount=()=>keys(U).filter(k=>state.used[k]===U[k].cap).length+' / '+keys(U).length
 function boost(){
- return `${db.template?'<div class="section-head"><h1>Усиления</h1><small id="boostcount">'+boostCount()+'</small></div>':''}
+ return `<div class="section-head"><h1>Усиления</h1><small id="boostcount">${boostCount()}</small></div>
  <div class="boostgrid">${map([['Накопительные',keys(U).filter(k=>U[k].cap>1)],['Fargo’s и Split',keys(U).filter(k=>U[k].cap===1&&I[k].mod!=='Terraria')],['Terraria',keys(U).filter(k=>U[k].cap===1&&I[k].mod==='Terraria')]],([name,ids])=>`<section class="panel boosts"><div class="panelhead split"><h2>${name}</h2><small>${ids.length}</small></div>${map(ids,id=>{
  const {cap}=U[id]
  const a=I[id],n=state.used[id]||0
@@ -256,7 +257,7 @@ function book(){
 function render(top=false){
  const pos=$('rail')?.scrollTop||0,y=$('view').scrollTop,d=document.querySelector('.detail')?.scrollTop||0,focus=document.activeElement?.id
  $('bar').innerHTML=header()
- $('view').innerHTML=({home,route,classes,book,boost,collection})[page]()
+ $('view').innerHTML=({home,route,classes,book,boost})[page]()
  if(document.querySelector('.boostgrid'))for(const [id,u] of entries(U))$('check-'+id).indeterminate=state.used[id]>0&&state.used[id]<u.cap
  if(page==='route'){
   const r=$('rail'),active=r.querySelector('.active')
