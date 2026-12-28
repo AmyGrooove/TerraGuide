@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html class=" responsive DesktopUI" lang="en"  >
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+			<meta name="viewport" content="width=device-width,initial-scale=1">
+		<meta name="theme-color" content="#171a21">
+		<title>Steam Workshop::YaOchenHochyBigBog</title>
+	<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+
+	
+	
+	<link href="https://community.akamai.steamstatic.com/public/shared/css/motiva_sans.css?v=G517uopaUy8x&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/shared/css/buttons.css?v=WgcGW2rjIiQ0&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/shared/css/shared_global.css?v=cQ4eaVz58Ytn&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/css/globalv2.css?v=0oK2qlI0VhqD&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/shared/css/apphub.css?v=cKkg-2JQi3x-&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/css/skin_1/forums.css?v=niYQ_KfM_mle&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/css/skin_1/workshop.css?v=XPbycxCpnTg4&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/css/skin_1/workshop_itemdetails.css?v=c8HgLyoUbKvt&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/css/skin_1/profilev2.css?v=sw7OTWsH8T1_&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/shared/css/shared_responsive.css?v=_bC33bonVmdv&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/shared/css/apphub_images.css?v=qtyTgHSLW-6i&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<link href="https://community.akamai.steamstatic.com/public/css/skin_1/header.css?v=kOL3HbLkyUZN&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<script type="text/javascript">
+	var __PrototypePreserve=[];
+	__PrototypePreserve[0] = Array.from;
+	__PrototypePreserve[1] = Array.prototype.filter;
+	__PrototypePreserve[2] = Array.prototype.flatMap;
+	__PrototypePreserve[3] = Array.prototype.find;
+	__PrototypePreserve[4] = Array.prototype.some;
+	__PrototypePreserve[5] = Function.prototype.bind;
+	__PrototypePreserve[6] = HTMLElement.prototype.scrollTo;
+</script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/javascript/prototype-1.7.js?v=npJElBnrEO6W&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript">
+	Array.from = __PrototypePreserve[0] || Array.from;
+	Array.prototype.filter = __PrototypePreserve[1] || Array.prototype.filter;
+	Array.prototype.flatMap = __PrototypePreserve[2] || Array.prototype.flatMap;
+	Array.prototype.find = __PrototypePreserve[3] || Array.prototype.find;
+	Array.prototype.some = __PrototypePreserve[4] || Array.prototype.some;
+	Function.prototype.bind = __PrototypePreserve[5] || Function.prototype.bind;
+	HTMLElement.prototype.scrollTo = __PrototypePreserve[6] || HTMLElement.prototype.scrollTo;
+</script>
+<script type="text/javascript">
+	var __ScriptaculousPreserve=[];
+	__ScriptaculousPreserve[0] = Array.from;
+	__ScriptaculousPreserve[1] = Function.prototype.bind;
+	__ScriptaculousPreserve[2] = HTMLElement.prototype.scrollTo;
+</script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/javascript/scriptaculous/_combined.js?v=pbdAKOcDIgbC&amp;l=english&amp;_cdn=akamai&amp;load=effects,controls,slider,dragdrop"></script>
+<script type="text/javascript">
+	Array.from = __ScriptaculousPreserve[0] || Array.from;
+	Function.prototype.bind = __ScriptaculousPreserve[1] || Function.prototype.bind;
+	HTMLElement.prototype.scrollTo = __ScriptaculousPreserve[2] || HTMLElement.prototype.scrollTo;
+delete String['__parseStyleElement'];  Prototype.Browser.WebKit = true;</script>
+<script type="text/javascript">VALVE_PUBLIC_PATH = "https:\/\/community.akamai.steamstatic.com\/public\/";</script><script type="text/javascript" src="https://community.akamai.steamstatic.com/public/javascript/global.js?v=BXxE4Y7f09lb&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/javascript/jquery-1.11.1.min.js?v=gQHVlrK4-jX-&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/shared/javascript/tooltip.js?v=a9q1REOJMDBo&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/shared/javascript/shared_global.js?v=rqOjH5XXFnvH&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/shared/javascript/auth_refresh.js?v=3QFYGDZClXNM&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript">Object.seal && [ Object, Array, String, Number ].map( function( builtin ) { Object.seal( builtin.prototype ); } );</script><script type="text/javascript">$J = jQuery.noConflict();
+if ( typeof JSON != 'object' || !JSON.stringify || !JSON.parse ) { document.write( "<scr" + "ipt type=\"text\/javascript\" src=\"https:\/\/community.akamai.steamstatic.com\/public\/javascript\/json2.js?v=54NKNglvGTO8&amp;l=english&amp;_cdn=akamai\"><\/script>\n" ); };
+</script>
+		<script type="text/javascript">
+			document.addEventListener('DOMContentLoaded', function(event) {
+				SetupTooltips( { tooltipCSSClass: 'community_tooltip'} );
+		});
+		</script><script type="text/javascript" src="https://community.akamai.steamstatic.com/public/javascript/modalv2.js?v=zBXEuexVQ0FZ&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/javascript/workshop_functions.js?v=VAONLOPvOC8T&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/javascript/sharedfiles_functions_logged_out.js?v=v32Qc59_NiZ5&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/javascript/applications/community/localization/loyaltyrewards_manifest.js?v=0TlabJvDa5nf&amp;l=english&amp;_cdn=akamai"></script>
+<script type="text/javascript" src="https://community.akamai.steamstatic.com/public/shared/javascript/shared_responsive_adapter.js?v=asNZNxt9kVQn&amp;l=english&amp;_cdn=akamai"></script>
+
+						<meta name="twitter:card" content="summary_large_image">
+					<meta name="Description" content="Steam Workshop: tModLoader. ">
+			
+	<meta name="twitter:site" content="@steam" />
+
+						<meta property="og:title" content="Steam Workshop::YaOchenHochyBigBog">
+					<meta property="twitter:title" content="Steam Workshop::YaOchenHochyBigBog">
+					<meta property="og:type" content="website">
+					<meta property="fb:app_id" content="105386699540688">
+					<meta property="og:description" content="Steam Workshop: tModLoader. ">
+					<meta property="twitter:description" content="Steam Workshop: tModLoader. ">
+			
+	
+			<link rel="image_src" href="https://images.steamusercontent.com/ugc/12632752149820230391/82681F7DCC292FB4D9558508472E97426C076E92/?imw=5000&amp;imh=5000&amp;ima=fit&amp;impolicy=Letterbox&amp;imcolor=%23000000&amp;letterbox=false">
+		<meta property="og:image" content="https://images.steamusercontent.com/ugc/12632752149820230391/82681F7DCC292FB4D9558508472E97426C076E92/?imw=5000&amp;imh=5000&amp;ima=fit&amp;impolicy=Letterbox&amp;imcolor=%23000000&amp;letterbox=false">
+		<meta name="twitter:image" content="https://images.steamusercontent.com/ugc/12632752149820230391/82681F7DCC292FB4D9558508472E97426C076E92/?imw=5000&amp;imh=5000&amp;ima=fit&amp;impolicy=Letterbox&amp;imcolor=%23000000&amp;letterbox=false" />
+				
+	
+	
+	
+	
+	</head>
+<body class="apphub_blue responsive_page " >
+
+
+<div class="responsive_page_frame with_header">
+						<div role="navigation" class="responsive_page_menu_ctn mainmenu" aria-label="Mobile Menu">
+				<div class="responsive_page_menu"  id="responsive_page_menu">
+										<div class="mainmenu_contents">
+						<div class="mainmenu_contents_items">
+															<a class="menuitem" href="https://steamcommunity.com/login/home/?goto=sharedfiles%2Ffiledetails%2F%3Fid%3D3793569180">
+									Sign in								</a>
+															<a class="menuitem supernav" href="https://store.steampowered.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Store">
+				Store			</a>
+			<div class="submenu_Store" style="display: none;" data-submenuid="Store">
+														<a class="submenuitem" href="https://store.steampowered.com/">
+						Home											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/explore/">
+						Discovery Queue											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/wishlist/">
+						Wishlist											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/points/shop/">
+						Points Shop											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/news/">
+						News											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/stats/">
+						Charts											</a>
+							</div>
+										<a class="menuitem supernav supernav_active" href="https://steamcommunity.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Community">
+				Community			</a>
+			<div class="submenu_Community" style="display: none;" data-submenuid="Community">
+														<a class="submenuitem" href="https://steamcommunity.com/">
+						Home											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/discussions/">
+						Discussions											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/workshop/">
+						Workshop											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/market/">
+						Market											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/?subsection=broadcasts">
+						Broadcasts											</a>
+							</div>
+										<a class="menuitem " href="https://store.steampowered.com/about/">
+				About			</a>
+										<a class="menuitem " href="https://help.steampowered.com/en/">
+				Support			</a>
+			
+							<div class="minor_menu_items">
+																								<div class="menuitem change_language_action">
+									Change language								</div>
+																																	<a class="menuitem" href="https://store.steampowered.com/mobile" target="_blank" rel="noreferrer">Get the Steam Mobile App</a>
+																									<div class="menuitem" role="link" onclick="Responsive_RequestDesktopView();">
+										View desktop website									</div>
+															</div>
+						</div>
+						<div class="mainmenu_footer_spacer  "></div>
+						<div class="mainmenu_footer">
+															<div class="mainmenu_footer_logo"><img src="https://community.akamai.steamstatic.com/public/shared/images/responsive/footerLogo_valve_new.png"></div>
+								© Valve Corporation. All rights reserved. All trademarks are property of their respective owners in the US and other countries.								<span class="mainmenu_valve_links">
+									<a href="https://store.steampowered.com/privacy_agreement/" target="_blank">Privacy Policy</a>
+									&nbsp;| &nbsp;<a href="http://www.valvesoftware.com/legal.htm" target="_blank">Legal</a>
+									&nbsp;| &nbsp;<a href="https://help.steampowered.com/faqs/view/10BB-D27A-6378-4436" target="_blank">Accessibility</a>
+									&nbsp;| &nbsp;<a href="https://store.steampowered.com/subscriber_agreement/" target="_blank">Steam Subscriber Agreement</a>
+									&nbsp;| &nbsp;<a href="https://store.steampowered.com/steam_refunds/" target="_blank">Refunds</a>
+									&nbsp;| &nbsp;<a href="https://store.steampowered.com/account/cookiepreferences/" target="_blank">Cookies</a>
+								</span>
+													</div>
+					</div>
+									</div>
+			</div>
+		
+		<div class="responsive_local_menu_tab"></div>
+
+		<div class="responsive_page_menu_ctn localmenu">
+			<div class="responsive_page_menu"  id="responsive_page_local_menu" data-panel="{&quot;onOptionsActionDescription&quot;:&quot;Filter&quot;,&quot;onOptionsButton&quot;:&quot;Responsive_ToggleLocalMenu()&quot;,&quot;onCancelButton&quot;:&quot;Responsive_ToggleLocalMenu()&quot;}">
+				<div class="localmenu_content" data-panel="{&quot;maintainY&quot;:true,&quot;bFocusRingRoot&quot;:true,&quot;flow-children&quot;:&quot;column&quot;}">
+				</div>
+			</div>
+		</div>
+
+
+
+					<div class="responsive_header">
+				<div class="responsive_header_content">
+					<div id="responsive_menu_logo">
+						<img src="https://community.akamai.steamstatic.com/public/shared/images/responsive/header_menu_hamburger.png" height="100%">
+											</div>
+					<div class="responsive_header_logo">
+						<a href="https://store.steampowered.com/">
+															<img src="https://community.akamai.steamstatic.com/public/shared/images/responsive/header_logo.png" height="36" border="0" alt="STEAM">
+													</a>
+					</div>
+									</div>
+			</div>
+		
+		<div class="responsive_page_content_overlay">
+
+		</div>
+	
+	<div class="responsive_page_content">
+
+		<div role="banner" id="global_header" data-panel="{&quot;flow-children&quot;:&quot;row&quot;}">
+	<div class="content">
+		<div class="logo">
+			<span id="logo_holder">
+									<a href="https://store.steampowered.com/" aria-label="Link to the Steam Homepage">
+						<img src="https://community.akamai.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016" width="144.5" height="44" alt="Link to the Steam Homepage">
+					</a>
+							</span>
+		</div>
+
+			<div role="navigation" class="supernav_container" aria-label="Global Menu">
+								<a class="menuitem supernav" href="https://store.steampowered.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Store">
+				STORE			</a>
+			<div class="submenu_Store" style="display: none;" data-submenuid="Store">
+														<a class="submenuitem" href="https://store.steampowered.com/">
+						Home											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/explore/">
+						Discovery Queue											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/wishlist/">
+						Wishlist											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/points/shop/">
+						Points Shop											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/news/">
+						News											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/stats/">
+						Charts											</a>
+							</div>
+										<a class="menuitem supernav supernav_active" href="https://steamcommunity.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Community">
+				COMMUNITY			</a>
+			<div class="submenu_Community" style="display: none;" data-submenuid="Community">
+														<a class="submenuitem" href="https://steamcommunity.com/">
+						Home											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/discussions/">
+						Discussions											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/workshop/">
+						Workshop											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/market/">
+						Market											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/?subsection=broadcasts">
+						Broadcasts											</a>
+							</div>
+										<a class="menuitem " href="https://store.steampowered.com/about/">
+				About			</a>
+										<a class="menuitem " href="https://help.steampowered.com/en/">
+				SUPPORT			</a>
+				</div>
+	<script type="text/javascript">
+		jQuery(function($) {
+			$('#global_header .supernav').v_tooltip({'location':'bottom', 'destroyWhenDone': false, 'tooltipClass': 'supernav_content', 'offsetY':-6, 'offsetX': 1, 'horizontalSnap': 4, 'tooltipParent': '#global_header .supernav_container', 'correctForScreenSize': false});
+		});
+	</script>
+
+		<div id="global_actions">
+			<div role="navigation" id="global_action_menu" aria-label="Account Menu">
+									<a class="header_installsteam_btn header_installsteam_btn_green" href="https://store.steampowered.com/about/">
+						<div class="header_installsteam_btn_content">
+							Install Steam						</div>
+					</a>
+				
+				
+									<a class="global_action_link" href="https://steamcommunity.com/login/home/?goto=sharedfiles%2Ffiledetails%2F%3Fid%3D3793569180">sign in</a>
+											&nbsp;|&nbsp;
+						<span class="pulldown global_action_link" id="language_pulldown" onclick="ShowMenu( this, 'language_dropdown', 'right' );">language</span>
+						<div class="popup_block_new" id="language_dropdown" style="display: none;">
+							<div class="popup_body popup_menu">
+																																					<a class="popup_menu_item tight" href="?l=schinese&id=3793569180" onclick="ChangeLanguage( 'schinese' ); return false;">
+											简体中文 (Simplified Chinese)																					</a>
+																													<a class="popup_menu_item tight" href="?l=tchinese&id=3793569180" onclick="ChangeLanguage( 'tchinese' ); return false;">
+											繁體中文 (Traditional Chinese)																					</a>
+																													<a class="popup_menu_item tight" href="?l=japanese&id=3793569180" onclick="ChangeLanguage( 'japanese' ); return false;">
+											日本語 (Japanese)																					</a>
+																													<a class="popup_menu_item tight" href="?l=koreana&id=3793569180" onclick="ChangeLanguage( 'koreana' ); return false;">
+											한국어 (Korean)																					</a>
+																													<a class="popup_menu_item tight" href="?l=thai&id=3793569180" onclick="ChangeLanguage( 'thai' ); return false;">
+											ไทย (Thai)																					</a>
+																													<a class="popup_menu_item tight" href="?l=indonesian&id=3793569180" onclick="ChangeLanguage( 'indonesian' ); return false;">
+											Bahasa Indonesia (Indonesian)																					</a>
+																													<a class="popup_menu_item tight" href="?l=malay&id=3793569180" onclick="ChangeLanguage( 'malay' ); return false;">
+											Bahasa Melayu (Malay)																							<span class="language_beta">BETA</span>
+																					</a>
+																													<a class="popup_menu_item tight" href="?l=bulgarian&id=3793569180" onclick="ChangeLanguage( 'bulgarian' ); return false;">
+											Български (Bulgarian)																					</a>
+																													<a class="popup_menu_item tight" href="?l=czech&id=3793569180" onclick="ChangeLanguage( 'czech' ); return false;">
+											Čeština (Czech)																					</a>
+																													<a class="popup_menu_item tight" href="?l=danish&id=3793569180" onclick="ChangeLanguage( 'danish' ); return false;">
+											Dansk (Danish)																					</a>
+																													<a class="popup_menu_item tight" href="?l=german&id=3793569180" onclick="ChangeLanguage( 'german' ); return false;">
+											Deutsch (German)																					</a>
+																																							<a class="popup_menu_item tight" href="?l=spanish&id=3793569180" onclick="ChangeLanguage( 'spanish' ); return false;">
+											Español - España (Spanish - Spain)																					</a>
+																													<a class="popup_menu_item tight" href="?l=latam&id=3793569180" onclick="ChangeLanguage( 'latam' ); return false;">
+											Español - Latinoamérica (Spanish - Latin America)																					</a>
+																													<a class="popup_menu_item tight" href="?l=greek&id=3793569180" onclick="ChangeLanguage( 'greek' ); return false;">
+											Ελληνικά (Greek)																					</a>
+																													<a class="popup_menu_item tight" href="?l=french&id=3793569180" onclick="ChangeLanguage( 'french' ); return false;">
+											Français (French)																					</a>
+																													<a class="popup_menu_item tight" href="?l=italian&id=3793569180" onclick="ChangeLanguage( 'italian' ); return false;">
+											Italiano (Italian)																					</a>
+																													<a class="popup_menu_item tight" href="?l=hungarian&id=3793569180" onclick="ChangeLanguage( 'hungarian' ); return false;">
+											Magyar (Hungarian)																					</a>
+																													<a class="popup_menu_item tight" href="?l=dutch&id=3793569180" onclick="ChangeLanguage( 'dutch' ); return false;">
+											Nederlands (Dutch)																					</a>
+																													<a class="popup_menu_item tight" href="?l=norwegian&id=3793569180" onclick="ChangeLanguage( 'norwegian' ); return false;">
+											Norsk (Norwegian)																					</a>
+																													<a class="popup_menu_item tight" href="?l=polish&id=3793569180" onclick="ChangeLanguage( 'polish' ); return false;">
+											Polski (Polish)																					</a>
+																													<a class="popup_menu_item tight" href="?l=portuguese&id=3793569180" onclick="ChangeLanguage( 'portuguese' ); return false;">
+											Português (Portuguese - Portugal)																					</a>
+																													<a class="popup_menu_item tight" href="?l=brazilian&id=3793569180" onclick="ChangeLanguage( 'brazilian' ); return false;">
+											Português - Brasil (Portuguese - Brazil)																					</a>
+																													<a class="popup_menu_item tight" href="?l=romanian&id=3793569180" onclick="ChangeLanguage( 'romanian' ); return false;">
+											Română (Romanian)																					</a>
+																													<a class="popup_menu_item tight" href="?l=russian&id=3793569180" onclick="ChangeLanguage( 'russian' ); return false;">
+											Русский (Russian)																					</a>
+																													<a class="popup_menu_item tight" href="?l=finnish&id=3793569180" onclick="ChangeLanguage( 'finnish' ); return false;">
+											Suomi (Finnish)																					</a>
+																													<a class="popup_menu_item tight" href="?l=swedish&id=3793569180" onclick="ChangeLanguage( 'swedish' ); return false;">
+											Svenska (Swedish)																					</a>
+																													<a class="popup_menu_item tight" href="?l=turkish&id=3793569180" onclick="ChangeLanguage( 'turkish' ); return false;">
+											Türkçe (Turkish)																					</a>
+																													<a class="popup_menu_item tight" href="?l=vietnamese&id=3793569180" onclick="ChangeLanguage( 'vietnamese' ); return false;">
+											Tiếng Việt (Vietnamese)																					</a>
+																													<a class="popup_menu_item tight" href="?l=ukrainian&id=3793569180" onclick="ChangeLanguage( 'ukrainian' ); return false;">
+											Українська (Ukrainian)																					</a>
+																									<a class="popup_menu_item tight" href="https://www.valvesoftware.com/contact?contact-person=Translation%20Team%20Feedback" target="_blank">Report a translation problem</a>
+							</div>
+						</div>
+												</div>
+					</div>
+			</div>
+</div>
+<script type="text/javascript">
+	g_sessionID = "707931eb225e3bcac4d9e7dc";
+	g_steamID = false;
+	g_strLanguage = "english";
+	g_SNR = '2_100100_100101_100105';
+	g_bAllowAppImpressions = false;
+		g_ContentDescriptorPreferences = [1,3,4];
+
+			$J( function() { InitCookiePreferencesPopup() } );
+	
+
+	// We always want to have the timezone cookie set for PHP to use
+	setTimezoneCookies();
+
+	$J( function() {
+
+					InitMiniprofileHovers(( 'https%3A%2F%2Fsteamcommunity.com' ));
+			InitEmoticonHovers();
+		
+		ApplyAdultContentPreferences();
+	});
+
+	$J( function() { InitEconomyHovers( "https:\/\/community.akamai.steamstatic.com\/public\/css\/skin_1\/economy.css?v=zadfL8R9yzPD&l=english&_cdn=akamai", "https:\/\/community.akamai.steamstatic.com\/public\/javascript\/economy_common.js?v=68kh10yKeRsv&l=english&_cdn=akamai", "https:\/\/community.akamai.steamstatic.com\/public\/javascript\/economy.js?v=UkadxVEWSCxz&l=english&_cdn=akamai" );});</script>
+<div id="application_config" style="display: none;"  data-config="{&quot;EUNIVERSE&quot;:1,&quot;WEB_UNIVERSE&quot;:&quot;public&quot;,&quot;LANGUAGE&quot;:&quot;english&quot;,&quot;COUNTRY&quot;:&quot;NL&quot;,&quot;MEDIA_CDN_COMMUNITY_URL&quot;:&quot;https:\/\/shared.akamai.steamstatic.com\/community_assets\/&quot;,&quot;MEDIA_CDN_URL&quot;:&quot;https:\/\/cdn.akamai.steamstatic.com\/&quot;,&quot;VIDEO_CDN_URL&quot;:&quot;https:\/\/video.akamai.steamstatic.com\/&quot;,&quot;COMMUNITY_CDN_URL&quot;:&quot;https:\/\/community.akamai.steamstatic.com\/&quot;,&quot;COMMUNITY_CDN_ASSET_URL&quot;:&quot;https:\/\/cdn.akamai.steamstatic.com\/steamcommunity\/public\/assets\/&quot;,&quot;STORE_CDN_URL&quot;:&quot;https:\/\/store.akamai.steamstatic.com\/&quot;,&quot;PUBLIC_SHARED_URL&quot;:&quot;https:\/\/community.akamai.steamstatic.com\/public\/shared\/&quot;,&quot;COMMUNITY_BASE_URL&quot;:&quot;https:\/\/steamcommunity.com\/&quot;,&quot;CHAT_BASE_URL&quot;:&quot;https:\/\/steamcommunity.com\/&quot;,&quot;STORE_BASE_URL&quot;:&quot;https:\/\/store.steampowered.com\/&quot;,&quot;STORE_CHECKOUT_BASE_URL&quot;:&quot;https:\/\/checkout.steampowered.com\/&quot;,&quot;IMG_URL&quot;:&quot;https:\/\/community.akamai.steamstatic.com\/public\/images\/&quot;,&quot;STEAMTV_BASE_URL&quot;:&quot;https:\/\/steam.tv\/&quot;,&quot;HELP_BASE_URL&quot;:&quot;https:\/\/help.steampowered.com\/&quot;,&quot;PARTNER_BASE_URL&quot;:&quot;https:\/\/partner.steamgames.com\/&quot;,&quot;STATS_BASE_URL&quot;:&quot;https:\/\/partner.steampowered.com\/&quot;,&quot;INTERNAL_STATS_BASE_URL&quot;:&quot;https:\/\/steamstats.valve.org\/&quot;,&quot;IN_CLIENT&quot;:false,&quot;STORE_ITEM_BASE_URL&quot;:&quot;https:\/\/shared.akamai.steamstatic.com\/store_item_assets\/&quot;,&quot;WEBAPI_BASE_URL&quot;:&quot;https:\/\/api.steampowered.com\/&quot;,&quot;TOKEN_URL&quot;:&quot;https:\/\/steamcommunity.com\/chat\/clientjstoken&quot;,&quot;BUILD_TIMESTAMP&quot;:1798085261,&quot;PAGE_TIMESTAMP&quot;:1798386571,&quot;IN_MOBILE_WEBVIEW&quot;:false,&quot;PLATFORM&quot;:&quot;unknown&quot;,&quot;EREALM&quot;:1,&quot;LOGIN_BASE_URL&quot;:&quot;https:\/\/login.steampowered.com\/&quot;,&quot;AVATAR_BASE_URL&quot;:&quot;https:\/\/avatars.akamai.steamstatic.com\/&quot;,&quot;FROM_WEB&quot;:true,&quot;WEBSITE_ID&quot;:&quot;Community&quot;,&quot;BASE_URL_SHARED_CDN&quot;:&quot;https:\/\/shared.akamai.steamstatic.com\/&quot;,&quot;CLAN_CDN_ASSET_URL&quot;:&quot;https:\/\/clan.akamai.steamstatic.com\/&quot;,&quot;NOW&quot;:1798386571,&quot;SUPPORT_BASE_URL&quot;:&quot;https:\/\/steamsupport.valvesoftware.com\/&quot;,&quot;SNR&quot;:&quot;2_100100_100101_100105&quot;}" data-userinfo="{&quot;logged_in&quot;:false,&quot;country_code&quot;:&quot;NL&quot;,&quot;excluded_content_descriptors&quot;:[1,3,4]}" data-community="[]" data-steam_notifications="null"></div><link href="https://community.akamai.steamstatic.com/public/css/applications/community/chunk~bcf59b1f6b.css?v=zxND9pYUNvCG&amp;l=english&amp;_cdn=akamai" rel="stylesheet" type="text/css">
+<script type="text/javascript">globalThis.CLSTAMP = "11367052";</script>
+<script type="module" src="https://community.akamai.steamstatic.com/public/javascript/applications/community/main.js?contenthash=zmlUqY6M"></script>
+	<div id="application_root"></div>
+
+		<div role="main" class="responsive_page_template_content" id="responsive_page_template_content" data-panel="{&quot;autoFocus&quot;:true,&quot;navKey&quot;:&quot;responsive_page_template_content&quot;}" >
+
+			
+	<script type="text/javascript">
+		var publishedfileid = '3793569180';
+		var searchText = "";
+
+		
+		function onModalHidden()
+		{
+			// stop any videos
+			if ( typeof ytplayer != 'undefined' && ytplayer )
+			{
+				ytplayer.stopVideo();
+			}
+		}
+
+		Event.observe(document, 'dom:loaded', function() {
+			if (searchText)
+				HighlightSearchText(searchText, $('highlightContent'));
+		} );
+	</script>
+
+
+<div class="sharedfiles_item_page_header">
+	
+
+<div class="apphub_HomeHeaderContent">
+
+
+	<script lang="js">
+		const g_bIsAppHubModerator = 0;
+	</script>
+
+	
+	
+	<div class="apphub_HeaderTop workshop">
+		<div class="apphub_OtherSiteInfo responsive_hidden">
+							<div class="apphub_WorkshopPistonHolder">
+					<div class="apphub_WorkshopPiston"></div>
+				</div>
+				
+							<a style="position: relative; z-index: 1;" class="btnv6_blue_hoverfade btn_medium" href="https://store.steampowered.com/app/1281930?snr=2_100100_100101_100105_apphubheader" data-appid="1281930">
+					<span>Store Page</span>
+				</a>
+					</div>
+		<div class="apphub_AppDetails">
+			<div class="apphub_AppIcon"><img src="https://shared.akamai.steamstatic.com/community_assets/images/apps/1281930/e8a125078a31b8475994e8ce4d8d6fdd6becc131.jpg"><div class="overlay"></div></div>
+			<div class="apphub_AppName ellipsis">tModLoader</div>
+		</div>
+		<div style="clear: both"></div>
+
+		
+				<div data-panel="{&quot;maintainX&quot;:true,&quot;bFocusRingRoot&quot;:true,&quot;flow-children&quot;:&quot;row&quot;}" class="apphub_sectionTabs responsive_hidden">
+				
+	<a href="https://steamcommunity.com/app/1281930" class="apphub_sectionTab  "><span>All</span></a>
+		
+	<a href="https://steamcommunity.com/app/1281930/discussions/" class="apphub_sectionTab  "><span>Discussions</span></a>
+		
+	<a href="https://steamcommunity.com/app/1281930/screenshots/" class="apphub_sectionTab  "><span>Screenshots</span></a>
+		
+	<a href="https://steamcommunity.com/app/1281930/images/" class="apphub_sectionTab  "><span>Artwork</span></a>
+		
+	<a href="https://steamcommunity.com/app/1281930/broadcasts/" class="apphub_sectionTab  "><span>Broadcasts</span></a>
+		
+	<a href="https://steamcommunity.com/app/1281930/videos/" class="apphub_sectionTab  "><span>Videos</span></a>
+		
+	<a href="https://steamcommunity.com/app/1281930/workshop/" class="apphub_sectionTab active "><span>Workshop</span></a>
+		
+	<a href="https://steamcommunity.com/app/1281930/allnews/" class="apphub_sectionTab  "><span>News</span></a>
+		
+	<a href="https://steamcommunity.com/app/1281930/guides/" class="apphub_sectionTab  "><span>Guides</span></a>
+		
+	<a href="https://steamcommunity.com/app/1281930/reviews/" class="apphub_sectionTab  "><span>Reviews</span></a>
+			</div>
+
+		<div class="nonresponsive_hidden responsive_tab_ctn sharedfiles_responsive_tab">
+			<div class="responsive_tab_control">
+				<div class="responsive_tab_control_inner">
+										<select class="responsive_tab_select" id="responsive_tab_select6b31338b9fa61">
+													<option value="https://steamcommunity.com/app/1281930" >
+								All							</option>
+													<option value="https://steamcommunity.com/app/1281930/discussions/" >
+								Discussions							</option>
+													<option value="https://steamcommunity.com/app/1281930/screenshots/" >
+								Screenshots							</option>
+													<option value="https://steamcommunity.com/app/1281930/images/" >
+								Artwork							</option>
+													<option value="https://steamcommunity.com/app/1281930/broadcasts/" >
+								Broadcasts							</option>
+													<option value="https://steamcommunity.com/app/1281930/videos/" >
+								Videos							</option>
+													<option value="https://steamcommunity.com/app/1281930/workshop/" selected>
+								Workshop							</option>
+													<option value="https://steamcommunity.com/app/1281930/allnews/" >
+								News							</option>
+													<option value="https://steamcommunity.com/app/1281930/guides/" >
+								Guides							</option>
+													<option value="https://steamcommunity.com/app/1281930/reviews/" >
+								Reviews							</option>
+											</select>
+				</div>
+			</div>
+			<div class="responsive_tab_baseline"></div>
+		</div>
+	</div>
+	<div class="apphub_sectionTabsHR responsive_hidden"></div>
+
+
+	<!-- these elements are used to populate the local menu on responsive pages -->
+	<div style="display: none;">
+		<div class="responsive_local_menu apphub_responsive_menu">
+			<h3 class="ellipsis apphub_responsive_menu_title">tModLoader</h3>
+			<div class="apphub_ResponsiveMenuCtn">
+									<a style="position: relative; z-index: 1;" class="btnv6_blue_hoverfade btn_medium" href="https://store.steampowered.com/app/1281930">
+						<span>Store Page</span>
+					</a>
+											</div>
+											</div>
+	</div>
+	<!-- end responsive menu -->
+
+	
+</div>
+
+	<div class="apphub_HeaderBottomBG_ctn">
+		<div class="apphub_HeaderBottomBG_blur"></div><div class="apphub_HeaderBottomBG"></div>
+	</div>
+		<div class="breadcrumbs">
+										<a data-panel="{&quot;noFocusRing&quot;:true}" href="https://steamcommunity.com/app/1281930">tModLoader</a><span class="breadcrumb_separator">&gt;&nbsp;</span>
+							<a data-panel="{&quot;noFocusRing&quot;:true}" href="https://steamcommunity.com/app/1281930/workshop/">Workshop</a>
+							<span class="breadcrumb_separator">&gt;&nbsp;</span><a data-panel="{&quot;noFocusRing&quot;:true}" href="https://steamcommunity.com/workshop/browse/?section=collections&appid=1281930">Collections</a>
+							<span class="breadcrumb_separator">&gt;&nbsp;</span><a data-panel="{&quot;noFocusRing&quot;:true}" href="https://steamcommunity.com/id/amygrooove/myworkshopfiles/?section=collections&appid=1281930">Аmи's Workshop</a>
+								</div>
+	</div>
+
+
+<!-- top content -->
+<!-- /top content -->
+<!-- main body -->
+<div id="ig_bottom" class="smallheader nobg">
+
+		<div class="collectionNotifications">
+					<div class="bannedNotification" id="bannedNotification" style="display: none" >
+			This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact <a href="https://help.steampowered.com/en/wizard/HelpWithSteamIssue/?issueid=415" target="_blank" rel="" >Steam Support</a>.					</div>
+		<div class="incompatibleNotification" id="incompatibleNotification" style="display: none" >
+							This item is incompatible with tModLoader. Please see the <a href="https://github.com/tModLoader/tModLoader/wiki">instructions page</a> for reasons why this item might not work within tModLoader.					</div>
+
+		
+		
+		
+		
+		
+
+		
+				</div>
+	<div id="mainContentsCollectionTop">
+		
+	<div class="sharedfiles_tabs_ctn">
+		<div data-panel="{&quot;maintainX&quot;:true,&quot;bFocusRingRoot&quot;:true,&quot;flow-children&quot;:&quot;row&quot;}" class="sectionTabs item responsive_hidden">
+							<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3793569180"  class="sectionTab  active description"><span>Description</span></a>
+							<a href="https://steamcommunity.com/sharedfiles/filedetails/discussions/3793569180"  class="sectionTab  discussions"><span>Discussions<span class="tabCount">0</span></span></a>
+							<a href="https://steamcommunity.com/sharedfiles/filedetails/comments/3793569180"  class="sectionTab  comments"><span>Comments<span class="tabCount">0</span></span></a>
+					</div>
+	</div>
+
+	<div class="nonresponsive_hidden responsive_tab_ctn sharedfiles_responsive_tab">
+		<div class="responsive_tab_control">
+						<select class="responsive_tab_select" id="responsive_tab_select6b31338ba019a">
+									<option value="https://steamcommunity.com/sharedfiles/filedetails/?id=3793569180" selected>
+						Description					</option>
+									<option value="https://steamcommunity.com/sharedfiles/filedetails/discussions/3793569180" >
+						Discussions					</option>
+									<option value="https://steamcommunity.com/sharedfiles/filedetails/comments/3793569180" >
+						Comments					</option>
+							</select>
+		</div>
+		<div id="tabs_baseline" class="responsive_tab_baseline "></div>
+	</div>
+
+			<div style="clear: inline-start"></div>
+			<div class="collectionTop">
+
+									<div class="collectionBackgroundImageContainer">
+						<img class="collectionBackgroundImage" id="CollectionBackgroundImage" src="https://images.steamusercontent.com/ugc/9350346842670720487/EE4F2439DABCA8EE106005CC58947AFB64BAB4DD/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false">
+						</div>
+								<div class="collectionHeader">
+				<div class="collectionHeaderContent">
+							<div class="workshopItemDetailsHeader">
+			<div id="detailsHeaderRight">
+				<!-- top level info -->
+								<div class="ratingSection">
+					<div class="fileRatingDetails"><img src="https://community.akamai.steamstatic.com/public/images/sharedfiles/not-yet_large.png?v=2" /></div>
+					Not enough ratings				</div>
+							</div>
+			<div class="workshopItemTitle">YaOchenHochyBigBog</div>
+			<div style="clear:both"></div>
+		</div>				</div>
+			</div>
+			<div class="collectionTopContents">
+							</div>
+		</div>
+	</div>
+
+	<div id="mainContentsCollection">
+
+		<div class="collectionControls">
+			<div class="workshopItemControls" id="ItemControls">
+		<div class="workshopItemRatings">
+						<div class="review_award_ctn">
+							</div>
+		</div>
+		<div class="workshopItemControlCtn">
+							<span data-panel="{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}" role="button" onclick="VoteUp(3793569180);" id="VoteUpBtn" class="general_btn voteUp ">&nbsp;</span>
+				<span data-panel="{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}" role="button" onclick="VoteDown(3793569180);" id="VoteDownBtn" class="general_btn voteDown ">&nbsp;</span>
+					</div>
+
+		<span data-panel="{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}" role="button" onClick="PublishedFileAward( '3793569180', 2 )" class="general_btn"><span><img src="https://community.akamai.steamstatic.com/public/shared/images//award_icon.svg" class="reward_btn_icon">Award</span></span>
+
+		
+		<div class="workshopItemControlCtn">
+			<span data-panel="{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}" role="button" onclick="FavoriteItem();" id="FavoriteItemBtn" class="general_btn favorite tooltip " data-tooltip-text="Easily find this item again later">
+				<div class="favoriteText">
+					<div id="FavoriteItemOptionAdd" class="favoriteOption addfavorite selected">Favorite</div>
+					<div id="FavoriteItemOptionFavorited" class="favoriteOption favorited ">Favorited</div>
+					<div class="favoriteOption removefavorite">Unfavorite</div>
+				</div>
+			</span>
+
+			
+						<span data-panel="{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}" role="button" onclick="ShowSharePublishedFilePopup( '3793569180', '1281930' );" id="ShareItemBtn" class="general_btn share tooltip" data-tooltip-text="Share this item on Steam or your favorite social network">Share</span>
+					</div>
+
+					<div class="workshopItemControlCtn">
+				<span data-panel="{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}" role="button" onclick="ShowAddToCollection( '3793569180', '1281930' );" id="AddToCollectionBtn" class="general_btn share tooltip" data-tooltip-text="Add to one of your collections">
+					<span>Add to Collection</span>
+				</span>
+			</div>
+		
+		
+		<div class="vertical_divider"></div>
+
+					<div class="workshopItemControlCtn">
+				<span data-panel="{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}" role="button" onclick="ShowContentReportDialog( { type: 'ugcfile', publishedFileId: '3793569180', bWorkshop: true } );" id="ReportItemBtn" class="general_btn report tooltip " data-tooltip-text="Report this item for violating the Steam Online Conduct Rules"></span>
+			</div>
+			<div  data-featuretarget="content-moderation-report-dialog"></div>		
+		
+				<div id="action_wait" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></div>
+	</div>
+
+	<div id="JustFavorited" class="just_added_to_list" style="display: none">
+		<div class="just_added_favorite_icon"></div>
+		<div class="just_added_text">This item has been added to your <a href="https://steamcommunity.com/my/myworkshopfiles/?section=collections&browsefilter=myfavorites">Favorites</a>.</div>
+		<div class="close_notification"><span data-panel="{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}" role="button" onclick="CloseNotification( 'JustFavorited' );" class="close"><img src="https://community.akamai.steamstatic.com/public/images/sharedfiles/ico_dialogue_close.png"></span></div>
+		<div style="clear:both"></div>
+	</div>
+	</div>
+		
+		
+		<div id="sharedfiles_content_ctn">
+		<!-- right side contents -->
+		<div id="rightContents" class="sidebar responsive_local_menu">
+
+			<!-- created by -->
+			<div class="panel">
+								<div class="rightSectionHolder">
+						<div class="rightSectionTopTitle">A collection of 32 items created by</div>
+						<div class="rightDetailsBlock">
+							<div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/sanhosS/myworkshopfiles?appid=1281930">S̷a̷n̶h̸o̷s̷ [SG:R]</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/absoluteAquarian/myworkshopfiles?appid=1281930">absoluteAquarian</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/GreggTheGrimReaper/myworkshopfiles?appid=1281930">Gregg</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/OrionSprites/myworkshopfiles?appid=1281930">Orion</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/smutnacebula/myworkshopfiles?appid=1281930">Sad Onion</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/setnour6/myworkshopfiles?appid=1281930">Setnour6</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/kgoyo/myworkshopfiles?appid=1281930">kgoyo</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/jamzojamz/myworkshopfiles?appid=1281930">JamzOJamz</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/profiles/76561198025715866/myworkshopfiles?appid=1281930">javidpack</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/EnotikSergo/myworkshopfiles?appid=1281930">EnotikSergo</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/DiceID/myworkshopfiles?appid=1281930">Dice</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/steviegt6/myworkshopfiles?appid=1281930">tomat</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/profiles/76561198096315536/myworkshopfiles?appid=1281930">Fargowilta</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/SteamProfileOfRex/myworkshopfiles?appid=1281930">Rex</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/terrynmuse/myworkshopfiles?appid=1281930">The Terry</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/profiles/76561198051958189/myworkshopfiles?appid=1281930">Stellar</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/profiles/76561198981014900/myworkshopfiles?appid=1281930">Lucille</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/Seedonator/myworkshopfiles?appid=1281930">Seedonator</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/CrazyContraption/myworkshopfiles?appid=1281930">CrazyContraption</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/RazzSG/myworkshopfiles?appid=1281930">Yum</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/487666123/myworkshopfiles?appid=1281930">太阳照常升起</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/profiles/76561198063626892/myworkshopfiles?appid=1281930">Kinoler</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/profiles/76561198042504415/myworkshopfiles?appid=1281930">Jake</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/ExterminatorX/myworkshopfiles?appid=1281930">Exterminator</a></div><div class="collectionItemAuthor"><a href="https://steamcommunity.com/id/instrex/myworkshopfiles?appid=1281930">instrex</a></div><div style="clear: inline-start"></div>						</div>
+					</div>
+
+									<div class="rightSectionHolder">
+						<div class="rightSectionTopTitle">Collection assembled by</div>
+						<div class="rightDetailsBlock">
+							<div class="creatorsBlock">
+									<div data-panel="{&quot;flow-children&quot;:&quot;column&quot;}" class="friendBlock persona in-game" data-miniprofile="164477484" >
+						<a class="friendBlockLinkOverlay" href="https://steamcommunity.com/id/amygrooove"></a>
+															<div class="playerAvatar in-game">
+				<img src="https://avatars.akamai.steamstatic.com/f8a3cc167c66e680d1520f5d4652c45579bf544f_medium.jpg">
+			</div>
+			<div class="friendBlockContent">
+				Аmи<br>
+				<span class="friendSmallText">
+		<span class="linkFriend_in-game">In-Game<br/>DOOM Eternal</span>
+				</span>
+			</div>
+		</div>
+									</div>
+						</div>
+					</div>
+
+					
+			
+			</div>
+
+			
+			<!-- which app -->
+			<div class="panel">
+								<div class="rightSectionHolder">
+					<div class="rightDetailsBlock">
+						<div class="detailsStatsContainerLeft">
+							<div class="detailsStatLeft">7</div>
+							<div class="detailsStatLeft">2</div>
+							<div class="detailsStatLeft">2</div>
+						</div>
+						<div class="detailsStatsContainerRight">
+							<div class="detailsStatRight">Unique Visitors</div>
+							<div class="detailsStatRight">Current Favorites</div>
+							<div class="detailsStatRight">Total Unique Favorites</div>
+						</div>
+						<div style="clear:inline-start"></div>
+					</div>
+				</div>
+
+				
+				<div class="rightSectionDivider"></div>
+				<div class="rightSectionHolder">
+					<div class="rightDetailsBlock">
+						<div class="detailsStatsContainerLeft">
+							<div class="detailsStatLeft">Posted </div>
+							<div class="detailsStatLeft">Updated </div>
+						</div>
+						<div class="detailsStatsContainerRight">
+							<div class="detailsStatRight">31 Aug @ 11:29am</div>
+							<div class="detailsStatRight">25 Dec @ 11:07am</div>
+						</div>
+						<div style="clear:inline-start"></div>
+					</div>
+				</div>
+			</div>
+
+						<!-- favorited by -->
+			
+		</div>
+
+		<div id="profileBlock" class="clearfix collection">
+
+			
+			
+
+		
+					<div class="detailBox">
+				<div class="workshopItemDescriptionTitle">
+					Items					<span class="childCount">(32)</span>
+				</div>
+
+
+				<div class="collectionChildren">
+										<div class="subscribeCollection">
+							<a class="general_btn subscribe" onclick="SubscribeCollection( '3793569180', '1281930' );">
+								<div class="subscribeIcon"></div>
+								<span class="subscribeText">Subscribe to all</span>
+							</a>
+							<span class="general_btn subscribe" onclick="UnsubscribeCollection( '3793569180' )">
+								<div class="unsubscribeIcon"></div>
+								<span>Unsubscribe from all</span>
+							</span>
+							<span class="general_btn subscribe" onclick="SaveCollectionToCollection( '1281930', '3793569180' )">
+								<div class="duplicateCollectionIcon"></div>
+								<span>Save to Collection</span>
+							</span>
+							<div style="clear: inline-end"></div>
+						</div>
+								<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_3408499520" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3408499520"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/37817833697993609/141941CE9661C5C9522F05C279751598F04CA893/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3408499520"><div class="workshopItemTitle">Ability To Read</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/sanhosS/myworkshopfiles?appid=1281930">S̷a̷n̶h̸o̷s̷ [SG:R]</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">modders will understand feel free to add as required item inspired by same addon on Garry's mod \ Teardown by subscribing on it, you accepting that you can read descriptions Does nothing unless you can't read....</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_3408499520" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '3408499520', '1281930' );" id="SubscribeItemBtn3408499520" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_3408499520", false, {"id":"3408499520","title":"Ability To Read","description":"modders will understand feel free to add as required item inspired by same addon on Garry's mod \\ Teardown by subscribing on it, you accepting that you can read descriptions Does nothing unless you can't read.","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2908170107" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2908170107"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/9280042966961771794/7C1C369F5C8913A588B45A73CFF97DBE7F9F438D/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2908170107"><div class="workshopItemTitle">absoluteAquarian Utilities (SerousCommonLib)</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/absoluteAquarian/myworkshopfiles?appid=1281930">absoluteAquarian</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">The common library for absoluteAquarian's various mods. The DLL, PDB and XML files for this mod can be found at: <a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FabsoluteAquarian%2FSerousCommonLib%2Freleases%2Ftag%2Fv1.0.7" target="_blank" rel=" noopener" >https://github.com/absoluteAquarian/SerousCommonLib/releases/tag/v1.0.7</a> Many features are included in this mod, including but not limited to: -...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2908170107" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2908170107', '1281930' );" id="SubscribeItemBtn2908170107" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2908170107", false, {"id":"2908170107","title":"absoluteAquarian Utilities (SerousCommonLib)","description":"The common library for absoluteAquarian's various mods. The DLL, PDB and XML files for this mod can be found at: https:\/\/github.com\/absoluteAquarian\/SerousCommonLib\/releases\/tag\/v1.0.7 Many features are included in this mod, including but not limited to: -...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2599842771" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2599842771"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/53579707147804423/DDAC84C088CDC1B74BCF8FBB0D56837083109C0B/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2599842771"><div class="workshopItemTitle">AlchemistNPC Lite</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/GreggTheGrimReaper/myworkshopfiles?appid=1281930">Gregg</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">This mod adds 7 NPCs (Alchemist, Brewer, Jeweler, Young Brewer, Operator, Architect and Musician), who sell potions, materials and some other stuff. New combinations of potions are sold by the Young Brewer. The spawn condition for the Alchemist, the Jewele...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2599842771" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2599842771', '1281930' );" id="SubscribeItemBtn2599842771" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2599842771", false, {"id":"2599842771","title":"AlchemistNPC Lite","description":"This mod adds 7 NPCs (Alchemist, Brewer, Jeweler, Young Brewer, Operator, Architect and Musician), who sell potions, materials and some other stuff. New combinations of potions are sold by the Young Brewer. The spawn condition for the Alchemist, the Jewele...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2816941454" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2816941454"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/38946813293908306/B8548DDB8AEFA0F33F42A68474055256FD12BFE2/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2816941454"><div class="workshopItemTitle">Better Blending</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/OrionSprites/myworkshopfiles?appid=1281930">Orion</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Better Blending simply modifies which tiles blend together, primarily blending environmental tiles to make the world look less disconnected, such as ores blending with stone, ice, or other ores. Sandstone, granite, and marble also blend with stone, dirt, a...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2816941454" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2816941454', '1281930' );" id="SubscribeItemBtn2816941454" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2816941454", false, {"id":"2816941454","title":"Better Blending","description":"Better Blending simply modifies which tiles blend together, primarily blending environmental tiles to make the world look less disconnected, such as ores blending with stone, ice, or other ores. Sandstone, granite, and marble also blend with stone, dirt, a...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2707400823" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2707400823"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/1863942411776176736/1A180F93187DB36B87FD45B9D2BC2312674FDE7E/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2707400823"><div class="workshopItemTitle">Auto Reforge</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/smutnacebula/myworkshopfiles?appid=1281930">Sad Onion</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Auto Reforge is a mod that replaces normal reforge menu with more complex one that allows you to reforge automaticly. Developed By Sad Onion Checkout my game: <a class="bb_link" href="https://store.steampowered.com/app/2842010/Deeper_Than_Hell/" target="_blank" rel="" >https://store.steampowered.com/app/2842010/Deeper_Than_Hell/</a>...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2707400823" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2707400823', '1281930' );" id="SubscribeItemBtn2707400823" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2707400823", false, {"id":"2707400823","title":"Auto Reforge","description":"Auto Reforge is a mod that replaces normal reforge menu with more complex one that allows you to reforge automaticly. Developed By Sad Onion Checkout my game: https:\/\/store.steampowered.com\/app\/2842010\/Deeper_Than_Hell\/","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2817496179" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2817496179"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/38952517557415423/0B5771D3DD26EF1CE40476FBDCA795444D1C9221/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2817496179"><div class="workshopItemTitle">Atmospheric Torches</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/OrionSprites/myworkshopfiles?appid=1281930">Orion</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">This mod simply adds an orange tint to normal torches and tiki torches, with their placed tiles and biome torches getting a slight flicker for atmosphere. The flicker can be disabled and brightness edited in the mod's config. Unfortunately, due to complica...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2817496179" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2817496179', '1281930' );" id="SubscribeItemBtn2817496179" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2817496179", false, {"id":"2817496179","title":"Atmospheric Torches","description":"This mod simply adds an orange tint to normal torches and tiki torches, with their placed tiles and biome torches getting a slight flicker for atmosphere. The flicker can be disabled and brightness edited in the mod's config. Unfortunately, due to complica...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_3018447913" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3018447913"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/2551935289622680723/9AA330B62AEFD1A214B1F1DD6A18712D7C160085/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3018447913"><div class="workshopItemTitle">Better Boss Health Bar for 1.4.4+</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/setnour6/myworkshopfiles?appid=1281930">Setnour6</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">NOTICE: Mod side changed to NoSync due to the way players were handled for boss target display. Please let me know if there are any issues This is a 1.4.4+ reimplementation of n0t_UN_Owen's mod Better Boss Health Bar, which was removed from the Steam Works...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_3018447913" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '3018447913', '1281930' );" id="SubscribeItemBtn3018447913" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_3018447913", false, {"id":"3018447913","title":"Better Boss Health Bar for 1.4.4+","description":"NOTICE: Mod side changed to NoSync due to the way players were handled for boss target display. Please let me know if there are any issues This is a 1.4.4+ reimplementation of n0t_UN_Owen's mod Better Boss Health Bar, which was removed from the Steam Works...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2816694149" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2816694149"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/18106448550429051490/333A6E9A052C8F9D05ED66B0E8753D01E471ED44/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2816694149"><div class="workshopItemTitle">Boss Cursor</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/kgoyo/myworkshopfiles?appid=1281930">kgoyo</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Boss cursor adds arrows around your character that points towards the boss. This way you do not need the mini-map open to be able to properly aim. The size and transparency of the arrow changes the closer the boss is, so that you get a good feel for how fa...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2816694149" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2816694149', '1281930' );" id="SubscribeItemBtn2816694149" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2816694149", false, {"id":"2816694149","title":"Boss Cursor","description":"Boss cursor adds arrows around your character that points towards the boss. This way you do not need the mini-map open to be able to properly aim. The size and transparency of the arrow changes the closer the boss is, so that you get a good feel for how fa...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_3378168037" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3378168037"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/11642678706725039790/CBA0718D09585CA5DA3F145F7959CAD105BCB9FD/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3378168037"><div class="workshopItemTitle">Compatibility Checker (Beta)</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/jamzojamz/myworkshopfiles?appid=1281930">JamzOJamz</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">About Ensure your mods work seamlessly together with Jamz's Compatibility Checker! This utility mod helps players and developers identify potential incompatibilities between mods, saving time and frustration before starting a playthrough. Powered by a comm...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_3378168037" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '3378168037', '1281930' );" id="SubscribeItemBtn3378168037" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_3378168037", false, {"id":"3378168037","title":"Compatibility Checker (Beta)","description":"About Ensure your mods work seamlessly together with Jamz's Compatibility Checker! This utility mod helps players and developers identify potential incompatibilities between mods, saving time and frustration before starting a playthrough. Powered by a comm...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2669644269" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2669644269"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/2279448478986310855/161BFEA65680B162E5F5C8B987591901CB882670/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2669644269"><div class="workshopItemTitle">Boss Checklist</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198025715866/myworkshopfiles?appid=1281930">javidpack</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Bug reports in the workshop comments here will likely not be seen, come to our Discord or Github to report issues. Boss Checklist Boss Checklist lets you view a checklist of all available bosses while playing so you can progress through them as you defeat ...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2669644269" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2669644269', '1281930' );" id="SubscribeItemBtn2669644269" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2669644269", false, {"id":"2669644269","title":"Boss Checklist","description":"Bug reports in the workshop comments here will likely not be seen, come to our Discord or Github to report issues. Boss Checklist Boss Checklist lets you view a checklist of all available bosses while playing so you can progress through them as you defeat ...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2829242966" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2829242966"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/1826788477724431989/64F369E7C77283266309D9766C0E266BC6A2403D/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2829242966"><div class="workshopItemTitle">Better Russian Font (Улучшенный русский шрифт)</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/EnotikSergo/myworkshopfiles?appid=1281930">EnotikSergo</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">This mod replaces the ugly vanilla Russian font with a beautiful Cyrillic version of Andy Bold (the font that the game uses for English), which fits this game perfectly and, most importantly, doesn't make your anyone's eyes bleed. CREDITS Translators Team-...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2829242966" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2829242966', '1281930' );" id="SubscribeItemBtn2829242966" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2829242966", false, {"id":"2829242966","title":"Better Russian Font (\u0423\u043b\u0443\u0447\u0448\u0435\u043d\u043d\u044b\u0439 \u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u0448\u0440\u0438\u0444\u0442)","description":"This mod replaces the ugly vanilla Russian font with a beautiful Cyrillic version of Andy Bold (the font that the game uses for English), which fits this game perfectly and, most importantly, doesn't make your anyone's eyes bleed. CREDITS Translators Team-...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_3003323203" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3003323203"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/32194128403767422/7301083E9D3B02A2746A6BB2244B526654BE65AD/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3003323203"><div class="workshopItemTitle">Boss Intros</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/DiceID/myworkshopfiles?appid=1281930">Dice</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">This is an RPG-like mod which Displays the Boss's title and subtitle with a nice typing and explosion animation and sound effects when spawning a boss. Supports over 135 bosses from: Vanilla Thorium Fargos's Souls Calamity Calamity Catalyst Calamity Wrath ...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_3003323203" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '3003323203', '1281930' );" id="SubscribeItemBtn3003323203" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_3003323203", false, {"id":"3003323203","title":"Boss Intros","description":"This is an RPG-like mod which Displays the Boss's title and subtitle with a nice typing and explosion animation and sound effects when spawning a boss. Supports over 135 bosses from: Vanilla Thorium Fargos's Souls Calamity Calamity Catalyst Calamity Wrath ...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2687866031" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2687866031"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/1902224989954754422/EAAAA261CA3A0F4230BF876930D2F9A067BA46CB/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2687866031"><div class="workshopItemTitle">Census - Town NPC Checklist</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198025715866/myworkshopfiles?appid=1281930">javidpack</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc"><a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fi.imgur.com%2FW2c5CX6.gif" target="_blank" rel=" noopener" >https://i.imgur.com/W2c5CX6.gif</a> Overview Census - Town NPC Checklist modifies the housing panel to show missing townspeople. A &quot;✓&quot; signifies that the conditions for spawning that npc have been fulfilled. An &quot;X&quot; means that conditions have not been fulfilled...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2687866031" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2687866031', '1281930' );" id="SubscribeItemBtn2687866031" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2687866031", false, {"id":"2687866031","title":"Census - Town NPC Checklist","description":"https:\/\/i.imgur.com\/W2c5CX6.gif Overview Census - Town NPC Checklist modifies the housing panel to show missing townspeople. A &quot;\u2713&quot; signifies that the conditions for spawning that npc have been fulfilled. An &quot;X&quot; means that conditions have not been fulfilled","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_3478363753" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3478363753"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/11371724875183394169/F1210C5192CAA16E5576B0270D082C2A93E28751/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3478363753"><div class="workshopItemTitle">DAYBREAK</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/steviegt6/myworkshopfiles?appid=1281930">tomat</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">DAYBREAK is a library mod. It does nothing on its own! Only use this if a mod depends on it. For more information: - <a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2Fgold-meridian%2Fdaybreak-mod" target="_blank" rel=" noopener" >https://github.com/gold-meridian/daybreak-mod</a> - <a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fdiscord.gg%2F6Fm4ZTHVub" target="_blank" rel=" noopener" >https://discord.gg/6Fm4ZTHVub</a> Developed By tomat...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_3478363753" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '3478363753', '1281930' );" id="SubscribeItemBtn3478363753" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_3478363753", false, {"id":"3478363753","title":"DAYBREAK","description":"DAYBREAK is a library mod. It does nothing on its own! Only use this if a mod depends on it. For more information: - https:\/\/github.com\/gold-meridian\/daybreak-mod - https:\/\/discord.gg\/6Fm4ZTHVub Developed By tomat","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2802867430" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2802867430"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/13781426650347755582/EE26D28499D4901AC831B1CAF44884F170F85E8E/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2802867430"><div class="workshopItemTitle">Fargo's Best of Both Worlds</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198096315536/myworkshopfiles?appid=1281930">Fargowilta</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">This mod allows you to choose various world gen options. Several are usually found in secret seeds and some totally unique ones. Several pieces of world gen can also be multiplied or toggled off completely. Currently you can: Multiply: -Trees -Living Trees...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2802867430" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2802867430', '1281930' );" id="SubscribeItemBtn2802867430" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2802867430", false, {"id":"2802867430","title":"Fargo's Best of Both Worlds","description":"This mod allows you to choose various world gen options. Several are usually found in secret seeds and some totally unique ones. Several pieces of world gen can also be multiplied or toggled off completely. Currently you can: Multiply: -Trees -Living Trees...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2815540735" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2815540735"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/14809885494270690911/314B7ABA5B613FD3675EB394F1BEFA2155CE66FD/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2815540735"><div class="workshopItemTitle">Fargo's Souls: Returnal</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198096315536/myworkshopfiles?appid=1281930">Fargowilta</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Fargo's Souls Mod is a content mod that adds the powerful Enchantments and Souls accessories, as well as a variety of bosses and minibosses. Features the Eternity Mode, a mode that reworks many parts of the game and adds exciting challenge! If you intend t...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2815540735" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2815540735', '1281930' );" id="SubscribeItemBtn2815540735" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2815540735", false, {"id":"2815540735","title":"Fargo's Souls: Returnal","description":"Fargo's Souls Mod is a content mod that adds the powerful Enchantments and Souls accessories, as well as a variety of bosses and minibosses. Features the Eternity Mode, a mode that reworks many parts of the game and adds exciting challenge! If you intend t...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2822950837" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2822950837"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/13271120791555545968/5CB5E017B3D5E2BBA0983FDD07047705CDC94976/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2822950837"><div class="workshopItemTitle">Fancy Lighting</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/SteamProfileOfRex/myworkshopfiles?appid=1281930">Rex</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Fancy Lighting improves the game's lighting and graphics! Features Smooth lighting Ambient occlusion Accurate shadows Improved sky and cloud rendering Auto-generated normal maps HDR rendering (tone mapped to SDR) Bloom and depth of field Camera mode compat...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2822950837" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2822950837', '1281930' );" id="SubscribeItemBtn2822950837" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2822950837", false, {"id":"2822950837","title":"Fancy Lighting","description":"Fancy Lighting improves the game's lighting and graphics! Features Smooth lighting Ambient occlusion Accurate shadows Improved sky and cloud rendering Auto-generated normal maps HDR rendering (tone mapped to SDR) Bloom and depth of field Camera mode compat...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2782337219" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2782337219"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/17722868137135662163/9A35D52C14A721797BF001349BAD6C416BAB343F/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2782337219"><div class="workshopItemTitle">Fargo's Music Mod</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/terrynmuse/myworkshopfiles?appid=1281930">The Terry</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">This mod contains music for Fargo's Souls Mod. Credit to the original composers: Yuri O, ProVGM, Zentaque, Azathoth, and Sakuzyo/削除. Developed By Fargo &amp; Terry &amp; Javyz...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2782337219" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2782337219', '1281930' );" id="SubscribeItemBtn2782337219" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2782337219", false, {"id":"2782337219","title":"Fargo's Music Mod","description":"This mod contains music for Fargo's Souls Mod. Credit to the original composers: Yuri O, ProVGM, Zentaque, Azathoth, and Sakuzyo\/\u524a\u9664. Developed By Fargo &amp; Terry &amp; Javyz","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2570931073" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2570931073"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/15136947687361688678/87743A3FA53156179059E0950C43F5670BF2A5ED/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2570931073"><div class="workshopItemTitle">Fargo's Mutant Mod</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198096315536/myworkshopfiles?appid=1281930">Fargowilta</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">A Quality of Life mod that adds various configurable adjustments and additions to provide information and convenience. ALL features of this mod can be toggled in the Config menu. Some features include: - Adds several town NPCs, selling rare enemy spawn boo...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2570931073" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2570931073', '1281930' );" id="SubscribeItemBtn2570931073" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2570931073", false, {"id":"2570931073","title":"Fargo's Mutant Mod","description":"A Quality of Life mod that adds various configurable adjustments and additions to provide information and convenience. ALL features of this mod can be toggled in the Config menu. Some features include: - Adds several town NPCs, selling rare enemy spawn boo...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_3119712528" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3119712528"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/2280574844117106261/C14D89D4FF42ED91B4BCF9ABB2FF5E1C449C7C52/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3119712528"><div class="workshopItemTitle">High FPS Support</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198051958189/myworkshopfiles?appid=1281930">Stellar</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Allows rendering the game at above 60FPS without affecting the speed of world simulation. This mod is entirely client-side. In singleplayer there are config settings to speed up or slow down the game for fun. This mod also contains a few optimizations that...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_3119712528" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '3119712528', '1281930' );" id="SubscribeItemBtn3119712528" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_3119712528", false, {"id":"3119712528","title":"High FPS Support","description":"Allows rendering the game at above 60FPS without affecting the speed of world simulation. This mod is entirely client-side. In singleplayer there are config settings to speed up or slow down the game for fun. This mod also contains a few optimizations that...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_3222493606" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3222493606"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/18293149165032677078/C6C179B8CD76743C4E96BC7EE3AB5BCDF8DC2D7F/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3222493606"><div class="workshopItemTitle">Luminance</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198981014900/myworkshopfiles?appid=1281930">Lucille</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Luminance is a library mod that provides a range of useful features to mods. For more information, check the github . Developed By Lucille Karma...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_3222493606" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '3222493606', '1281930' );" id="SubscribeItemBtn3222493606" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_3222493606", false, {"id":"3222493606","title":"Luminance","description":"Luminance is a library mod that provides a range of useful features to mods. For more information, check the github . Developed By Lucille Karma","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2563309347" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/12174576115002990045/0E0480EF57D34751B7BAA6863DE8304FAB99CB23/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347"><div class="workshopItemTitle">Magic Storage</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/absoluteAquarian/myworkshopfiles?appid=1281930">absoluteAquarian</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Are you tired of having a mess of chests in your base? Never remember where you put your items, and have to run across your entire house to get from chest to chest? This mod will solve all of your problems! This mod offers a solution to storage problems on...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2563309347" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2563309347', '1281930' );" id="SubscribeItemBtn2563309347" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2563309347", false, {"id":"2563309347","title":"Magic Storage","description":"Are you tired of having a mess of chests in your base? Never remember where you put your items, and have to run across your entire house to get from chest to chest? This mod will solve all of your problems! This mod offers a solution to storage problems on...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2822937879" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2822937879"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/1832416666440637803/48D4F69893684AAFE635162179DABF13B4C1682E/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2822937879"><div class="workshopItemTitle">Multiplayer Boss-Fight Stats</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/Seedonator/myworkshopfiles?appid=1281930">Seedonator</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/4-star.png?v=2" />
+								<div class="workshopItemShortDesc">This mod sends the follow stats in chat after a bossfight ends: Damage Dealt Damage Taken Death Count/Time Alive (can choose one in the config) Average DPS You can also use a keybind to send stats so far mid-bossfight. Changelog 0.4.10: Updated worm boss d...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2822937879" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2822937879', '1281930' );" id="SubscribeItemBtn2822937879" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2822937879", false, {"id":"2822937879","title":"Multiplayer Boss-Fight Stats","description":"This mod sends the follow stats in chat after a bossfight ends: Damage Dealt Damage Taken Death Count\/Time Alive (can choose one in the config) Average DPS You can also use a keybind to send stats so far mid-bossfight. Changelog 0.4.10: Updated worm boss d...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2565639705" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2565639705"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/1831291314474416225/4E1B2BAC97B2C141A114FE192178F227711F52ED/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2565639705"><div class="workshopItemTitle">Ore Excavator (1.4.3/1.4.4 Veinminer)</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/CrazyContraption/myworkshopfiles?appid=1281930">CrazyContraption</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Welcome to Ore Excavator! - Last Updated August 14th, 2024 Found an issue? Join our Discord and help report it: <a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fdiscord.gg%2FFtrsRtPe6h" target="_blank" rel=" noopener" >https://discord.gg/FtrsRtPe6h</a> <a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=http%3A%2F%2Fi.imgur.com%2FoEtvFdv.pnghttp%3A%2F%2Fi.imgur.com%2FaJmBEpZ.pnghttp%3A%2F%2Fi.imgur.com%2FMftyk3C.pnghttp%3A%2F%2Fi.imgur.com%2Fesb4e" target="_blank" rel=" noopener" >http://i.imgur.com/oEtvFdv.pnghttp://i.imgur.com/aJmBEpZ.pnghttp://i.imgur.com/Mftyk3C.pnghttp://i.imgur.com/esb4e</a>...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2565639705" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2565639705', '1281930' );" id="SubscribeItemBtn2565639705" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2565639705", false, {"id":"2565639705","title":"Ore Excavator (1.4.3\/1.4.4 Veinminer)","description":"Welcome to Ore Excavator! - Last Updated August 14th, 2024 Found an issue? Join our Discord and help report it: https:\/\/discord.gg\/FtrsRtPe6h http:\/\/i.imgur.com\/oEtvFdv.pnghttp:\/\/i.imgur.com\/aJmBEpZ.pnghttp:\/\/i.imgur.com\/Mftyk3C.pnghttp:\/\/i.imgur.com\/esb4e...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2831360228" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2831360228"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/1870698722434020121/B760EE18431BEFA752CFBC34D2A273B57006D900/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2831360228"><div class="workshopItemTitle">Project tRU</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/RazzSG/myworkshopfiles?appid=1281930">Yum</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">The mod doesn't add new content! Обо всех изменениях в русификаторе вы можете узнать на нашем Дискорд сервере ...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2831360228" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2831360228', '1281930' );" id="SubscribeItemBtn2831360228" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2831360228", false, {"id":"2831360228","title":"Project tRU","description":"The mod doesn't add new content! \u041e\u0431\u043e \u0432\u0441\u0435\u0445 \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f\u0445 \u0432 \u0440\u0443\u0441\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440\u0435 \u0432\u044b \u043c\u043e\u0436\u0435\u0442\u0435 \u0443\u0437\u043d\u0430\u0442\u044c \u043d\u0430 \u043d\u0430\u0448\u0435\u043c \u0414\u0438\u0441\u043a\u043e\u0440\u0434 \u0441\u0435\u0440\u0432\u0435\u0440\u0435 ","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2797518634" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2797518634"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/10630789100653305228/A8C708C5A120C94DD99A67B553EBA32FC32A1421/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2797518634"><div class="workshopItemTitle">Quality of Terraria</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/487666123/myworkshopfiles?appid=1281930">太阳照常升起</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Communication and Feedback Join our Discord to report bugs and get replied quickly! Only some functions are enabled by default, please check mod config for details <a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fi.imgur.com%2Fki1CPZe.gif" target="_blank" rel=" noopener" >https://i.imgur.com/ki1CPZe.gif</a> Mod Items You can use Recipe Browser Mod to check their sour...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2797518634" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2797518634', '1281930' );" id="SubscribeItemBtn2797518634" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2797518634", false, {"id":"2797518634","title":"Quality of Terraria","description":"Communication and Feedback Join our Discord to report bugs and get replied quickly! Only some functions are enabled by default, please check mod config for details https:\/\/i.imgur.com\/ki1CPZe.gif Mod Items You can use Recipe Browser Mod to check their sour...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2816999612" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2816999612"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/15251613189273798993/2A27CCCED45F3EF327A46CE5CB6A0917CD829230/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2816999612"><div class="workshopItemTitle">Recipe Browser &amp;&amp; Magic Storage</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198063626892/myworkshopfiles?appid=1281930">Kinoler</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Allows you to filter items in your magic storage according to the selected item in the Recipe browser. Magic storage: Filters if the crafting or the storage panel is open. Recipe browser: Filters when the item selected in one of Recipe list, Ingrigient lis...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2816999612" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2816999612', '1281930' );" id="SubscribeItemBtn2816999612" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2816999612", false, {"id":"2816999612","title":"Recipe Browser &amp;&amp; Magic Storage","description":"Allows you to filter items in your magic storage according to the selected item in the Recipe browser. Magic storage: Filters if the crafting or the storage panel is open. Recipe browser: Filters when the item selected in one of Recipe list, Ingrigient lis...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2815010161" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2815010161"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/14304766573865980372/074964428B59C39A0FB8A75F2B3751CB0093C0E1/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2815010161"><div class="workshopItemTitle">Shared World Map</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198042504415/myworkshopfiles?appid=1281930">Jake</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Shared World Map is a mod that allows players to share what they've explored on any world. Features: Share previously explored sections of your map by selecting the desired region on your fullscreen map. Share all map data currently revealed with the press...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2815010161" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2815010161', '1281930' );" id="SubscribeItemBtn2815010161" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2815010161", false, {"id":"2815010161","title":"Shared World Map","description":"Shared World Map is a mod that allows players to share what they've explored on any world. Features: Share previously explored sections of your map by selecting the desired region on your fullscreen map. Share all map data currently revealed with the press...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2619954303" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2619954303"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/1853809508481651551/19816B6CFAF6626FFD879C40DB8F00B6BB7A0B3B/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2619954303"><div class="workshopItemTitle">Recipe Browser</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/profiles/76561198025715866/myworkshopfiles?appid=1281930">javidpack</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc"><a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fi.imgur.com%2FW2c5CX6.gif" target="_blank" rel=" noopener" >https://i.imgur.com/W2c5CX6.gif</a> Recipe Browser! Recipe Browser is an indispensable mod for any player. It provides a service to the user that the Guide could only dream of providing. <a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fi.imgur.com%2F420S4WA.gif" target="_blank" rel=" noopener" >https://i.imgur.com/420S4WA.gif</a> With Recipe Browser, you have access to p...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2619954303" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2619954303', '1281930' );" id="SubscribeItemBtn2619954303" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2619954303", false, {"id":"2619954303","title":"Recipe Browser","description":"https:\/\/i.imgur.com\/W2c5CX6.gif Recipe Browser! Recipe Browser is an indispensable mod for any player. It provides a service to the user that the Guide could only dream of providing. https:\/\/i.imgur.com\/420S4WA.gif With Recipe Browser, you have access to p...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_2828370879" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2828370879"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/8548984099713168/3E651A1012D2714D436370B9EB47D3C351054950/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2828370879"><div class="workshopItemTitle">Shop Expander</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/ExterminatorX/myworkshopfiles?appid=1281930">Exterminator</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Shop expander aims to solve a problem encountered by many players using multiple large mods. Town NPCs have a limited amount of free shop inventory space. When multiple different mods add items to a single vanilla NPC's shop, it can overflow, causing any a...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_2828370879" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '2828370879', '1281930' );" id="SubscribeItemBtn2828370879" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_2828370879", false, {"id":"2828370879","title":"Shop Expander","description":"Shop expander aims to solve a problem encountered by many players using multiple large mods. Town NPCs have a limited amount of free shop inventory space. When multiple different mods add items to a single vanilla NPC's shop, it can overflow, causing any a...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_3403460014" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3403460014"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/12851848606638231159/73E25251134A6A9757ACAD7573AB3FDAA4F1FA3C/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3403460014"><div class="workshopItemTitle">SilkyUI</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/487666123/myworkshopfiles?appid=1281930">太阳照常升起</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">一个 UI 类库，提供一些 UI 组件 可以方便的快速创建游戏 UI 对 Flexbox 进行部分实现 三种定位模式: Absolute positioning Relative positioning Sticky positioning 拖动，滚动无需 Recalculate UI 降低一些性能消耗. 目前还未确定结构，随时可能重构，使用需要承担重构风险。 Developed By 太阳照常升起...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_3403460014" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '3403460014', '1281930' );" id="SubscribeItemBtn3403460014" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_3403460014", false, {"id":"3403460014","title":"SilkyUI","description":"\u4e00\u4e2a UI \u7c7b\u5e93\uff0c\u63d0\u4f9b\u4e00\u4e9b UI \u7ec4\u4ef6 \u53ef\u4ee5\u65b9\u4fbf\u7684\u5feb\u901f\u521b\u5efa\u6e38\u620f UI \u5bf9 Flexbox \u8fdb\u884c\u90e8\u5206\u5b9e\u73b0 \u4e09\u79cd\u5b9a\u4f4d\u6a21\u5f0f: Absolute positioning Relative positioning Sticky positioning \u62d6\u52a8\uff0c\u6eda\u52a8\u65e0\u9700 Recalculate UI \u964d\u4f4e\u4e00\u4e9b\u6027\u80fd\u6d88\u8017. \u76ee\u524d\u8fd8\u672a\u786e\u5b9a\u7ed3\u6784\uff0c\u968f\u65f6\u53ef\u80fd\u91cd\u6784\uff0c\u4f7f\u7528\u9700\u8981\u627f\u62c5\u91cd\u6784\u98ce\u9669\u3002 Developed By \u592a\u9633\u7167\u5e38\u5347\u8d77","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+						<div data-panel="{&quot;type&quot;:&quot;PanelGroup&quot;}" id="sharedfile_3703340292" class="collectionItem">
+			<div class="workshopItem">
+			<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3703340292"><div class="workshopItemPreviewHolder  "><img class="workshopItemPreviewImage" src="https://images.steamusercontent.com/ugc/13620865754162533636/2D5A4DAC2F0BAD27442293DF80FE2564928BB309/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"></div></a>
+			</div>
+			<div class="collectionItemDetails">
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3703340292"><div class="workshopItemTitle">Split</div></a>
+				<div class="workshopItemAuthor">
+										Created by					<span class="workshopItemAuthorName"><a href="https://steamcommunity.com/id/instrex/myworkshopfiles?appid=1281930">instrex</a></span>
+				</div>
+												<img class="fileRating " src="https://community.akamai.steamstatic.com/public/images/sharedfiles/5-star.png?v=2" />
+								<div class="workshopItemShortDesc">Split Mod is a global expansion, aimed to provide wholesome and fresh experience without breaking the game's charm and ambience. Craft fun weapons, fight bosses with bizarre personalities, explore new world structures - and more! Features &gt; Stranded Ship -...</div>
+			</div>
+
+							<div class="subscriptionControls" >
+					<span class="action_wait" id="action_wait_3703340292" style="display: none;"><img src="https://community.akamai.steamstatic.com/public/images/login/throbber.gif"></span>
+					<a onclick="SubscribeCollectionItem( '3703340292', '1281930' );" id="SubscribeItemBtn3703340292" class="general_btn subscribe ">
+						<div class="subscribeIcon"></div>
+					</a>
+				</div>
+								</div>
+					<script>
+				SharedFileBindMouseHover( "sharedfile_3703340292", false, {"id":"3703340292","title":"Split","description":"Split Mod is a global expansion, aimed to provide wholesome and fresh experience without breaking the game's charm and ambience. Craft fun weapons, fight bosses with bizarre personalities, explore new world structures - and more! Features &gt; Stranded Ship -...","user_subscribed":false,"user_favorited":false,"played":false,"appid":1281930} );
+			</script>
+								</div>
+			</div>
+			
+			
+			<div style="clear: inline-start"></div>
+		
+		</div>
+
+	</div>
+
+	</div>
+
+<br clear="all" />
+<br />
+
+</div>
+
+<div id="previewImageEnlarged" class="modal_frame_image" style="display:none;">
+	<div class="modal_box_preview_image">
+		<div class="modal_close_image"><a onclick="hideModal( 'previewImageEnlarged' );"><img src="https://community.akamai.steamstatic.com/public/images/x9x9.gif" width="9" height="9" border="0" alt="Close" /></a></div>
+		<div><img id="enlargedImage" src="https://community.akamai.steamstatic.com/public/images/trans.gif"></div>
+	</div>
+</div>
+
+<div id="ShareOnSteamDialog" style="display: none">
+	<div id="ShareOnSteamDialogContents"></div>
+</div>
+
+<div id="SharePopup" style="display: none">
+	<div class="share_ctn">
+		<a class="share_controls_steam" onclick="ShareOnSteam();">
+			<span>Share to your Steam activity feed</span>
+		</a>
+		<div class="share_controls_other">
+			<div class="shareItemLink"><a class="btn_grey_black btn_medium" id="SharePopupLink_Facebook" href="" title="Share on Facebook"><span><img src="https://community.akamai.steamstatic.com/public/images//social/facebook_large.png"></span></a></div>
+			<div class="shareItemLink"><a class="btn_grey_black btn_medium" id="SharePopupLink_Twitter" href="" title="Share on Twitter"><span><img src="https://community.akamai.steamstatic.com/public/images//social/twitter_large.png"></span></a></div>
+			<div class="shareItemLink"><a class="btn_grey_black btn_medium" id="SharePopupLink_Reddit" href="" title="Share on Reddit"><span><img src="https://community.akamai.steamstatic.com/public/images//social/reddit_large.png"></span></a></div>
+		</div>
+		<div style="clear: inline-start"></div>
+	</div>
+	<div class="share_controls_divider"></div>
+	<div class="share_controls_page_link">
+		<form onsubmit="return false;">
+			Link:&nbsp;<input type="input" id="SharePopupInput" value="" readonly="readonly" >
+		</form>
+	</div>
+</div>	<div id="NotLoggedInWarning" class="modal_frame" style="display: none">
+		<div class="modal_box">
+			<div class="modal_box_ctn">
+				<div class="notLoggedInText">You need to sign in or create an account to do that.</div>
+				<div class="notLoggedInButtons">
+					<a class="btn_green_white_innerfade btn_medium" href="https://steamcommunity.com/login/home/?goto=sharedfiles%2Ffiledetails%2F%3Fid%3D3793569180%26insideModal%3D0%26requirelogin%3D1"><span>Sign In</span></a>
+					<a class="btn_green_white_innerfade btn_medium" href="https://store.steampowered.com/join"><span>Create an Account</span></a>
+					<a class="btn_grey_black btn_medium" onclick="hideModal( 'NotLoggedInWarning' )"><span>Cancel</span></a>
+					<div style="clear: inline-start"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+<div id="PromptModal" class="modal_frame_tags" style="display:none;">
+	<div class="modal_top_band">
+		<div class="modal_close"><a onclick="hideModal( 'PromptModal' )"><img src="https://community.akamai.steamstatic.com/public/images/x9x9.gif" width="9" height="9" border="0" alt="Close" /></a></div>
+	</div>
+	<div class="modal_box">
+		<div class="updateKVTagsForm" id="PromptModalFormDiv">
+			<script>
+				function UpdateKVTagsSingle()
+				{
+					$('PromptModalForm').submit();
+				}
+			</script>
+			<form class="smallForm" method="POST" name="KVTagsUpdateFormSingle" id="PromptModalForm" action="https://steamcommunity.com/workshop/updatekvtags/" >
+				<input type="hidden" name="id" value="3793569180" />
+				<input type="hidden" name="sessionid" value="707931eb225e3bcac4d9e7dc" />
+
+				<div class="box">
+					<div class="itemBulletArrow"></div>
+					<div class="title" id="PromptTitle"></div>
+					<p class="description" id="PromptDescription"></p>
+					<input type="text" class="titleField" name="value" id="PromptValue">
+				</div>
+
+
+				<a class="btn_green_white_innerfade btn_medium button" href="javascript:UpdateKVTagsSingle();"><span>Update</span></a>
+
+				<div style="clear:both"></div>
+			</form>
+		</div>
+	</div>
+</div>
+<div class="hover" id="workshop_item_hover" style="position:absolute; display: none; left: 0px; top: 0px;" onmouseout="HideWorkshopItemHover( this, event, $('global_hover') )">
+	<div class="shadow_ul"></div><div class="shadow_top"></div><div class="shadow_ur"></div><div class="shadow_left"></div><div class="shadow_right"></div><div class="shadow_bl"></div><div class="shadow_bottom"></div><div class="shadow_br"></div>	<div class="hover_box shadow_content">
+		<div class="content" id="global_hover_content"></div>
+		<div id="hover_user_action_history" class="hover_user_action_history" style="display: none">
+			<div id="hover_subscribed" class="hover_user_action subscribed" style="display: none">Subscribed</div>
+			<div id="hover_favorited" class="hover_user_action favorited" style="display: none">Favorited</div>
+			<div id="hover_played" class="hover_user_action played" style="display: none">Played</div>
+		</div>
+		<div id="hover_subscriptions" style="display: none">
+			<div class="contentNoTopPadding">
+			</div>
+		</div>
+	</div>
+</div>
+		</div>	<!-- responsive_page_legacy_content -->
+
+				<script>
+			RecordAppImpression( 1281930, '2_100100_100101_100105' );
+		</script>
+		<div  data-featuretarget="footer"></div>
+	</div>	<!-- responsive_page_content -->
+
+</div>	<!-- responsive_page_frame -->
+</body>
+</html>

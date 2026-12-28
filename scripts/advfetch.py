@@ -1,0 +1,7 @@
+from util import *
+want='EurusSock BorealWoodEnchant CactusEnchant TungstenEnchant IronEnchant JungleEnchant MoltenEnchant AdamantiteEnchant MythrilEnchant BeeEnchant GelicWings AeolusBoots MutantAntibodies PrecisionSeal QueenStinger AgitatingLens SlimyShield PureHeart PungentEyeball BionomicCluster FlightMasterySoul SupersonicSoul BerserkerSoul SnipersSoul ArchWizardsSoul ConjuristsSoul UniverseSoul ColossusSoul UniverseCore DimensionSoul MasochistSoul TerrariaSoul StyxCrown StyxChestplate StyxLeggings OctopusBeak TreeChainsaw AcornCannon KamikazeSquirrelStaff TreeSword EnchantedLifeblade Lightslinger CrystallineCongregation KamikazePixieStaff SparklingLove StyxGazer ZephyrBoots SupremeDeathbringerFairy DubiousCircuitry CosmoForce TerraForce SoulOfTheUniverse CactusStaff TikiEnchant SpookyEnchant VortexEnchant NebulaEnchant SolarEnchant StardustEnchant'.split()
+def get(want):
+ batch([('cl'+os.path.basename(o),'https://raw.githubusercontent.com/Fargo-Team/FargosSoulsMod/v2.0.0.14/'+o) for o in tree() if os.path.basename(o).split('.')[0] in want and o.endswith(('.cs','.png'))])
+if __name__=='__main__':
+ batch([(l+'.json','https://raw.githubusercontent.com/TEdit/Terraria-Map-Editor/main/src/TEdit.Terraria/Data/Localization/'+l+'.json') for l in ['ru-RU','en-US']]+[('tditems','https://raw.githubusercontent.com/TEdit/Terraria-Map-Editor/main/src/TEdit.Terraria/Data/items.json')])
+ get(want)

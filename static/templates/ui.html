@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; connect-src 'none'">
+<title>TerraGuide · Masochist</title>
+<style>/*STYLE*/</style></head>
+<body><header><div class="bar" id="bar"></div></header>
+<main><div id="warning" role="status"></div><div id="view"></div></main>
+<dialog id="savebox"><form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+<h2>Сохранение</h2><p id="summary"></p>
+<div class="actions"><button onclick="download()">Экспорт JSON</button><button onclick="document.getElementById('upload').click()">Импорт JSON</button>
+<input hidden id="upload" type="file" accept=".json" onchange="upload(this)">
+<button class="danger" onclick="resetProgress()">Сбросить прогресс</button></div></dialog>
+<script>
+const db=/*DATA*/;
+/*LOGIC*/
+</script></body></html>

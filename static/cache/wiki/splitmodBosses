@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html class="client-nojs theme-auto view-light theme-light skin-theme-clientpref-day" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Bosses - Split Mod Wiki</title>
+<script>(function(){var className="client-js theme-auto view-light theme-light skin-theme-clientpref-day";var cookie=document.cookie.match(/(?:^|; )commons_enmwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"e8989c5d2dba6a09ddd9d362","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Bosses","wgTitle":"Bosses","wgCurRevisionId":4276,"wgRevisionId":4276,"wgArticleId":1937,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Pages using DynamicPageList3 dplvar parser function","Boss NPCs","Pages with broken file links"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Bosses","wgRelevantArticleId":1937,"wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgCargoDefaultQueryLimit":2000,"wgCargoMonthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgCiteReferencePreviewsActive":true,"wgCheckUserClientHintsHeadersJsApi":["architecture","bitness","brands","fullVersionList","mobile","model","platform","platformVersion"]};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","skins.vector.styles.legacy":"ready","wgg.skins.vector.styles.search":"ready","jquery.makeCollapsible.styles":"ready","ext.CookieWarning.styles":"ready","oojs-ui-core.styles":"ready","oojs-ui.styles.indicators":"ready","mediawiki.widgets.styles":"ready","oojs-ui-core.icons":"ready","ext.removeredlinks.styles":"ready","ext.usergroupbadges.styles":"ready","ext.globalui.styles":"ready"};RLPAGEMODULES=["site","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","skins.vector.legacy.js","ext.CookieWarning","ext.removeredlinks","ext.themes.switcher","ext.gadget.vectorScripts","mmv.bootstrap","ext.checkUser.clientHints","ext.globalui"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/load.php?lang=en&amp;modules=ext.CookieWarning.styles%7Cext.globalui.styles%7Cext.removeredlinks.styles%7Cext.usergroupbadges.styles%7Cjquery.makeCollapsible.styles%7Cmediawiki.widgets.styles%7Coojs-ui-core.icons%2Cstyles%7Coojs-ui.styles.indicators%7Cskins.vector.styles.legacy%7Cwgg.skins.vector.styles.search&amp;only=styles&amp;skin=vector">
+<script async="" src="/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector">
+<script async="" src="/load.php?lang=en&amp;skin=vector&amp;modules=ext.themes.apply&amp;only=scripts&amp;skin=vector&amp;raw=1"></script>
+<meta name="generator" content="MediaWiki 1.43.6">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="The Split Mod expands on the number of bosses that can be challenged throughout the game, each featuring unique AI and drops. The mod currently adds 7 new boss encounters.&#10;In Expert Mode, bosses drop Treasure Bags, which contain Expert-exclusive items in addition to their normal drops. However, many...">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<style type="text/css">@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}</style>
+<link rel="apple-touch-icon" href="/images/4/4a/Site-favicon.ico">
+<link rel="icon" href="/images/Site-favicon.ico?ba15f8">
+<link rel="shortcut icon" href="/images/Site-favicon.ico?ba15f8">
+<link rel="search" type="application/opensearchdescription+xml" href="/rest.php/v1/search" title="Split Mod Wiki (en)">
+<link rel="EditURI" type="application/rsd+xml" href="https://splitmod.wiki.gg/api.php?action=rsd">
+<link rel="canonical" href="https://splitmod.wiki.gg/wiki/Bosses">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0">
+<link rel="alternate" type="application/atom+xml" title="Split Mod Wiki Atom feed" href="/wiki/Special:RecentChanges?feed=atom">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bosses">
+<meta property="og:site_name" content="Split Mod Wiki">
+<meta property="og:url" content="https://splitmod.wiki.gg/wiki/Bosses">
+<meta property="og:image" content="https://splitmod.wiki.gg/images/Paraffin.gif?5bf47a">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="743">
+<meta property="og:description" content="The Split Mod expands on the number of bosses that can be challenged throughout the game, each featuring unique AI and drops. The mod currently adds 7 new boss encounters.&#10;In Expert Mode, bosses drop Treasure Bags, which contain Expert-exclusive items in addition to their normal drops. However, many...">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Bosses","headline":"Bosses","mainEntityOfPage":"Bosses","url":"https://splitmod.wiki.gg/wiki/Bosses","image":{"@type":"ImageObject","url":"https://splitmod.wiki.gg/images/Paraffin.gif?5bf47a"},"description":"The Split Mod expands on the number of bosses that can be challenged throughout the game, each featuring unique AI and drops. The mod currently adds 7 new boss encounters.\nIn Expert Mode, bosses drop Treasure Bags, which contain Expert-exclusive items in addition to their normal drops. However, many...","datePublished":"2026-09-02T16:50:10Z","author":{"@type":"Organization","name":"Split Mod Wiki","url":"https://splitmod.wiki.gg/","logo":{"@type":"ImageObject","url":"https://splitmod.wiki.gg/images/Site-logo.png?282291"}},"publisher":{"@type":"Organization","name":"Split Mod Wiki","url":"https://splitmod.wiki.gg/","logo":{"@type":"ImageObject","url":"https://splitmod.wiki.gg/images/Site-logo.png?282291"}}}</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P68LVFKN');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body class="wgg-dom-version-1_43 skin-vector-legacy mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Bosses rootpage-Bosses skin-vector action-view skin--responsive"><header id="wgg-netbar" class="">
+	<div class="wgg-netbar__left">
+		<div class="wgg-netbar__logo">
+			<a href="/" aria-label="wiki.gg">
+				<img height=25 alt="wiki.gg logo" src="https://commons.wiki.gg/images/Network_header_logo.svg?feeba7">
+			</a>
+		</div>
+			<a
+			    class="wgg-netbar__deals-link"
+			    href="https://www.indiedeals.gg"
+			    target="_blank"
+			    rel="noopener"
+			    title="Indie game deals"
+			>
+			    <img class="wgg-netbar__deals-link__icon" src="https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f" alt="">
+			    <span class="wgg-netbar__deals-link__label">Indie game deals</span>
+			</a>
+	</div>
+
+	<nav class="wgg-netbar__user-links" aria-label="Personal tools">
+		<div id="p-personal" class="mw-portlet mw-portlet-personal"  >
+		    
+		    <ul>
+		            <li id="pt-createaccount" class="mw-list-item wgg-netbar__desktop-only"><a data-mw="interface" class=""  href="/wiki/Special:CreateAccount?returnto=Bosses" title="You are encouraged to create an account and log in; however, it is not mandatory"><span>Create account</span></a></li>
+		            <li id="pt-login" class="mw-list-item wgg-netbar__desktop-only"><a data-mw="interface" class=""  href="/wiki/Special:UserLogin?returnto=Bosses" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o"><span>Log in</span></a></li>
+		    </ul>
+		    
+		</div>
+
+		<div id="wgg-user-menu-overflow" class="wgg-netbar__dropdown wgg-netbar__mobile-only">
+			<input type="checkbox"
+				id="wgg-user-menu-overflow-checkbox"
+				role="button"
+				aria-haspopup="true"
+				aria-labelledby="wgg-user-menu-overflow-label"
+			>
+			<label
+				id="wgg-user-menu-overflow-label"
+		        for="wgg-user-menu-overflow-checkbox"
+				class="wgg-netbar__icon-button"
+			><span class="wgg-netbar-icon wgg-netbar-icon--overflow"></span><span>Toggle personal tools menu</span></label>
+
+			<div class="wgg-netbar__dropdown-content">
+				<div id="p-user-menu" class="mw-portlet mw-portlet-user-menu"  >
+				    
+				    <ul>
+				            <li id="pt-createaccount-overflow" class="mw-list-item wgg-netbar__mobile-only"><a data-mw="interface" class=""  href="/wiki/Special:CreateAccount?returnto=Bosses" title="You are encouraged to create an account and log in; however, it is not mandatory"><span>Create account</span></a></li>
+				            <li id="pt-login-overflow" class="mw-list-item wgg-netbar__mobile-only"><a data-mw="interface" class=""  href="/wiki/Special:UserLogin?returnto=Bosses" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o"><span>Log in</span></a></li>
+				    </ul>
+				    
+				</div>
+			</div>
+		</div>
+</nav>
+
+</header>
+
+<div id="mw-page-base" class="noprint"></div>
+<div id="mw-head-base" class="noprint"></div>
+<div class="content-wrapper">
+	<div id="mw-navigation">
+		<h2>Navigation menu</h2>
+		<div id="mw-head">
+			<div id="left-navigation">
+				
+<div id="p-namespaces" class="mw-portlet mw-portlet-namespaces vector-menu-tabs vector-menu-tabs-legacy vectorTabs vector-menu" aria-labelledby="p-namespaces-label"  >
+	<h3
+		id="p-namespaces-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Namespaces</span>
+	</h3>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			<li id="ca-nstab-main" class="selected mw-list-item"><a href="/wiki/Bosses" title="View the content page [c]" accesskey="c"><span>Page</span></a></li><li id="ca-talk" class="new mw-list-item"><a href="/wiki/Talk:Bosses?action=edit&amp;redlink=1" rel="discussion" class="new" title="Discussion about the content page (page does not exist) [t]" accesskey="t"><span>Discussion</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+				
+<div id="p-variants" class="mw-portlet mw-portlet-variants emptyPortlet vector-menu-dropdown vector-menu" aria-labelledby="p-variants-label"  >
+	<input type="checkbox"
+		id="p-variants-checkbox"
+		role="button"
+		aria-haspopup="true"
+		data-event-name="ui.dropdown-p-variants"
+		class="vector-menu-checkbox"
+		aria-labelledby="p-variants-label"
+	>
+	<label
+		id="p-variants-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">English</span>
+	</label>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+			</div>
+			<div id="right-navigation">
+				
+<div id="p-views" class="mw-portlet mw-portlet-views vector-menu-tabs vector-menu-tabs-legacy vectorTabs vector-menu" aria-labelledby="p-views-label"  >
+	<h3
+		id="p-views-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Views</span>
+	</h3>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			<li id="ca-view" class="selected mw-list-item"><a href="/wiki/Bosses"><span>Read</span></a></li><li id="ca-edit" class="mw-list-item"><a href="/wiki/Special:CreateAccount?warning=accountrequiredtoedit&amp;returnto=Bosses&amp;returntoquery=action%3Dedit" title="Edit this page [e]" accesskey="e"><span>Sign up to edit</span></a></li><li id="ca-viewsource" class="mw-list-item"><a href="/wiki/Bosses?action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e"><span>View source</span></a></li><li id="ca-history" class="mw-list-item"><a href="/wiki/Bosses?action=history" title="Past revisions of this page [h]" accesskey="h"><span>View history</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+				
+<div id="p-cactions" class="mw-portlet mw-portlet-cactions emptyPortlet vectorMenu vector-menu-dropdown vector-menu" aria-labelledby="p-cactions-label"  title="More options" >
+	<input type="checkbox"
+		id="p-cactions-checkbox"
+		role="button"
+		aria-haspopup="true"
+		data-event-name="ui.dropdown-p-cactions"
+		class="vector-menu-checkbox"
+		aria-labelledby="p-cactions-label"
+	>
+	<label
+		id="p-cactions-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">More</span>
+	</label>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<div class="vector-typeahead-search-container">
+		<div class="vector-typeahead-search-wrapper">
+			<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail">
+				<form action="/wiki/Special:Search" id="searchform" class="vector-search-box-form cdx-typeahead-search__form">
+					<div id="simpleSearch"
+						class="vector-search-box-inner cdx-search-input cdx-search-input--has-end-button cdx-typeahead-search__input"
+						 data-search-loc="header-navigation">
+						<div class="cdx-search-input__input-wrapper">
+							<div class="cdx-text-input">
+								<input class="vector-search-box-input cdx-text-input__input mw-searchInput"
+									 type="search" name="search" placeholder="Search Split Mod Wiki" aria-label="Search Split Mod Wiki" autocapitalize="sentences" spellcheck="false" title="Search Split Mod Wiki [f]" accesskey="f" id="searchInput"
+									
+								>
+							</div>
+						</div>
+					<button class="cdx-button cdx-search-input__end-button">
+						Search
+					</button>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+</div>
+
+			</div>
+		</div>
+		
+<div id="mw-panel">
+	<div id="p-logo" role="banner">
+		<a class="mw-wiki-logo" href="/"
+			title="Visit the main page"></a>
+	</div>
+	
+<div id="p-navigation" class="mw-portlet mw-portlet-navigation vector-menu-portal portal vector-menu" aria-labelledby="p-navigation-label"  >
+	<h3
+		id="p-navigation-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Navigation</span>
+	</h3>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x"><span>Random page</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-Resources" class="mw-portlet mw-portlet-Resources vector-menu-portal portal vector-menu" aria-labelledby="p-Resources-label"  >
+	<h3
+		id="p-Resources-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Resources</span>
+	</h3>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			<li id="n-Mod-progression" class="mw-list-item"><a href="/wiki/Mod_progression"><span>Mod progression</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-Items" class="mw-portlet mw-portlet-Items vector-menu-portal portal vector-menu" aria-labelledby="p-Items-label"  >
+	<h3
+		id="p-Items-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Items</span>
+	</h3>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			<li id="n-Accessories" class="mw-list-item"><a href="/wiki/Accessories"><span>Accessories</span></a></li><li id="n-Armor" class="mw-list-item"><a href="/wiki/Armor"><span>Armor</span></a></li><li id="n-Drops" class="mw-list-item"><a href="/wiki/Drops"><span>Drops</span></a></li><li id="n-Tools" class="mw-list-item"><a href="/wiki/Tools"><span>Tools</span></a></li><li id="n-Weapons" class="mw-list-item"><a href="/wiki/Weapons"><span>Weapons</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-Characters" class="mw-portlet mw-portlet-Characters vector-menu-portal portal vector-menu" aria-labelledby="p-Characters-label"  >
+	<h3
+		id="p-Characters-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Characters</span>
+	</h3>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			<li id="n-Bosses" class="mw-list-item"><a href="/wiki/Bosses"><span>Bosses</span></a></li><li id="n-Critters" class="mw-list-item"><a href="/wiki/Critters"><span>Critters</span></a></li><li id="n-Enemies" class="mw-list-item"><a href="/wiki/Enemies"><span>Enemies</span></a></li><li id="n-NPCs" class="mw-list-item"><a href="/wiki/NPCs"><span>NPCs</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wiki.gg" class="mw-portlet mw-portlet-wiki_gg vector-menu-portal portal vector-menu" aria-labelledby="p-wiki.gg-label"  >
+	<h3
+		id="p-wiki.gg-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">wiki.gg</span>
+	</h3>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			<li id="n-sidebar-support-wiki" class="mw-list-item"><a href="https://support.wiki.gg/wiki/"><span>Support wiki</span></a></li><li id="n-help-mediawiki" class="mw-list-item"><a href="https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Contents"><span>Help about MediaWiki</span></a></li><li id="n-wikigg-socialmedia-jointext-sidebar" class="mw-list-item"><a href="https://discord.gg/rTnST57tuW" rel="nofollow"><span>Get wiki.gg platform help</span></a></li><li id="n-sidebar-special-pages" class="mw-list-item"><a href="/wiki/Special:SpecialPages"><span>More useful pages!</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="mw-portlet mw-portlet-tb vector-menu-portal portal vector-menu" aria-labelledby="p-tb-label"  >
+	<h3
+		id="p-tb-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Tools</span>
+	</h3>
+	<div class="vector-menu-content body">
+		
+		<ul class="vector-menu-content-list menu">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Bosses" title="A list of all wiki pages that link here [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Bosses" rel="nofollow" title="Recent changes in pages linked from this page"><span>Related changes</span></a></li><li id="t-newpage" class="mw-list-item"><a href="/wiki/Special:NewPage" accesskey="]"><span>New page</span></a></li><li id="t-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li><li id="t-print" class="mw-list-item"><a href="javascript:print();" rel="alternate" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li><li id="t-info" class="mw-list-item"><a href="/wiki/Bosses?action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cargopagevalueslink" class="mw-list-item"><a href="/wiki/Bosses?action=dbdata"><span>Database data</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+</div>
+
+	</div>
+	<div id="content" class="mw-body" role="main">
+		<aside id="wikigg-sl-header" data-mw="WggShowcaseLayout">
+        <div
+            class="wikigg-showcase__unit wikigg-showcase__reserved--lb"
+            data-wgg-unit-type="internal"
+        ></div>
+</aside>
+
+		<div class="content-body">
+			<main>
+				<a id="top"></a>
+				<div id="siteNotice"></div>
+				<div class="mw-indicators">
+				</div>
+				<h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Bosses</span></h1>
+				<div id="bodyContent" class="vector-body">
+					<div id="siteSub" class="noprint">From Split Mod Wiki</div>
+					<div id="contentSub"></div>
+					<div id="contentSub2"></div>
+					
+					<div id="jump-to-nav"></div>
+					<a class="mw-jump-link" href="#mw-head">Jump to navigation</a>
+					<a class="mw-jump-link" href="#searchInput">Jump to search</a>
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p>The Split Mod expands on the number of <b>bosses</b> that can be challenged throughout the game, each featuring unique AI and drops. The mod currently adds 7 new boss encounters.
+</p><p>In <a href="/wiki/Expert_Mode" class="mw-redirect" title="Expert Mode">Expert Mode</a>, bosses drop <a href="/wiki/Treasure_Bags" title="Treasure Bags">Treasure Bags</a>, which contain <a href="/wiki/Expert-exclusive_content?action=edit&amp;redlink=1" class="new" title="Expert-exclusive content (page does not exist)" rel="nofollow">Expert-exclusive items</a> in addition to their normal drops. However, many bosses also have new and unique attacks providing players with new challenges to surmount if they hope to reap the rewards.
+</p><p>The Split Mod causes both Vanilla and its own bosses drop certain <a href="/wiki/Elements" title="Elements">elements</a>. Bosses drop three of their element on their initial defeat, and one on subsequent defeats.
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Pre-Hardmode_Bosses"><span class="tocnumber">1</span> <span class="toctext">Pre-Hardmode Bosses</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Spirit"><span class="tocnumber">1.1</span> <span class="toctext">Spirit</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#One-Shot"><span class="tocnumber">1.2</span> <span class="toctext">One-Shot</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Menace"><span class="tocnumber">1.3</span> <span class="toctext">Menace</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-5"><a href="#Hardmode_Bosses"><span class="tocnumber">2</span> <span class="toctext">Hardmode Bosses</span></a>
+<ul>
+<li class="toclevel-2 tocsection-6"><a href="#Paraffin"><span class="tocnumber">2.1</span> <span class="toctext">Paraffin</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Mirage"><span class="tocnumber">2.2</span> <span class="toctext">Mirage</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Insurgent"><span class="tocnumber">2.3</span> <span class="toctext">Insurgent</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Seth"><span class="tocnumber">2.4</span> <span class="toctext">Seth</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-10"><a href="#Mini-Bosses"><span class="tocnumber">3</span> <span class="toctext">Mini-Bosses</span></a>
+<ul>
+<li class="toclevel-2 tocsection-11"><a href="#Colossus"><span class="tocnumber">3.1</span> <span class="toctext">Colossus</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#Commando"><span class="tocnumber">3.2</span> <span class="toctext">Commando</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Breathtaker"><span class="tocnumber">3.3</span> <span class="toctext">Breathtaker</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Fairyfly"><span class="tocnumber">3.4</span> <span class="toctext">Fairyfly</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-15"><a href="#Boss_Progression"><span class="tocnumber">4</span> <span class="toctext">Boss Progression</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Pre-Hardmode_Bosses">Pre-Hardmode Bosses</span></h2>
+<h3><span class="mw-headline" id="Spirit"><a href="/wiki/Spirit" title="Spirit">Spirit</a></span></h3>
+<p><a href="/wiki/File:Spirit_Trophy_(placed).png" class="image"><img alt="Spirit Trophy (placed).png" src="/images/Spirit_Trophy_%28placed%29.png?a08486" decoding="async" loading="lazy" width="48" height="48" data-file-width="48" data-file-height="48" /></a>
+</p>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/Spirit" title="Spirit"><img alt="Spirit.gif" src="/images/thumb/Spirit.gif/100px-Spirit.gif?f156f6" decoding="async" loading="lazy" width="100" height="136" srcset="/images/Spirit.gif?f156f6 1.5x" data-file-width="118" data-file-height="160" /></a>
+</td>
+<td width="75%">
+<p><b><a href="/wiki/Spirit" title="Spirit">Spirit</a></b> is an early game boss with 
+2,400&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">3,900</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">4,837</abbr></b> health summoned with the <a href="/wiki/Suspicious_Looking_Gizmo" title="Suspicious Looking Gizmo">Suspicious Looking Gizmo</a> during the <a href="/wiki/Night?action=edit&amp;redlink=1" class="new" title="Night (page does not exist)" rel="nofollow">Night</a>. Defeating The Spirit is required for the <a href="/wiki/Collector" title="Collector">Collector</a> to move in.
+</p>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="One-Shot"><a href="/wiki/One-Shot" title="One-Shot">One-Shot</a></span></h3>
+<p><a href="/wiki/File:One_Shot_Trophy_(placed).png" class="image"><img alt="One Shot Trophy (placed).png" src="/images/One_Shot_Trophy_%28placed%29.png?a078e0" decoding="async" loading="lazy" width="48" height="48" data-file-width="48" data-file-height="48" /></a>
+</p>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/One_Shot" title="One Shot"><img alt="One-Shot.png" src="/images/One-Shot.png?2d956b" decoding="async" loading="lazy" width="70" height="93" data-file-width="60" data-file-height="80" /></a>
+</td>
+<td width="75%">
+<p><b><a href="/wiki/One-Shot" title="One-Shot">One-Shot</a></b> is a mid pre-hardmode boss with 
+4,000&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">6,500</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">8,062</abbr></b> health summoned by breaking an <a href="/wiki/Ice_Prison" title="Ice Prison">Ice Prison</a> or with the <a href="/wiki/Snow_Beacon" title="Snow Beacon">Snow Beacon</a> at the <a href="/wiki/Stranded_ship?action=edit&amp;redlink=1" class="new" title="Stranded ship (page does not exist)" rel="nofollow">Stranded ship</a>.
+</p>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Menace"><a href="/wiki/Menace" title="Menace">Menace</a></span></h3>
+<p><a href="/wiki/File:Menace_Trophy_(placed).png" class="image"><img alt="Menace Trophy (placed).png" src="/images/Menace_Trophy_%28placed%29.png?42cf29" decoding="async" loading="lazy" width="48" height="48" data-file-width="48" data-file-height="48" /></a>
+</p>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/Menace" title="Menace"><img alt="Menace.gif" src="/images/thumb/Menace.gif/100px-Menace.gif?efcaeb" decoding="async" loading="lazy" width="100" height="113" srcset="/images/Menace.gif?efcaeb 1.5x" data-file-width="120" data-file-height="136" /></a>
+</td>
+<td width="75%">
+<p><b><a href="/wiki/Menace" title="Menace">Menace</a></b> is a mid pre-hardmode boss with 
+5,200&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">8,450</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">10,481</abbr></b> health summoned by talking to a <a href="/wiki/Menacing_Person?action=edit&amp;redlink=1" class="new" title="Menacing Person (page does not exist)" rel="nofollow">Menacing Person</a>, or to the Menace connected to the <a href="/wiki/Astrologist" title="Astrologist">Astrologist</a> at night. Defeating Menace is required for the <a href="/wiki/Astrologist" title="Astrologist">Astrologist</a> to move in.
+</p>
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Hardmode_Bosses">Hardmode Bosses</span></h2>
+<h3><span class="mw-headline" id="Paraffin"><a href="/wiki/Paraffin" title="Paraffin">Paraffin</a></span></h3>
+<p><a href="/wiki/File:Paraffin_Trophy_(placed).png" class="image"><img alt="Paraffin Trophy (placed).png" src="/images/Paraffin_Trophy_%28placed%29.png?306d2d" decoding="async" loading="lazy" width="48" height="48" data-file-width="48" data-file-height="48" /></a>
+</p>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/Paraffin" title="Paraffin"><img alt="Paraffin.gif" src="/images/Paraffin.gif?5bf47a" decoding="async" loading="lazy" width="160" height="99" data-file-width="160" data-file-height="99" /></a>
+</td>
+<td width="75%">
+<p><b><a href="/wiki/Paraffin" title="Paraffin">Paraffin</a></b> is an early hardmode boss with 
+18,000&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">31,500</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">41,625</abbr></b> health summoned by unlocking a <a href="/wiki/Tectonic_Cage?action=edit&amp;redlink=1" class="new" title="Tectonic Cage (page does not exist)" rel="nofollow">Tectonic Cage</a> with a <a href="/wiki/Tectonic_Key?action=edit&amp;redlink=1" class="new" title="Tectonic Key (page does not exist)" rel="nofollow">Tectonic Key</a> or with the <a href="/wiki/Sinister_Candle?action=edit&amp;redlink=1" class="new" title="Sinister Candle (page does not exist)" rel="nofollow">Sinister Candle</a> in <a href="/wiki/The_Underworld" class="mw-redirect" title="The Underworld">The Underworld</a>.
+</p>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Mirage"><a href="/wiki/Mirage" title="Mirage">Mirage</a></span></h3>
+<p><a href="/wiki/File:Mirage_Trophy_(placed).png" class="image"><img alt="Mirage Trophy (placed).png" src="/images/Mirage_Trophy_%28placed%29.png?2cab27" decoding="async" loading="lazy" width="48" height="48" data-file-width="48" data-file-height="48" /></a>
+</p>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/Mirage" title="Mirage"><img alt="Mirage.gif" src="/images/thumb/Mirage.gif/100px-Mirage.gif?a741c4" decoding="async" loading="lazy" width="100" height="115" srcset="/images/Mirage.gif?a741c4 1.5x" data-file-width="108" data-file-height="124" /></a>
+</td>
+<td width="75%">
+<p><b><a href="/wiki/Mirage" title="Mirage">Mirage</a></b> is a hardmode boss with 
+28,000&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">46,480</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">58,676</abbr></b> health summoned by interacting with a <a href="/wiki/Strange_Communicator?action=edit&amp;redlink=1" class="new" title="Strange Communicator (page does not exist)" rel="nofollow">Strange Communicator</a> or with the <a href="/wiki/Amber_Mirror?action=edit&amp;redlink=1" class="new" title="Amber Mirror (page does not exist)" rel="nofollow">Amber Mirror</a> in the 
+</p>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Insurgent"><a href="/wiki/Insurgent" title="Insurgent">Insurgent</a></span></h3>
+<p><a href="/wiki/File:Insurgent_Trophy_(placed).png" class="image"><img alt="Insurgent Trophy (placed).png" src="/images/Insurgent_Trophy_%28placed%29.png?c450d3" decoding="async" loading="lazy" width="48" height="48" data-file-width="48" data-file-height="48" /></a>
+</p>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/Insurgent" title="Insurgent"><img alt="Insurgent.gif" src="/images/thumb/Insurgent.gif/100px-Insurgent.gif?a0a12c" decoding="async" loading="lazy" width="100" height="100" srcset="/images/thumb/Insurgent.gif/150px-Insurgent.gif?a0a12c 1.5x, /images/Insurgent.gif?a0a12c 2x" data-file-width="168" data-file-height="168" /></a>
+</td>
+<td width="75%">
+<p><b><a href="/wiki/Insurgent" title="Insurgent">Insurgent</a></b> is a mid hardmode boss with 
+42,000&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">68,250</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">84,656</abbr></b> health summoned with a <a href="/wiki/Trusted_Key?action=edit&amp;redlink=1" class="new" title="Trusted Key (page does not exist)" rel="nofollow">Trusted Key</a>.
+</p>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Seth"><a href="/wiki/Seth" title="Seth">Seth</a></span></h3>
+<p><a href="/wiki/File:Seth_Trophy_(placed).png" class="image"><img alt="Seth Trophy (placed).png" src="/images/Seth_Trophy_%28placed%29.png?a3daae" decoding="async" loading="lazy" width="48" height="48" data-file-width="48" data-file-height="48" /></a>
+</p>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/Seth" title="Seth"><img alt="Seth.gif" src="/images/thumb/Seth.gif/300px-Seth.gif?5877a5" decoding="async" loading="lazy" width="300" height="160" srcset="/images/thumb/Seth.gif/450px-Seth.gif?5877a5 1.5x, /images/Seth.gif?5877a5 2x" data-file-width="578" data-file-height="309" /></a>
+</td>
+<td width="75%">
+<p><b><a href="/wiki/Seth" title="Seth">Seth</a></b> is a late hardmode boss with 
+70,000&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">113,750</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">141,093</abbr></b> health summoned with the <a href="/wiki/Pandora%27s_Cup?action=edit&amp;redlink=1" class="new" title="Pandora&#39;s Cup (page does not exist)" rel="nofollow">Pandora's Cup</a>. Alternatively, the player can fight his ultimate form using the <a href="/wiki/Olympic_Torch?action=edit&amp;redlink=1" class="new" title="Olympic Torch (page does not exist)" rel="nofollow">Olympic Torch</a> dropped by him.
+</p>
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Mini-Bosses">Mini-Bosses</span></h2>
+<h3><span class="mw-headline" id="Colossus"><a href="/wiki/Colossus" title="Colossus">Colossus</a></span></h3>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/Colossus" title="Colossus"><img alt="Colossus.gif" src="/images/thumb/Colossus.gif/100px-Colossus.gif?9e6689" decoding="async" loading="lazy" width="100" height="100" srcset="/images/Colossus.gif?9e6689 1.5x" data-file-width="128" data-file-height="128" /></a>
+</td>
+<td width="75%">
+<p>The <b><a href="/wiki/Colossus" title="Colossus">Colossus</a></b> is a pre-hardmode miniboss with 
+500&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">1,000</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">1,500</abbr></b> health (
+1,500&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">3,000</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">4,500</abbr></b> in <a href="/wiki/Hardmode" class="mw-redirect" title="Hardmode">Hardmode</a>) found during the <a href="/wiki/Blood_Moon?action=edit&amp;redlink=1" class="new" title="Blood Moon (page does not exist)" rel="nofollow">Blood Moon</a>. Defeating the Colossus will spawn 3 new gems underground.
+</p>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Commando"><a href="/wiki/Commando" title="Commando">Commando</a></span></h3>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/File:Commando_(boss).gif" class="image"><img alt="Commando (boss).gif" src="/images/Commando_%28boss%29.gif?584298" decoding="async" loading="lazy" width="76" height="46" data-file-width="76" data-file-height="46" /></a>
+</td>
+<td width="75%">
+<p>The <b><a href="/wiki/Commando" title="Commando">Commando</a></b> is a early hardmode miniboss with 
+3,000&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">5,500</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">7,584</abbr></b> health that can be found by using a <a href="/wiki/Water_Gun?action=edit&amp;redlink=1" class="new" title="Water Gun (page does not exist)" rel="nofollow">Water Gun</a> or a <a href="/wiki/Slime_Gun?action=edit&amp;redlink=1" class="new" title="Slime Gun (page does not exist)" rel="nofollow">Slime Gun</a> on a possessed NPC to reveal him and start a boss fight. Defeating the Commando will allow him to move in after defeating the <a href="/wiki/Martian_Madness" class="mw-redirect" title="Martian Madness">Martian Madness</a>.
+</p>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Breathtaker"><a href="/wiki/Breathtaker" title="Breathtaker">Breathtaker</a></span></h3>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/Breathtaker" title="Breathtaker"><img alt="Breathtaker.png" src="/images/thumb/Breathtaker.png/70px-Breathtaker.png?7920ec" decoding="async" loading="lazy" width="70" height="70" srcset="/images/Breathtaker.png?7920ec 1.5x" data-file-width="90" data-file-height="90" /></a>
+</td>
+<td width="75%">
+<p><b><a href="/wiki/Breathtaker" title="Breathtaker">Breathtaker</a></b> is a early hardmode miniboss with 
+3,200&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">6,400</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">9,600</abbr></b> health summoned by throwing an <a href="/wiki/Awesome_Looking_Match?action=edit&amp;redlink=1" class="new" title="Awesome Looking Match (page does not exist)" rel="nofollow">Awesome Looking Match</a> into lava.
+</p>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Fairyfly"><a href="/wiki/Fairyfly" title="Fairyfly">Fairyfly</a></span></h3>
+<table style="width:100%">
+<tbody><tr>
+<td width="25%" align="center"><a href="/wiki/Fairyfly" title="Fairyfly"><img alt="Fairyfly.gif" src="/images/Fairyfly.gif?6f1fe8" decoding="async" loading="lazy" width="100" height="59" data-file-width="88" data-file-height="52" /></a>
+</td>
+<td width="75%">
+<p>The <b><a href="/wiki/Fairyfly" title="Fairyfly">Fairyfly</a></b> is a early hardmode miniboss with 
+2,500&#32;/&#32;<b><abbr class="expert&#95;value" style="cursor:pointer;" title="Expert Mode">5,000</abbr></b>&#32;/&#32;<b><abbr class="master&#95;value" style="cursor:pointer;" title="Master Mode">7,500</abbr></b> health found in <a href="/wiki/The_Hallow?action=edit&amp;redlink=1" class="new" title="The Hallow (page does not exist)" rel="nofollow">The Hallow</a>.
+</p>
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Boss_Progression">Boss Progression</span></h2>
+<table>
+
+<tbody><tr valign="top">
+<td>
+<table class="terraria">
+<tbody><tr>
+<th colspan="2"><a href="/wiki/Pre-Hardmode" class="mw-redirect" title="Pre-Hardmode">Pre-Hardmode</a>
+</th></tr>
+<tr>
+<th>Icon</th>
+<th>Name
+</th></tr>
+<tr>
+<td align="center"><a href="/wiki/File:King_Slime.png" class="image"><img alt="King Slime.png" src="https://terraria.wiki.gg/images/King_Slime.png?ecd950" decoding="async" loading="lazy" width="162" height="144" data-file-width="162" data-file-height="144" /></a></td>
+<td><a href="/wiki/King_Slime?action=edit&amp;redlink=1" class="new" title="King Slime (page does not exist)" rel="nofollow">King Slime</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Eye_of_Cthulhu.png" class="image"><img alt="Eye of Cthulhu.png" src="https://terraria.wiki.gg/images/Eye_of_Cthulhu.png?ccceac" decoding="async" loading="lazy" width="110" height="152" data-file-width="110" data-file-height="152" /></a></td>
+<td><a href="/wiki/Eye_of_Cthulhu" class="mw-redirect" title="Eye of Cthulhu">Eye of Cthulhu</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Spirit.png" class="image"><img alt="Spirit.png" src="/images/Spirit.png?fd3f85" decoding="async" loading="lazy" width="90" height="148" data-file-width="90" data-file-height="148" /></a></td>
+<td><a href="/wiki/Spirit" title="Spirit">Spirit</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Eater_of_Worlds.png" class="image"><img alt="Eater of Worlds.png" src="https://terraria.wiki.gg/images/thumb/Eater_of_Worlds.png/150px-Eater_of_Worlds.png?d5f895" decoding="async" loading="lazy" width="150" height="17" srcset="https://terraria.wiki.gg/images/thumb/Eater_of_Worlds.png/225px-Eater_of_Worlds.png?d5f895 1.5x, https://terraria.wiki.gg/images/thumb/Eater_of_Worlds.png/300px-Eater_of_Worlds.png?d5f895 2x" data-file-width="408" data-file-height="46" /></a> <a href="/wiki/File:Brain_of_Cthulhu.png" class="image"><img alt="Brain of Cthulhu.png" src="https://terraria.wiki.gg/images/thumb/Brain_of_Cthulhu.png/80px-Brain_of_Cthulhu.png?f1a66e" decoding="async" loading="lazy" width="80" height="73" srcset="https://terraria.wiki.gg/images/thumb/Brain_of_Cthulhu.png/120px-Brain_of_Cthulhu.png?f1a66e 1.5x, https://terraria.wiki.gg/images/thumb/Brain_of_Cthulhu.png/160px-Brain_of_Cthulhu.png?f1a66e 2x" data-file-width="194" data-file-height="176" /></a></td>
+<td><a href="/wiki/Eater_of_Worlds" class="mw-redirect" title="Eater of Worlds">Eater of Worlds</a> <i>or</i> <a href="/wiki/Brain_of_Cthulhu" class="mw-redirect" title="Brain of Cthulhu">Brain of Cthulhu</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:One-Shot.png" class="image"><img alt="One-Shot.png" src="/images/One-Shot.png?2d956b" decoding="async" loading="lazy" width="60" height="80" data-file-width="60" data-file-height="80" /></a></td>
+<td><a href="/wiki/One-Shot" title="One-Shot">One-Shot</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Queen_Bee.png" class="image"><img alt="Queen Bee.png" src="https://terraria.wiki.gg/images/Queen_Bee.png?4653e4" decoding="async" loading="lazy" width="150" height="134" data-file-width="150" data-file-height="134" /></a></td>
+<td><a href="/wiki/Queen_Bee" class="mw-redirect" title="Queen Bee">Queen Bee</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Menace.png" class="image"><img alt="Menace.png" src="/images/Menace.png?4d4776" decoding="async" loading="lazy" width="120" height="136" data-file-width="120" data-file-height="136" /></a></td>
+<td><a href="/wiki/Menace" title="Menace">Menace</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Skeletron.png" class="image"><img alt="Skeletron.png" src="https://terraria.wiki.gg/images/thumb/Skeletron.png/120px-Skeletron.png?f8e531" decoding="async" loading="lazy" width="120" height="137" srcset="https://terraria.wiki.gg/images/thumb/Skeletron.png/180px-Skeletron.png?f8e531 1.5x, https://terraria.wiki.gg/images/thumb/Skeletron.png/240px-Skeletron.png?f8e531 2x" data-file-width="312" data-file-height="357" /></a></td>
+<td><a href="/wiki/Skeletron" class="mw-redirect" title="Skeletron">Skeletron</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Deerclops.png" class="image"><img alt="Deerclops.png" src="https://terraria.wiki.gg/images/thumb/Deerclops.png/120px-Deerclops.png?7a1c35" decoding="async" loading="lazy" width="120" height="179" srcset="https://terraria.wiki.gg/images/Deerclops.png?7a1c35 1.5x" data-file-width="138" data-file-height="206" /></a></td>
+<td><a href="/wiki/Deerclops?action=edit&amp;redlink=1" class="new" title="Deerclops (page does not exist)" rel="nofollow">Deerclops</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Wall_of_Flesh.png" class="image"><img alt="Wall of Flesh.png" src="https://terraria.wiki.gg/images/thumb/Wall_of_Flesh.png/120px-Wall_of_Flesh.png?e37f51" decoding="async" loading="lazy" width="120" height="241" srcset="https://terraria.wiki.gg/images/thumb/Wall_of_Flesh.png/180px-Wall_of_Flesh.png?e37f51 1.5x, https://terraria.wiki.gg/images/Wall_of_Flesh.png?e37f51 2x" data-file-width="209" data-file-height="420" /></a></td>
+<td><a href="/wiki/Wall_of_Flesh" class="mw-redirect" title="Wall of Flesh">Wall of Flesh</a>
+</td></tr></tbody></table>
+</td>
+<td>
+<table class="terraria">
+<tbody><tr>
+<th colspan="2"><a href="/wiki/Hardmode" class="mw-redirect" title="Hardmode">Hardmode</a>
+</th></tr>
+<tr>
+<th>Icon</th>
+<th>Name
+</th></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Queen_Slime.png" class="image"><img alt="Queen Slime.png" src="https://terraria.wiki.gg/images/Queen_Slime.png?95c9f0" decoding="async" loading="lazy" width="162" height="142" data-file-width="162" data-file-height="142" /></a></td>
+<td><a href="/wiki/Queen_Slime?action=edit&amp;redlink=1" class="new" title="Queen Slime (page does not exist)" rel="nofollow">Queen Slime</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Paraffin.png" class="image"><img alt="Paraffin.png" src="/images/Paraffin.png?5178e1" decoding="async" loading="lazy" width="168" height="98" data-file-width="168" data-file-height="98" /></a></td>
+<td><a href="/wiki/Paraffin" title="Paraffin">Paraffin</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Skeletron_Prime.png" class="image"><img alt="Skeletron Prime.png" src="https://terraria.wiki.gg/images/thumb/Skeletron_Prime.png/60px-Skeletron_Prime.png?b252d0" decoding="async" loading="lazy" width="60" height="75" srcset="https://terraria.wiki.gg/images/Skeletron_Prime.png?b252d0 1.5x" data-file-width="82" data-file-height="102" /></a> <a href="/wiki/File:The_Twins.png" class="image"><img alt="The Twins.png" src="https://terraria.wiki.gg/images/thumb/The_Twins.png/100px-The_Twins.png?606c2c" decoding="async" loading="lazy" width="100" height="81" srcset="https://terraria.wiki.gg/images/thumb/The_Twins.png/150px-The_Twins.png?606c2c 1.5x, https://terraria.wiki.gg/images/thumb/The_Twins.png/200px-The_Twins.png?606c2c 2x" data-file-width="334" data-file-height="271" /></a> <a href="/wiki/File:The_Destroyer.png" class="image"><img alt="The Destroyer.png" src="https://terraria.wiki.gg/images/thumb/The_Destroyer.png/160px-The_Destroyer.png?587d63" decoding="async" loading="lazy" width="160" height="19" srcset="https://terraria.wiki.gg/images/thumb/The_Destroyer.png/240px-The_Destroyer.png?587d63 1.5x, https://terraria.wiki.gg/images/thumb/The_Destroyer.png/320px-The_Destroyer.png?587d63 2x" data-file-width="414" data-file-height="50" /></a></td>
+<td><a href="/wiki/Mechanical_Bosses?action=edit&amp;redlink=1" class="new" title="Mechanical Bosses (page does not exist)" rel="nofollow">Mechanical Bosses</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Mirage.png" class="image"><img alt="Mirage.png" src="/images/Mirage.png?ecf8c3" decoding="async" loading="lazy" width="108" height="124" data-file-width="108" data-file-height="124" /></a></td>
+<td><a href="/wiki/Mirage" title="Mirage">Mirage</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Plantera.png" class="image"><img alt="Plantera.png" src="https://terraria.wiki.gg/images/Plantera.png?ea1d39" decoding="async" loading="lazy" width="114" height="152" data-file-width="114" data-file-height="152" /></a></td>
+<td><a href="/wiki/Plantera" class="mw-redirect" title="Plantera">Plantera</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Insurgent.png" class="image"><img alt="Insurgent.png" src="/images/Insurgent.png?ceea8f" decoding="async" loading="lazy" width="168" height="168" data-file-width="168" data-file-height="168" /></a></td>
+<td><a href="/wiki/Insurgent" title="Insurgent">Insurgent</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Golem.png" class="image"><img alt="Golem.png" src="https://terraria.wiki.gg/images/thumb/Golem.png/200px-Golem.png?bdcdae" decoding="async" loading="lazy" width="200" height="196" srcset="https://terraria.wiki.gg/images/Golem.png?bdcdae 1.5x" data-file-width="212" data-file-height="208" /></a></td>
+<td><a href="/wiki/Golem" class="mw-redirect" title="Golem">Golem</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Duke_Fishron.png" class="image"><img alt="Duke Fishron.png" src="https://terraria.wiki.gg/images/Duke_Fishron.png?4adf23" decoding="async" loading="lazy" width="194" height="144" data-file-width="194" data-file-height="144" /></a></td>
+<td><a href="/wiki/Duke_Fishron" class="mw-redirect" title="Duke Fishron">Duke Fishron</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Empress_of_Light.png" class="image"><img alt="Empress of Light.png" src="https://terraria.wiki.gg/images/Empress_of_Light.png?bbf774" decoding="async" loading="lazy" width="368" height="188" data-file-width="368" data-file-height="188" /></a></td>
+<td><a href="/wiki/Empress_of_Light" class="mw-redirect" title="Empress of Light">Empress of Light</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Seth.png" class="image"><img alt="Seth.png" src="/images/thumb/Seth.png/300px-Seth.png?40c405" decoding="async" loading="lazy" width="300" height="147" srcset="/images/thumb/Seth.png/450px-Seth.png?40c405 1.5x, /images/thumb/Seth.png/600px-Seth.png?40c405 2x" data-file-width="810" data-file-height="398" /></a></td>
+<td><a href="/wiki/Seth" title="Seth">Seth</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Lunatic_Cultist.png" class="image"><img alt="Lunatic Cultist.png" src="https://terraria.wiki.gg/images/Lunatic_Cultist.png?a44906" decoding="async" loading="lazy" width="42" height="58" data-file-width="42" data-file-height="58" /></a></td>
+<td><a href="/wiki/Lunatic_Cultist?action=edit&amp;redlink=1" class="new" title="Lunatic Cultist (page does not exist)" rel="nofollow">Lunatic Cultist</a>
+</td></tr>
+<tr>
+<td align="center"><a href="/wiki/File:Moon_Lord.png" class="image"><img alt="Moon Lord.png" src="https://terraria.wiki.gg/images/thumb/Moon_Lord.png/150px-Moon_Lord.png?eb311d" decoding="async" loading="lazy" width="150" height="144" srcset="https://terraria.wiki.gg/images/thumb/Moon_Lord.png/225px-Moon_Lord.png?eb311d 1.5x, https://terraria.wiki.gg/images/thumb/Moon_Lord.png/300px-Moon_Lord.png?eb311d 2x" data-file-width="928" data-file-height="890" /></a></td>
+<td><a href="/wiki/Moon_Lord" class="mw-redirect" title="Moon Lord">Moon Lord</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<div style="clear:both;" class=""></div>
+<table class="terraria mw-collapsible" style="width:80%; margin: auto">
+<tbody><tr>
+<th style="font-size:120%"><div class="plainlinks" style="float:left; width:6em; text-align:left; font-weight:normal; font-size:xx-small; margin-left:1em;"><span style="white-space:nowrap;word-spacing:-.12em;"><a href="/wiki/Template:Master_Template_Characters" title="Template:Master Template Characters"><span title="View this template">v</span></a><span style="white-space:nowrap;word-spacing:-.12em;">&#160;<b>&#183;</b>&#32;</span><a class="text" href="https://splitmod.wiki.gg/wiki/Template:Master_Template_Characters?action=edit"><span title="Edit this template">e</span></a></span></div> <a href="/wiki/Weapons" title="Weapons">Weapons</a>: <span class="item-link"><a href="/wiki/Special:Upload?wpDestFile=Cave_Imp.png" class="new" title="File:Cave Imp.png">File:Cave Imp.png</a><span><span><a href="/wiki/Prehardmode_Enemies?action=edit&amp;redlink=1" class="new" title="Prehardmode Enemies (page does not exist)" rel="nofollow">Prehardmode Enemies</a></span></span></span>&#160;&#8226;&#32;<span class="item-link"><a href="/wiki/Hardmode_Enemies" title="Hardmode Enemies"><img alt="Tectonic Mimic.png" src="/images/thumb/Tectonic_Mimic.png/42px-Tectonic_Mimic.png?c6c438" decoding="async" loading="lazy" width="42" height="37" srcset="/images/Tectonic_Mimic.png?c6c438 1.5x" data-file-width="48" data-file-height="42" /></a><span><span><a href="/wiki/Hardmode_Enemies?action=edit&amp;redlink=1" class="new" title="Hardmode Enemies (page does not exist)" rel="nofollow">Hardmode Enemies</a></span></span></span>&#160;&#8226;&#32;<span class="item-link"><a href="/wiki/Special:Upload?wpDestFile=Threater.png" class="new" title="File:Threater.png">File:Threater.png</a><span><span><a href="/wiki/Event_Enemies?action=edit&amp;redlink=1" class="new" title="Event Enemies (page does not exist)" rel="nofollow">Event Enemies</a></span></span></span>&#160;&#8226;&#32;<span class="item-link"><a href="/wiki/Critters" title="Critters"><img alt="Sheep.png" src="/images/thumb/Sheep.png/25px-Sheep.png?8e3997" decoding="async" loading="lazy" width="25" height="21" srcset="/images/Sheep.png?8e3997 1.5x" data-file-width="36" data-file-height="30" /></a><span><span><a href="/wiki/Critters?action=edit&amp;redlink=1" class="new" title="Critters (page does not exist)" rel="nofollow">Critters</a></span></span></span>&#160;&#8226;&#32;<span class="item-link"><a href="/wiki/Bosses" title="Bosses"><img alt="One-Shot.png" src="/images/thumb/One-Shot.png/42px-One-Shot.png?2d956b" decoding="async" loading="lazy" width="42" height="56" srcset="/images/One-Shot.png?2d956b 1.5x" data-file-width="60" data-file-height="80" /></a><span><span><a class="mw-selflink selflink">Bosses</a></span></span></span>&#160;&#8226;&#32;<span class="item-link"><a href="/wiki/Friendly_Npcs" title="Friendly Npcs"><img alt="Shutterbug.png" src="/images/thumb/Shutterbug.png/30px-Shutterbug.png?5fa83b" decoding="async" loading="lazy" width="30" height="45" srcset="/images/Shutterbug.png?5fa83b 1.5x" data-file-width="32" data-file-height="48" /></a><span><span><a href="/wiki/Friendly_Npcs?action=edit&amp;redlink=1" class="new" title="Friendly Npcs (page does not exist)" rel="nofollow">Friendly Npcs</a></span></span></span> <div style="float:right; width:6em; text-align:right; font-weight:normal; font-size:xx-small; margin-right:1em;">&#160;</div>
+</th></tr>
+<tr>
+<td>
+<table class="plainlinks mw-collapsible mw-collapsed" style="width:100%; margin: auto">
+<tbody><tr>
+<th style="padding: 0.2em; font-size:110%" colspan="3">Preharmode Enemies
+</th></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Surface?action=edit&amp;redlink=1" class="new" title="Surface (page does not exist)" rel="nofollow">Surface</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Shadow_Caster" title="Shadow Caster">Shadow Caster</a></li><li><a href="/wiki/Husk" title="Husk">Husk</a></li><li><a href="/wiki/Rebellious_Wisp?action=edit&amp;redlink=1" class="new" title="Rebellious Wisp (page does not exist)" rel="nofollow">Rebellious Wisp</a></li><li><a href="/wiki/Trollo?action=edit&amp;redlink=1" class="new" title="Trollo (page does not exist)" rel="nofollow">Trollo</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Ocean?action=edit&amp;redlink=1" class="new" title="Ocean (page does not exist)" rel="nofollow">Ocean</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Mortarcrab?action=edit&amp;redlink=1" class="new" title="Mortarcrab (page does not exist)" rel="nofollow">Mortarcrab</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Jungle?action=edit&amp;redlink=1" class="new" title="Jungle (page does not exist)" rel="nofollow">Jungle</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Hunny?action=edit&amp;redlink=1" class="new" title="Hunny (page does not exist)" rel="nofollow">Hunny</a></li><li><a href="/wiki/Man_of_Mud?action=edit&amp;redlink=1" class="new" title="Man of Mud (page does not exist)" rel="nofollow">Man of Mud</a></li><li><a href="/wiki/Sarracenia?action=edit&amp;redlink=1" class="new" title="Sarracenia (page does not exist)" rel="nofollow">Sarracenia</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Cavern?action=edit&amp;redlink=1" class="new" title="Cavern (page does not exist)" rel="nofollow">Cavern</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Cave_Imp?action=edit&amp;redlink=1" class="new" title="Cave Imp (page does not exist)" rel="nofollow">Cave Imp</a></li><li><a href="/wiki/Hobgoblin?action=edit&amp;redlink=1" class="new" title="Hobgoblin (page does not exist)" rel="nofollow">Hobgoblin</a></li><li><a href="/wiki/Sentinel?action=edit&amp;redlink=1" class="new" title="Sentinel (page does not exist)" rel="nofollow">Sentinel</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Corruption?action=edit&amp;redlink=1" class="new" title="Corruption (page does not exist)" rel="nofollow">Corruption</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Spotter_(Corruption)?action=edit&amp;redlink=1" class="new" title="Spotter (Corruption) (page does not exist)" rel="nofollow">Spotter (Corruption)</a></li><li><a href="/wiki/Decaying?action=edit&amp;redlink=1" class="new" title="Decaying (page does not exist)" rel="nofollow">Decaying</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Crimson?action=edit&amp;redlink=1" class="new" title="Crimson (page does not exist)" rel="nofollow">Crimson</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Spotter_(Corruption)?action=edit&amp;redlink=1" class="new" title="Spotter (Corruption) (page does not exist)" rel="nofollow">Spotter (Corruption)</a></li><li><a href="/wiki/Stalker?action=edit&amp;redlink=1" class="new" title="Stalker (page does not exist)" rel="nofollow">Stalker</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Dungeon?action=edit&amp;redlink=1" class="new" title="Dungeon (page does not exist)" rel="nofollow">Dungeon</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Fortress" title="Fortress">Fortress</a></li><li><a href="/wiki/Magneto?action=edit&amp;redlink=1" class="new" title="Magneto (page does not exist)" rel="nofollow">Magneto</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Underworld?action=edit&amp;redlink=1" class="new" title="Underworld (page does not exist)" rel="nofollow">Underworld</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Combuster?action=edit&amp;redlink=1" class="new" title="Combuster (page does not exist)" rel="nofollow">Combuster</a></li><li><a href="/wiki/Spiked_Lava_Slime?action=edit&amp;redlink=1" class="new" title="Spiked Lava Slime (page does not exist)" rel="nofollow">Spiked Lava Slime</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Stranded_Ship" title="Stranded Ship">Stranded Ship</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Faceless_Pirate?action=edit&amp;redlink=1" class="new" title="Faceless Pirate (page does not exist)" rel="nofollow">Faceless Pirate</a></li><li><a href="/wiki/Headless_Pirate?action=edit&amp;redlink=1" class="new" title="Headless Pirate (page does not exist)" rel="nofollow">Headless Pirate</a></li><li><a href="/wiki/Witness?action=edit&amp;redlink=1" class="new" title="Witness (page does not exist)" rel="nofollow">Witness</a></li></ul></div>
+</td></tr>
+</tbody></table>
+<table class="plainlinks mw-collapsible mw-collapsed" style="width:100%; margin: auto">
+<tbody><tr>
+<th style="padding: 0.2em; font-size:110%" colspan="3">Hardmode Enemies
+</th></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Surface?action=edit&amp;redlink=1" class="new" title="Surface (page does not exist)" rel="nofollow">Surface</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Darknut?action=edit&amp;redlink=1" class="new" title="Darknut (page does not exist)" rel="nofollow">Darknut</a></li><li><a href="/wiki/Moonwalker?action=edit&amp;redlink=1" class="new" title="Moonwalker (page does not exist)" rel="nofollow">Moonwalker</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Jungle?action=edit&amp;redlink=1" class="new" title="Jungle (page does not exist)" rel="nofollow">Jungle</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Great_Toxic_Sludge?action=edit&amp;redlink=1" class="new" title="Great Toxic Sludge (page does not exist)" rel="nofollow">Great Toxic Sludge</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Hallow?action=edit&amp;redlink=1" class="new" title="Hallow (page does not exist)" rel="nofollow">Hallow</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Shiny_Pixie?action=edit&amp;redlink=1" class="new" title="Shiny Pixie (page does not exist)" rel="nofollow">Shiny Pixie</a></li><li><a href="/wiki/Skeleton_Jester?action=edit&amp;redlink=1" class="new" title="Skeleton Jester (page does not exist)" rel="nofollow">Skeleton Jester</a></li><li><a href="/wiki/Whisperer?action=edit&amp;redlink=1" class="new" title="Whisperer (page does not exist)" rel="nofollow">Whisperer</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Underworld_Domain" title="Underworld Domain">Underworld Domain</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Toiler?action=edit&amp;redlink=1" class="new" title="Toiler (page does not exist)" rel="nofollow">Toiler</a></li><li><a href="/wiki/Savage?action=edit&amp;redlink=1" class="new" title="Savage (page does not exist)" rel="nofollow">Savage</a></li><li><a href="/wiki/Idler?action=edit&amp;redlink=1" class="new" title="Idler (page does not exist)" rel="nofollow">Idler</a></li><li><a href="/wiki/Latopus?action=edit&amp;redlink=1" class="new" title="Latopus (page does not exist)" rel="nofollow">Latopus</a></li><li><a href="/wiki/Unfairy?action=edit&amp;redlink=1" class="new" title="Unfairy (page does not exist)" rel="nofollow">Unfairy</a></li><li><a href="/wiki/Tectonic_Mimic?action=edit&amp;redlink=1" class="new" title="Tectonic Mimic (page does not exist)" rel="nofollow">Tectonic Mimic</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Stranded_Ship" title="Stranded Ship">Stranded Ship</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Haunted_Anchor?action=edit&amp;redlink=1" class="new" title="Haunted Anchor (page does not exist)" rel="nofollow">Haunted Anchor</a></li><li><a href="/wiki/Thriller?action=edit&amp;redlink=1" class="new" title="Thriller (page does not exist)" rel="nofollow">Thriller</a></li></ul></div>
+</td></tr>
+</tbody></table>
+<table class="plainlinks mw-collapsible mw-collapsed" style="width:100%; margin: auto">
+<tbody><tr>
+<th style="padding: 0.2em; font-size:110%" colspan="3">Event Enemies
+</th></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Slime_Rain?action=edit&amp;redlink=1" class="new" title="Slime Rain (page does not exist)" rel="nofollow">Slime Rain</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Purple_Drone?action=edit&amp;redlink=1" class="new" title="Purple Drone (page does not exist)" rel="nofollow">Purple Drone</a></li><li><a href="/wiki/Golden_Drone?action=edit&amp;redlink=1" class="new" title="Golden Drone (page does not exist)" rel="nofollow">Golden Drone</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Blood_Moon?action=edit&amp;redlink=1" class="new" title="Blood Moon (page does not exist)" rel="nofollow">Blood Moon</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Garghoul?action=edit&amp;redlink=1" class="new" title="Garghoul (page does not exist)" rel="nofollow">Garghoul</a></li><li><a href="/wiki/Knocker?action=edit&amp;redlink=1" class="new" title="Knocker (page does not exist)" rel="nofollow">Knocker</a></li><li><a href="/wiki/Threater?action=edit&amp;redlink=1" class="new" title="Threater (page does not exist)" rel="nofollow">Threater</a></li><li><a href="/wiki/Mind_Flayer?action=edit&amp;redlink=1" class="new" title="Mind Flayer (page does not exist)" rel="nofollow">Mind Flayer</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Halloween?action=edit&amp;redlink=1" class="new" title="Halloween (page does not exist)" rel="nofollow">Halloween</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Jumpkin?action=edit&amp;redlink=1" class="new" title="Jumpkin (page does not exist)" rel="nofollow">Jumpkin</a></li></ul></div>
+</td></tr>
+</tbody></table>
+<table class="plainlinks mw-collapsible mw-collapsed" style="width:100%; margin: auto">
+<tbody><tr>
+<th style="padding: 0.2em; font-size:110%" colspan="3">Critters
+</th></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%">Terrestrial
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Sheep" title="Sheep">Sheep</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%">Airborne
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Golden_Lactopus?action=edit&amp;redlink=1" class="new" title="Golden Lactopus (page does not exist)" rel="nofollow">Golden Lactopus</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%">Other
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Funky_Soul?action=edit&amp;redlink=1" class="new" title="Funky Soul (page does not exist)" rel="nofollow">Funky Soul</a></li></ul></div>
+</td></tr>
+
+
+</tbody></table>
+<table class="plainlinks mw-collapsible mw-collapsed" style="width:100%; margin: auto">
+<tbody><tr>
+<th style="padding: 0.2em; font-size:110%" colspan="3">Bosses
+</th></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a class="mw-selflink selflink">Bosses</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Spirit" title="Spirit">Spirit</a></li><li><a href="/wiki/One-Shot" title="One-Shot">One-Shot</a></li><li><a href="/wiki/Menace" title="Menace">Menace</a></li><li><a href="/wiki/Paraffin" title="Paraffin">Paraffin</a></li><li><a href="/wiki/Mirage" title="Mirage">Mirage</a></li><li><a href="/wiki/Insurgent" title="Insurgent">Insurgent</a></li><li><a href="/wiki/Seth" title="Seth">Seth</a></li></ul></div>
+</td></tr>
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%">Mini Bosses
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Colossus" title="Colossus">Colossus</a></li><li><a href="/wiki/Commando" title="Commando">Commando</a></li><li><a href="/wiki/Breathtaker" title="Breathtaker">Breathtaker</a></li><li><a href="/wiki/Fairyfly" title="Fairyfly">Fairyfly</a></li></ul></div>
+</td></tr>
+
+</tbody></table>
+<table class="plainlinks mw-collapsible mw-collapsed" style="width:100%; margin: auto">
+<tbody><tr>
+<th style="padding: 0.2em; font-size:110%" colspan="3">Friendly NPCS
+</th></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Prehardmode?action=edit&amp;redlink=1" class="new" title="Prehardmode (page does not exist)" rel="nofollow">Prehardmode</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Collector" title="Collector">Collector</a></li><li><a href="/wiki/Shutterbug" title="Shutterbug">Shutterbug</a></li><li><a href="/wiki/Astrologist" title="Astrologist">Astrologist</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%"><a href="/wiki/Hardmode" class="mw-redirect" title="Hardmode">Hardmode</a>
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Commando" title="Commando">Commando</a></li></ul></div>
+</td></tr>
+
+<tr>
+<th style="padding: 0.2em 0.5em; width: 10%">Other
+</th>
+<td style="padding: 0.2em 0.5em; width: 90%"><div class="dotlist" style=";"><ul><li><a href="/wiki/Twilight_Walker" title="Twilight Walker">Twilight Walker</a></li><li><a href="/wiki/Magician" title="Magician">Magician</a></li><li><a href="/wiki/Vulcan" title="Vulcan">Vulcan</a></li></ul></div>
+</td></tr>
+
+</tbody></table>
+</td></tr></tbody></table>
+<p><br />
+</p>
+<!-- 
+NewPP limit report
+Cached time: 20261203195608
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [show‐toc]
+CPU time usage: 0.105 seconds
+Real time usage: 0.311 seconds
+Preprocessor visited node count: 2722/1000000
+Revision size: 6385/4194304 bytes
+Post‐expand include size: 26196/4194304 bytes
+Template argument size: 1489/4194304 bytes
+Highest expansion depth: 7/100
+Expensive parser function count: 0/500
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 0/10000000 bytes
+Lua time usage: 0.003/15.000 seconds
+Lua memory usage: 649383/52428800 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%   82.379      1 -total
+ 81.26%   66.943      1 Template:Master_Template_Characters
+ 42.30%   34.847     25 Template:Dotlist
+ 21.36%   17.600      6 Template:Item
+ 17.61%   14.506     12 Template:Dv
+  4.76%    3.924     64 Template:Dotlist/format
+  3.56%    2.936     12 Template:Expert
+  3.24%    2.673      1 Template:-
+  2.91%    2.400     12 Template:Master
+  2.41%    1.985      5 Template:•
+-->
+
+<!-- Saved in parser cache with key splitmod_en:pcache:idhash:1937-0!canonical and timestamp 20261203195608 and revision id 4276. Rendering was triggered because: edit-page
+ -->
+</div>
+<div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="https://splitmod.wiki.gg/wiki/Bosses?oldid=4276">https://splitmod.wiki.gg/wiki/Bosses?oldid=4276</a>"</div></div>
+					<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/wiki/Category:Boss_NPCs" title="Category:Boss NPCs">Boss NPCs</a></li><li><a href="/wiki/Category:Pages_with_broken_file_links" title="Category:Pages with broken file links">Pages with broken file links</a></li></ul></div><div id="mw-hidden-catlinks" class="mw-hidden-catlinks mw-hidden-cats-hidden">Hidden category: <ul><li><a href="/wiki/Category:Pages_using_DynamicPageList3_dplvar_parser_function" title="Category:Pages using DynamicPageList3 dplvar parser function">Pages using DynamicPageList3 dplvar parser function</a></li></ul></div></div>
+				</div>
+			</main>
+			<aside id="wikigg-sl-rail" data-mw="WggShowcaseLayout">
+        <div
+            class="wikigg-showcase__unit wikigg-showcase__reserved--mhp"
+            data-wgg-unit-type="pubco"
+        ><div id="adngin-Sidebar-0"></div></div>
+        <div
+            class="wikigg-showcase__unit wikigg-showcase__reserved--mrec"
+            data-wgg-unit-type="pubco"
+        ><div id="nn_mpu1"></div></div>
+        <div
+            class="wikigg-showcase__unit wikigg-showcase__reserved--mrec"
+            data-wgg-unit-type="internal"
+        ></div>
+        <div
+            class="wikigg-showcase__unit wikigg-showcase__reserved--mrec"
+            data-wgg-unit-type="pubco"
+        ><div id="nn_mpu2"></div></div>
+        <div class="wikigg-showcase__report-link">
+            <a href="https://www.wiki.gg/t/bad-ad" target="_blank" rel="nofollow">Report bad advertisement</a>
+        </div>
+</aside>
+
+		</div>
+		<aside id="wikigg-sl-footer" data-mw="WggShowcaseLayout">
+        <div
+            class="wikigg-showcase__unit wikigg-showcase__reserved--lb"
+            data-wgg-unit-type="internal"
+        ></div>
+</aside>
+
+	</div>
+</div>
+<div id='mw-data-after-content'>
+	<div class="mw-cookiewarning-container"><div class="mw-cookiewarning-text"><span>Cookies help us deliver our services. By using our services, you agree to our use of cookies.</span></div><form method="POST"><div class='oo-ui-layout oo-ui-horizontalLayout'><span class='oo-ui-widget oo-ui-widget-enabled oo-ui-buttonElement oo-ui-buttonElement-framed oo-ui-labelElement oo-ui-flaggedElement-progressive oo-ui-buttonWidget'><a role='button' tabindex='0' href='https://www.indie.io/privacy-policy' rel='nofollow' class='oo-ui-buttonElement-button'><span class='oo-ui-iconElement-icon oo-ui-iconElement-noIcon oo-ui-image-progressive'></span><span class='oo-ui-labelElement-label'>More information</span><span class='oo-ui-indicatorElement-indicator oo-ui-indicatorElement-noIndicator oo-ui-image-progressive'></span></a></span><span class='oo-ui-widget oo-ui-widget-enabled oo-ui-inputWidget oo-ui-buttonElement oo-ui-buttonElement-framed oo-ui-labelElement oo-ui-flaggedElement-primary oo-ui-flaggedElement-progressive oo-ui-buttonInputWidget'><button type='submit' tabindex='0' name='disablecookiewarning' value='OK' class='oo-ui-inputWidget-input oo-ui-buttonElement-button'><span class='oo-ui-iconElement-icon oo-ui-iconElement-noIcon oo-ui-image-invert'></span><span class='oo-ui-labelElement-label'>OK</span><span class='oo-ui-indicatorElement-indicator oo-ui-indicatorElement-noIndicator oo-ui-image-invert'></span></button></span></div></form></div>
+</div>
+
+
+<footer id="footer" class="mw-footer" >
+	<ul id="footer-info">
+	<li id="footer-info-lastmod"> This page was last edited on 29 October 2026, at 22:31.</li>
+	<li id="footer-info-copyright"><div class="wikigg-copyright-box">Page content is under <a class="external" rel="nofollow" href="https://creativecommons.org/licenses/by-sa/4.0">Creative Commons Attribution-ShareAlike 4.0 License</a> unless otherwise noted.</div></li>
+</ul>
+
+	<ul id="footer-places">
+	<li id="footer-places-wikigg-tos"><a href="https://www.indie.io/terms-of-service">Terms of Service</a></li>
+	<li id="footer-places-wikigg-privacy"><a href="https://www.indie.io/privacy-policy">Privacy policy</a></li>
+	<li id="footer-places-wikigg-support"><a href="https://support.wiki.gg">Support Wiki</a></li>
+	<li id="footer-places-wikigg-servicedesk"><a href="https://wiki.gg/go/servicedesk">Send a ticket to wiki.gg</a></li>
+	<li id="footer-places-wikigg-statuspage"><a href="https://wikiggstatus.com">Status page</a></li>
+	<li id="footer-places-wikigg-pcmp"><a href="#" class="nn-cmp-show" style="display: none">Manage cookie settings</a></li>
+	<li id="footer-places-wikigg-ccpa"><div id="ccpa-link" class="ccpa-link"></div></li>
+</ul>
+
+	<ul id="footer-icons" class="noprint">
+	<li id="footer-copyrightico"><a href="https://creativecommons.org/licenses/by-sa/4.0" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><img src="https://commons.wiki.gg/images/CC-BY-SA_footer_badge.svg?d931d3" alt="Creative Commons Attribution-ShareAlike 4.0 License" height="31" width="88" loading="lazy" data-theme="light"><img src="https://commons.wiki.gg/images/CC-BY-SA_footer_badge_dark.svg?55845c" alt="Creative Commons Attribution-ShareAlike 4.0 License" height="31" width="88" loading="lazy" data-theme="dark"></a></li>
+	<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><img src="https://commons.wiki.gg/images/MediaWiki_footer_badge.svg?8c3a36" alt="Powered by MediaWiki" width="88" height="31" loading="lazy" data-theme="light"><img src="https://commons.wiki.gg/images/MediaWiki_footer_badge_dark.svg?12ec0a" alt="Powered by MediaWiki" width="88" height="31" loading="lazy" data-theme="dark"></a></li>
+	<li id="footer-partofico"><a href="https://wiki.gg" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><img src="https://commons.wiki.gg/images/d/d1/Network_footer_badge.svg?9d5a96" alt="Part of wiki.gg" height="31" width="88" loading="lazy" data-theme="light"><img src="https://commons.wiki.gg/images/2/23/Network_footer_badge_dark.svg?9cf3e8" alt="Part of wiki.gg" height="31" width="88" loading="lazy" data-theme="dark"></a></li>
+</ul>
+
+</footer>
+
+
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":167,"wgPageParseReport":{"limitreport":{"cputime":"0.105","walltime":"0.311","ppvisitednodes":{"value":2722,"limit":1000000},"revisionsize":{"value":6385,"limit":4194304},"postexpandincludesize":{"value":26196,"limit":4194304},"templateargumentsize":{"value":1489,"limit":4194304},"expansiondepth":{"value":7,"limit":100},"expensivefunctioncount":{"value":0,"limit":500},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":10000000},"timingprofile":["100.00%   82.379      1 -total"," 81.26%   66.943      1 Template:Master_Template_Characters"," 42.30%   34.847     25 Template:Dotlist"," 21.36%   17.600      6 Template:Item"," 17.61%   14.506     12 Template:Dv","  4.76%    3.924     64 Template:Dotlist/format","  3.56%    2.936     12 Template:Expert","  3.24%    2.673      1 Template:-","  2.91%    2.400     12 Template:Master","  2.41%    1.985      5 Template:•"]},"scribunto":{"limitreport-timeusage":{"value":"0.003","limit":"15.000"},"limitreport-memusage":{"value":649383,"limit":52428800}},"cachereport":{"timestamp":"20261203195608","ttl":2592000,"transientcontent":false}}});});</script>
+<script>(function(){var ck="; "+document.cookie,ci=ck.indexOf("; "+"wgg_aegis"+"="),cv="";if(ci>=0){var cr=ck.slice(ci+"wgg_aegis".length+3),ce=cr.indexOf(";");cv=ce<0?cr:cr.slice(0,ce);}if(cv&&(!true||cv.indexOf("~")>0)){return;}var t0=(performance&&performance.now)?performance.now():Date.now();var s=false,q=false,u=null,dpr=window.devicePixelRatio||1;var evs=['pointermove','pointerdown','pointerup','touchstart','keydown','wheel'];var a={trusted:true,first:0,last:0,moves:0,motion:0,mism:0,hidden:0,oob:0,turns:0,seq:0,sjit:0},P={},px=null,py=null,fx=0,fy=0,pdx=null,pdy=null,ox=null,oy=0;function N(){return (performance&&performance.now)?performance.now():Date.now();}function D(){if(q){return;}q=true;for(var i=0;i<evs.length;i++){removeEventListener(evs[i],H);}removeEventListener('visibilitychange',V);if(u){clearTimeout(u);}var nt=px!==null?Math.sqrt((px-fx)*(px-fx)+(py-fy)*(py-fy)):0;var p={isTrusted:a.trusted,time:Math.round(a.first-t0),span:Math.round(a.last-a.first),moves:a.moves,motion:Math.round(a.motion),mism:a.mism,hidden:a.hidden,oob:a.oob,pt:Object.keys(P).length,str:a.motion>0?Math.round(100*nt/a.motion):0,turns:a.turns,seq:a.seq,sjit:a.sjit};try{fetch("https://aegis-app.wiki.gg/grant",{method:"POST",credentials:"include",headers:{"Content-Type":"application/json"},body:JSON.stringify(p),keepalive:true})}catch(e){}}function H(e){var n=N();if(!s){if(!e.isTrusted){return;}s=true;a.first=n;u=setTimeout(D,700);}if(!e.isTrusted){a.trusted=false;}a.last=n;if(document.hidden){a.hidden++;}if(e.type.charAt(0)==='p'){if(e.pointerType){P[e.pointerType]=1;}var x=e.clientX,y=e.clientY;if(x<0||y<0||x>innerWidth||y>innerHeight){a.oob++;}var qx=e.screenX-x,qy=e.screenY-y;if(qx===0&&qy===0){a.seq++;}if(ox!==null&&(Math.abs(qx-ox)>2||Math.abs(qy-oy)>2)){a.sjit++;}ox=qx;oy=qy;if(e.type==="pointermove"){a.moves++;if(px!==null){var ddx=x-px,ddy=y-py;a.motion+=Math.sqrt(ddx*ddx+ddy*ddy);var mx=e.movementX||0,my=e.movementY||0;var c1=Math.abs(mx-ddx)+Math.abs(my-ddy),c2=Math.abs(mx-ddx*dpr)+Math.abs(my-ddy*dpr);if((c1<c2?c1:c2)>2){a.mism++;}if(pdx!==null&&(ddx*pdx+ddy*pdy)<0){a.turns++;}pdx=ddx;pdy=ddy;}else{fx=x;fy=y;}px=x;py=y;}}if(a.moves>=40){D();}}function V(){if(document.visibilityState==='hidden'&&s){D();}}for(var i=0;i<evs.length;i++){addEventListener(evs[i],H,{passive:true});}addEventListener('visibilitychange',V);addEventListener('pagehide',function(){if(s){D();}},{capture:true});})();</script>
+<script>window.__CF$cv$params={r:'a7097b19ae566da5',t:'MTc5ODM4NjYyNQ==',u:'01a2b8322c2576cd805198ee0cd3bbfb',ut:'CrSNwClV_1CSh_0P-RDVSgGRt4Ohfvs9otIUfa7-sCqapd6vNBYOhO8kI2rbgxRx89P5JTwWEKKBAN_ovBcg_dUbjXU_GScDnaLb9wF3KPEpNQP5kHJC9cV0OGOjtqCvnQf_zEsE0KoSg3gM81LZntzzPVWTg4HtG8cvY_qHpxjg3DVRG4D9sycS1B7kKKUpjw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a7097b19ae566da5',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

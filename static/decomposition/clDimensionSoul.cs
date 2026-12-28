@@ -1,0 +1,69 @@
+using Fargowiltas.Content.Items.Tiles;
+using FargowiltasSouls.Content.Items.Materials;
+using FargowiltasSouls.Content.Rarities;
+using Terraria;
+using Terraria.DataStructures;
+using Terraria.ID;
+using Terraria.ModLoader;
+
+namespace FargowiltasSouls.Content.Items.Accessories.Souls;
+
+[AutoloadEquip(EquipType.Wings)]
+public class DimensionSoul : FlightMasteryWings
+{
+    public override void SetStaticDefaults()
+    {
+        base.SetStaticDefaults();
+
+
+        Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(6, 30));
+        ItemID.Sets.AnimatesAsSoul[Item.type] = true;
+    }
+
+    public override bool ModifyEquipTextureDraw(ref PlayerDrawSet drawInfo, ref DrawData drawData, EquipTexture equipTexture, string methodName)
+    {
+        DrawWings(ref drawInfo, ref drawData);
+        return false;
+    }
+
+    public override void SetDefaults()
+    {
+        Item.width = 32;
+        Item.height = 32;
+        Item.accessory = true;
+        Item.defense = 12;
+        Item.value = 5000000;
+        Item.rare = ModContent.RarityType<AbominableRarity>();
+
+        //Item.useStyle = ItemUseStyleID.HoldUp;
+        //Item.UseSound = SoundID.Item6;
+        //Item.useTime = Item.useAnimation = 90;
+    }
+
+    //public override bool? UseItem(Player player) => true;
+
+    public override void UpdateAccessory(Player player, bool hideVisual)
+    {
+        player.FargoSouls().DimensionSoul = true;
+        ColossusSoul.AddEffects(player, Item, 100, 0.2f, 4);
+        SupersonicSoul.AddEffects(player, Item, hideVisual);
+        FlightMasterySoul.AddEffects(player, Item);
+        TrawlerSoul.AddEffects(player, Item, hideVisual);
+        WorldShaperSoul.AddEffects(player, Item, hideVisual);
+    }
+    public override void AddRecipes()
+    {
+        CreateRecipe()
+
+        .AddIngredient<ColossusSoul>()
+        .AddIngredient<SupersonicSoul>()
+        .AddIngredient<FlightMasterySoul>()
+        .AddIngredient<TrawlerSoul>()
+        .AddIngredient<WorldShaperSoul>()
+        .AddIngredient<AbomEnergy>(10)
+
+        .AddTile<CrucibleCosmosSheet>()
+
+        .Register();
+    }
+}

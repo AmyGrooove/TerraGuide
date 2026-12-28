@@ -1,0 +1,6 @@
+from util import *
+def pages(d,l):return [(d+k,'https://'+d+'.wiki.gg/wiki/'+k) for k in l.split()]
+jobs=pages('splitmod',"Armor_modifiers Mod_progression Elements Seth Mirage Insurgent Unchained Suspicious_Looking_Gizmo Snow_Beacon Tectonic_Key Sinister_Candle Amber_Mirror Trusted_Key Pandora%27s_Cup Spirit Menace One-Shot Paraffin Mana_Overload")+pages('fargosmods',"Mutant%27s_Pact Main_Page Trojan_Squirrel Cursed_Coffin Deviantt Banished_Baron Lifelight Abominationn Mutant King_Slime Eye_of_Cthulhu Eater_of_Worlds Brain_of_Cthulhu Queen_Bee Skeletron Deerclops Wall_of_Flesh Queen_Slime The_Twins The_Destroyer Skeletron_Prime Plantera Golem Duke_Fishron Empress_of_Light Lunatic_Cultist Moon_Lord Urn_of_Souls")+pages('terraria','Slime_Crown Deer_Thing Abeemination Worm_Food Mechanical_Worm Mechanical_Eye Mechanical_Skull Bloody_Spine Celestial_Sigil')
+jobs+=[(os.path.basename(o),'https://raw.githubusercontent.com/Fargowilta/FargowiltasSouls/master/'+o) for o in tree() if (o.endswith('_Head_Boss.png') and 'ChampionHead' not in o) or (o.startswith('Content/Items/Consumables/') and o.endswith('.cs'))]
+jobs+=[('pic'+str(i),('https://splitmod.wiki.gg' if u.startswith('/') else '')+u.split('?')[0]) for i,u in enumerate(imgs('splitmodBosses')) if 16<=i<=44]
+batch(jobs)

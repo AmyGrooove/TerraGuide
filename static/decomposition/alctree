@@ -1,0 +1,2200 @@
+{
+  "sha": "c719c433cd5bef1ad2c70634eeb5ff7159f9c9b0",
+  "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/c719c433cd5bef1ad2c70634eeb5ff7159f9c9b0",
+  "tree": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfe0770424b2a19faf507a501ebfc23be8f54e7b",
+      "size": 66,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/dfe0770424b2a19faf507a501ebfc23be8f54e7b"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a4aabae44e15588b34a9fad160f76930f683250",
+      "size": 292,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7a4aabae44e15588b34a9fad160f76930f683250"
+    },
+    {
+      "path": "AlchemistNPCLite.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c8146e904d06452d734ef4bad35afb6f57612b8",
+      "size": 6798,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3c8146e904d06452d734ef4bad35afb6f57612b8"
+    },
+    {
+      "path": "AlchemistNPCLitePlayer.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2dc04956ad789dea301fec15b585fbd04a2de7e0",
+      "size": 20839,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/2dc04956ad789dea301fec15b585fbd04a2de7e0"
+    },
+    {
+      "path": "AlchemistNPCLiteWorld.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa88b15517f8ffa69448acaa0e0faa3303a538e1",
+      "size": 22266,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/aa88b15517f8ffa69448acaa0e0faa3303a538e1"
+    },
+    {
+      "path": "Buffs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0cca07aac1c0a464f5c016b2a5d4cfaba978e1bb",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/0cca07aac1c0a464f5c016b2a5d4cfaba978e1bb"
+    },
+    {
+      "path": "Buffs/AlchemistNPCLiteGlobalBuff.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc1677839d58c18c4e42e964e65f6ad206dce479",
+      "size": 398,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/dc1677839d58c18c4e42e964e65f6ad206dce479"
+    },
+    {
+      "path": "Buffs/BattleComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0736be8b1383c462e3d3bfc323265a74e82a86c",
+      "size": 1000,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b0736be8b1383c462e3d3bfc323265a74e82a86c"
+    },
+    {
+      "path": "Buffs/BattleComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e4e780823aab9830bea24c8a3ce66c6d56aaf58",
+      "size": 664,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4e4e780823aab9830bea24c8a3ce66c6d56aaf58"
+    },
+    {
+      "path": "Buffs/Blurring.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acf7721dfc5e781f7b9b0f5b46f3bb0f339555b9",
+      "size": 690,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/acf7721dfc5e781f7b9b0f5b46f3bb0f339555b9"
+    },
+    {
+      "path": "Buffs/Blurring.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae5c73b01b9e18c00a09af541c08c4d9a0ea26ae",
+      "size": 704,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ae5c73b01b9e18c00a09af541c08c4d9a0ea26ae"
+    },
+    {
+      "path": "Buffs/BuffTemplate.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "982209e4f986406e7b7dcd45406fef528aa0c2bb",
+      "size": 340,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/982209e4f986406e7b7dcd45406fef528aa0c2bb"
+    },
+    {
+      "path": "Buffs/BuilderComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "035cc39b9a7e8dbbdbcace35bd4b9cc98976a063",
+      "size": 726,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/035cc39b9a7e8dbbdbcace35bd4b9cc98976a063"
+    },
+    {
+      "path": "Buffs/BuilderComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "842491eb0703e98ef3959ba8290340d1efb23b37",
+      "size": 652,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/842491eb0703e98ef3959ba8290340d1efb23b37"
+    },
+    {
+      "path": "Buffs/CalamityComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70f1a89a778bbaeaa215f2beecaf5407a9532033",
+      "size": 2062,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/70f1a89a778bbaeaa215f2beecaf5407a9532033"
+    },
+    {
+      "path": "Buffs/CalamityComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdd11d7844d06212845f14f6a85e4f456eaac9dc",
+      "size": 550,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/fdd11d7844d06212845f14f6a85e4f456eaac9dc"
+    },
+    {
+      "path": "Buffs/Corrosion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2d2c81b8bf1722b18e98badaad8b0c14b4edc01",
+      "size": 573,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a2d2c81b8bf1722b18e98badaad8b0c14b4edc01"
+    },
+    {
+      "path": "Buffs/Corrosion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "625236ddef158b17570a163eb722db00f1af357d",
+      "size": 628,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/625236ddef158b17570a163eb722db00f1af357d"
+    },
+    {
+      "path": "Buffs/DebuffTemplate.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "778a6abfebfa7897f4fc35d98c49f80b3835014a",
+      "size": 327,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/778a6abfebfa7897f4fc35d98c49f80b3835014a"
+    },
+    {
+      "path": "Buffs/DiscordBuff.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "702224303d4ab0289030fa578495c2d5279ba94b",
+      "size": 323,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/702224303d4ab0289030fa578495c2d5279ba94b"
+    },
+    {
+      "path": "Buffs/DiscordBuff.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5208bc04dd11f658dba9f81f36c86989318bc131",
+      "size": 532,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/5208bc04dd11f658dba9f81f36c86989318bc131"
+    },
+    {
+      "path": "Buffs/Excavation.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4da7f69ad4ffa4480fe6d5a1d803882ca6f49922",
+      "size": 1301,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4da7f69ad4ffa4480fe6d5a1d803882ca6f49922"
+    },
+    {
+      "path": "Buffs/Excavation.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e01df2dc5a6b84a22dd753e9b6c879b6f2019006",
+      "size": 377,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e01df2dc5a6b84a22dd753e9b6c879b6f2019006"
+    },
+    {
+      "path": "Buffs/ExplorerComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04a84acb7c9a038c938bddb22ff2097f8c0dae7f",
+      "size": 1531,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/04a84acb7c9a038c938bddb22ff2097f8c0dae7f"
+    },
+    {
+      "path": "Buffs/ExplorerComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "486d6a22b100b6ca545dc7384a5495419ba7702d",
+      "size": 502,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/486d6a22b100b6ca545dc7384a5495419ba7702d"
+    },
+    {
+      "path": "Buffs/FishingComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3399372e248025437c17fd83ea330ce63be6dbf",
+      "size": 3563,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f3399372e248025437c17fd83ea330ce63be6dbf"
+    },
+    {
+      "path": "Buffs/FishingComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73a520545af1b3a48105654efe186bef2984fabf",
+      "size": 590,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/73a520545af1b3a48105654efe186bef2984fabf"
+    },
+    {
+      "path": "Buffs/Fortitude.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "156f01fda8da8e8203f913c8cc3d579910c11dfc",
+      "size": 450,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/156f01fda8da8e8203f913c8cc3d579910c11dfc"
+    },
+    {
+      "path": "Buffs/Fortitude.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "459e89857973af31c45a1c329d99db2549eb1750",
+      "size": 712,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/459e89857973af31c45a1c329d99db2549eb1750"
+    },
+    {
+      "path": "Buffs/GreaterDangersense.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6620fadb58fb3dd704899aa3279e33e6e75d2ed",
+      "size": 438,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a6620fadb58fb3dd704899aa3279e33e6e75d2ed"
+    },
+    {
+      "path": "Buffs/GreaterDangersense.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19dd516095706fb6811f9b846b09d4d517e5ae4e",
+      "size": 530,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/19dd516095706fb6811f9b846b09d4d517e5ae4e"
+    },
+    {
+      "path": "Buffs/ImbueBuffTemplate.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df701c0fce2d0f23b931bef121de71ae393358c1",
+      "size": 351,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/df701c0fce2d0f23b931bef121de71ae393358c1"
+    },
+    {
+      "path": "Buffs/LongInvincible.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d096103d77f665004f8408c6064372ddc196dcb",
+      "size": 455,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/2d096103d77f665004f8408c6064372ddc196dcb"
+    },
+    {
+      "path": "Buffs/LongInvincible.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bfaeea4fca8cd97432f19f4934204342c238d44",
+      "size": 582,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3bfaeea4fca8cd97432f19f4934204342c238d44"
+    },
+    {
+      "path": "Buffs/MageComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e85eba9941f33e01383fbe994f57428304c33d40",
+      "size": 938,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e85eba9941f33e01383fbe994f57428304c33d40"
+    },
+    {
+      "path": "Buffs/MageComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c95e83c972f98225ad10d7684de598f74a22e67f",
+      "size": 499,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/c95e83c972f98225ad10d7684de598f74a22e67f"
+    },
+    {
+      "path": "Buffs/MorePotionsComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a7282cf802beb57425230c4e87f8ae3a7a09261",
+      "size": 3366,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7a7282cf802beb57425230c4e87f8ae3a7a09261"
+    },
+    {
+      "path": "Buffs/MorePotionsComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b1190f7391caa77fe9e4e8be22c792d1d922f72",
+      "size": 527,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3b1190f7391caa77fe9e4e8be22c792d1d922f72"
+    },
+    {
+      "path": "Buffs/NinjaSkill.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce3253d3c3f73478e3fd94e97c216c1ab9c3c218",
+      "size": 1127,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ce3253d3c3f73478e3fd94e97c216c1ab9c3c218"
+    },
+    {
+      "path": "Buffs/NinjaSkill.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "100f89ccfdda756507773b77f7f232c90e1f5de4",
+      "size": 492,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/100f89ccfdda756507773b77f7f232c90e1f5de4"
+    },
+    {
+      "path": "Buffs/RangerComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f520f81fe92b2b246031372ca6f668b4d16869d",
+      "size": 833,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4f520f81fe92b2b246031372ca6f668b4d16869d"
+    },
+    {
+      "path": "Buffs/RangerComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dce7d57a7669d03a62ddc04ca6af3388576eef52",
+      "size": 507,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/dce7d57a7669d03a62ddc04ca6af3388576eef52"
+    },
+    {
+      "path": "Buffs/SpiritComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3362af7bf44aae50755c035b33d99a0894a08db1",
+      "size": 1858,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3362af7bf44aae50755c035b33d99a0894a08db1"
+    },
+    {
+      "path": "Buffs/SpiritComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bea4a897212befef44c2e5a16e3fecfa7734740c",
+      "size": 520,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/bea4a897212befef44c2e5a16e3fecfa7734740c"
+    },
+    {
+      "path": "Buffs/StationUltimaBuff.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0711994d9761da3c262e54dda27e9f69fd90d7af",
+      "size": 1251,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/0711994d9761da3c262e54dda27e9f69fd90d7af"
+    },
+    {
+      "path": "Buffs/StationUltimaBuff.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d128c941dc9a2375526173494ac51b0cd9f89acb",
+      "size": 620,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/d128c941dc9a2375526173494ac51b0cd9f89acb"
+    },
+    {
+      "path": "Buffs/SummonerComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d6eb0546dc7527af096bd799a9171e6765e630d",
+      "size": 1164,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3d6eb0546dc7527af096bd799a9171e6765e630d"
+    },
+    {
+      "path": "Buffs/SummonerComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6dba3ad05a24c1fd6615c4a3a582a7ebb0a3182",
+      "size": 688,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e6dba3ad05a24c1fd6615c4a3a582a7ebb0a3182"
+    },
+    {
+      "path": "Buffs/Sunshine.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c24b1df796dc2381b093ef390de4c1e71058928",
+      "size": 591,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3c24b1df796dc2381b093ef390de4c1e71058928"
+    },
+    {
+      "path": "Buffs/Sunshine.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c39881f4b3d5926bedb664330b382b2a462a673d",
+      "size": 683,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/c39881f4b3d5926bedb664330b382b2a462a673d"
+    },
+    {
+      "path": "Buffs/TankComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "589f64427c2c87ab9928847db9157f536288d4b7",
+      "size": 1729,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/589f64427c2c87ab9928847db9157f536288d4b7"
+    },
+    {
+      "path": "Buffs/TankComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5aaba1d4a2b0480c6fecd6dd9b00e9d31de44ccd",
+      "size": 644,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/5aaba1d4a2b0480c6fecd6dd9b00e9d31de44ccd"
+    },
+    {
+      "path": "Buffs/ThoriumComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c8e879e18b18fc29a422e0d1a06d4d69570f2d0",
+      "size": 1581,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/0c8e879e18b18fc29a422e0d1a06d4d69570f2d0"
+    },
+    {
+      "path": "Buffs/ThoriumComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b1190f7391caa77fe9e4e8be22c792d1d922f72",
+      "size": 527,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3b1190f7391caa77fe9e4e8be22c792d1d922f72"
+    },
+    {
+      "path": "Buffs/TitanSkin.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00610162ef1274bc74d8fde0545601899783fcf6",
+      "size": 738,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/00610162ef1274bc74d8fde0545601899783fcf6"
+    },
+    {
+      "path": "Buffs/TitanSkin.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98bc56f428aa6e68e0dc883864fae0b7557dcc00",
+      "size": 564,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/98bc56f428aa6e68e0dc883864fae0b7557dcc00"
+    },
+    {
+      "path": "Buffs/TrapsBuff.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "014a8324e682ef52166829cb6f8a8c33be425e8c",
+      "size": 486,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/014a8324e682ef52166829cb6f8a8c33be425e8c"
+    },
+    {
+      "path": "Buffs/TrapsBuff.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ce1ee0a3ba1945762569d46bc53657547416bfa",
+      "size": 666,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/1ce1ee0a3ba1945762569d46bc53657547416bfa"
+    },
+    {
+      "path": "Buffs/TrueDiscordBuff.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b876450a696e5888fbda831150fd43a827310f7c",
+      "size": 498,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b876450a696e5888fbda831150fd43a827310f7c"
+    },
+    {
+      "path": "Buffs/TrueDiscordBuff.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d7f526779c6361ba46db8bb64ef4cf90cfec152",
+      "size": 522,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/8d7f526779c6361ba46db8bb64ef4cf90cfec152"
+    },
+    {
+      "path": "Buffs/UniversalComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99c7259e51de8434eae3b24e1cd3ca4b03f6406d",
+      "size": 3250,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/99c7259e51de8434eae3b24e1cd3ca4b03f6406d"
+    },
+    {
+      "path": "Buffs/UniversalComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e32572eea60417b43bbe604af18393e750e4115d",
+      "size": 547,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e32572eea60417b43bbe604af18393e750e4115d"
+    },
+    {
+      "path": "Buffs/VanTankComb.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb72d33f6fbca369adf7b29baab410f3ad80bab9",
+      "size": 1207,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/cb72d33f6fbca369adf7b29baab410f3ad80bab9"
+    },
+    {
+      "path": "Buffs/VanTankComb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87d429fd0a9f6c3cd0b0eee1fa0b6ff259f93233",
+      "size": 483,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/87d429fd0a9f6c3cd0b0eee1fa0b6ff259f93233"
+    },
+    {
+      "path": "Dusts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "adf6fabab042a52b728c22fe209827cc83e6138a",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/adf6fabab042a52b728c22fe209827cc83e6138a"
+    },
+    {
+      "path": "Dusts/AlchFlask.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfa7741f9b0234710930eae7522f433742be2576",
+      "size": 641,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/bfa7741f9b0234710930eae7522f433742be2576"
+    },
+    {
+      "path": "Dusts/AlchFlask.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aeb54b2b4cc85321a77c35589b4132c372425741",
+      "size": 321,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/aeb54b2b4cc85321a77c35589b4132c372425741"
+    },
+    {
+      "path": "Globals",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bb9c11b231a1c45051015e8a9b99e74ef1b10666",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/bb9c11b231a1c45051015e8a9b99e74ef1b10666"
+    },
+    {
+      "path": "Globals/ShopPaginatorGlobalNPC.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b7365a4174c2d894c5a16c6e3e7cf0b25730db3",
+      "size": 538,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7b7365a4174c2d894c5a16c6e3e7cf0b25730db3"
+    },
+    {
+      "path": "Interface",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7f8aa591e10d692b91d2a0bc2c84800fb3b49819",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/7f8aa591e10d692b91d2a0bc2c84800fb3b49819"
+    },
+    {
+      "path": "Interface/ButtonBack.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d3fc8c89e09c393b146859bbff367b937b10ad5",
+      "size": 340,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7d3fc8c89e09c393b146859bbff367b937b10ad5"
+    },
+    {
+      "path": "Interface/ButtonClose.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d2c627bbc324186f5588b6ac287ffd7dbd07c3c",
+      "size": 689,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4d2c627bbc324186f5588b6ac287ffd7dbd07c3c"
+    },
+    {
+      "path": "Interface/ButtonSet.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae870fe9e6525e59655b4af408f3c6efb6f2ff8e",
+      "size": 665,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ae870fe9e6525e59655b4af408f3c6efb6f2ff8e"
+    },
+    {
+      "path": "Interface/ShopChangeUI.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ceb9600d78c05e9b893fb0118a46bb3dc21ca50d",
+      "size": 9952,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ceb9600d78c05e9b893fb0118a46bb3dc21ca50d"
+    },
+    {
+      "path": "Interface/ShopChangeUIA.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1baffcfc3644287fd9b9e25256dfb9a2f5942ca8",
+      "size": 14317,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/1baffcfc3644287fd9b9e25256dfb9a2f5942ca8"
+    },
+    {
+      "path": "Interface/ShopChangeUIM.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e02dddab3a977345447fe54e11f5f6385d4f8fb",
+      "size": 9216,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7e02dddab3a977345447fe54e11f5f6385d4f8fb"
+    },
+    {
+      "path": "Interface/ShopChangeUIO.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12b4e8082b813c22f44bb0188475ec9f09a918d6",
+      "size": 11355,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/12b4e8082b813c22f44bb0188475ec9f09a918d6"
+    },
+    {
+      "path": "Interface/ShopChangeUIT.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7893a757f5e3c57c85a1d24c6d46758ef1b83e0",
+      "size": 7243,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/d7893a757f5e3c57c85a1d24c6d46758ef1b83e0"
+    },
+    {
+      "path": "Interface/ShopPageUI.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4441dc5ea11427ec08003a330b87677798bc835c",
+      "size": 3724,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4441dc5ea11427ec08003a330b87677798bc835c"
+    },
+    {
+      "path": "Items",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b2a5f9990975e2868eef99738f2cbb115c055507",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/b2a5f9990975e2868eef99738f2cbb115c055507"
+    },
+    {
+      "path": "Items/AlchemistGlobalItem.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5516372b1a05b987b478220d143a58c8e2f9d134",
+      "size": 11055,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/5516372b1a05b987b478220d143a58c8e2f9d134"
+    },
+    {
+      "path": "Items/BattleCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78ff2be5a929b173cd19cc2296c75f54981f2193",
+      "size": 1743,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/78ff2be5a929b173cd19cc2296c75f54981f2193"
+    },
+    {
+      "path": "Items/BattleCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "adc5e4d3b7764598e375a839f3a06cd45fedafb3",
+      "size": 602,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/adc5e4d3b7764598e375a839f3a06cd45fedafb3"
+    },
+    {
+      "path": "Items/BeachTeleporterPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "839cd89e7d696b06ba26e023156dfe3e1060b002",
+      "size": 1255,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/839cd89e7d696b06ba26e023156dfe3e1060b002"
+    },
+    {
+      "path": "Items/BeachTeleporterPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0eabae225ece56d4b6b5b243a25a0a13df8829a0",
+      "size": 722,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/0eabae225ece56d4b6b5b243a25a0a13df8829a0"
+    },
+    {
+      "path": "Items/BewitchingPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f406bd3426fd52eb3b8440d09366697416594f68",
+      "size": 1772,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f406bd3426fd52eb3b8440d09366697416594f68"
+    },
+    {
+      "path": "Items/BewitchingPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a57d380ebfb54c85e70782487c44852ede043a24",
+      "size": 656,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a57d380ebfb54c85e70782487c44852ede043a24"
+    },
+    {
+      "path": "Items/BlurringPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2d61351210a6841ff55b116e2daa781a885ef4f",
+      "size": 1948,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a2d61351210a6841ff55b116e2daa781a885ef4f"
+    },
+    {
+      "path": "Items/BlurringPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad51d32c23069c8ff040d1e5273798e468bdcfb7",
+      "size": 494,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ad51d32c23069c8ff040d1e5273798e468bdcfb7"
+    },
+    {
+      "path": "Items/BuilderCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c2d29988e4b25a02405121a511a78e8ce5408cc",
+      "size": 1562,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3c2d29988e4b25a02405121a511a78e8ce5408cc"
+    },
+    {
+      "path": "Items/BuilderCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c1e48df4a0a331956d48cd37e0409f8626c7c73",
+      "size": 561,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/5c1e48df4a0a331956d48cd37e0409f8626c7c73"
+    },
+    {
+      "path": "Items/CalamityCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c85b88c4fc3ebda69318011904abb65d8334448a",
+      "size": 2090,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/c85b88c4fc3ebda69318011904abb65d8334448a"
+    },
+    {
+      "path": "Items/CalamityCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9149190e548637dac3a790e04fc9f704aa3bf1ef",
+      "size": 695,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/9149190e548637dac3a790e04fc9f704aa3bf1ef"
+    },
+    {
+      "path": "Items/DiscordPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42db4a62b4fabaa0866de53ccf1bd71db5d2b4a8",
+      "size": 1304,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/42db4a62b4fabaa0866de53ccf1bd71db5d2b4a8"
+    },
+    {
+      "path": "Items/DiscordPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32629d0a10b331a1052cd728ccb01d69266e51b3",
+      "size": 635,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/32629d0a10b331a1052cd728ccb01d69266e51b3"
+    },
+    {
+      "path": "Items/Dopamine.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68d1c4e2b225ef0cacb9d43c9bf5f68a9d5fa80c",
+      "size": 1568,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/68d1c4e2b225ef0cacb9d43c9bf5f68a9d5fa80c"
+    },
+    {
+      "path": "Items/Dopamine.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e22615624165db258020424b2d0722b1b1fee7f8",
+      "size": 872,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e22615624165db258020424b2d0722b1b1fee7f8"
+    },
+    {
+      "path": "Items/DungeonTeleportationPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2ce6abfb3b2ea745ce1b51cb07196e8128671ff",
+      "size": 738,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/c2ce6abfb3b2ea745ce1b51cb07196e8128671ff"
+    },
+    {
+      "path": "Items/DungeonTeleportationPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b292b968373ccddb46248489894279783305847e",
+      "size": 462,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b292b968373ccddb46248489894279783305847e"
+    },
+    {
+      "path": "Items/ExcavationPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09b89e0fcd7161cce1ccabe98c7c113a6a8d8be5",
+      "size": 1687,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/09b89e0fcd7161cce1ccabe98c7c113a6a8d8be5"
+    },
+    {
+      "path": "Items/ExcavationPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b31a3367a81ad4c07d8c761c939055b6867fb0a",
+      "size": 577,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/6b31a3367a81ad4c07d8c761c939055b6867fb0a"
+    },
+    {
+      "path": "Items/ExplorerCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90dd35f0db9962dbdf6348da680e3a18690f2ddd",
+      "size": 1923,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/90dd35f0db9962dbdf6348da680e3a18690f2ddd"
+    },
+    {
+      "path": "Items/ExplorerCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe4404218f154ed5085d88c304c3a33c788b288e",
+      "size": 467,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/fe4404218f154ed5085d88c304c3a33c788b288e"
+    },
+    {
+      "path": "Items/FishingCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08f57a6f6155ca7a1b26e00f7acb49b1d8da55c9",
+      "size": 1860,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/08f57a6f6155ca7a1b26e00f7acb49b1d8da55c9"
+    },
+    {
+      "path": "Items/FishingCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d66764d481d4ee6f8efc0e98ad5a08275c205e0e",
+      "size": 1271,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/d66764d481d4ee6f8efc0e98ad5a08275c205e0e"
+    },
+    {
+      "path": "Items/FortitudePotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6247cf438e50cb8962d89458132a27471ae75a9f",
+      "size": 2011,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/6247cf438e50cb8962d89458132a27471ae75a9f"
+    },
+    {
+      "path": "Items/FortitudePotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "692936d310353e2c4c4efc6258dd293ac97d82c9",
+      "size": 765,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/692936d310353e2c4c4efc6258dd293ac97d82c9"
+    },
+    {
+      "path": "Items/GreaterDangersensePotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78c99f6fd8a0b5d4d55a0d333c9f94a589283a2b",
+      "size": 1078,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/78c99f6fd8a0b5d4d55a0d333c9f94a589283a2b"
+    },
+    {
+      "path": "Items/GreaterDangersensePotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f0c1615a1d8aa010b6f16840645773d4ec90faa",
+      "size": 469,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/1f0c1615a1d8aa010b6f16840645773d4ec90faa"
+    },
+    {
+      "path": "Items/HeartAttackPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3787f418152b190c802a4613bcd8071a2cdb89c4",
+      "size": 2194,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3787f418152b190c802a4613bcd8071a2cdb89c4"
+    },
+    {
+      "path": "Items/HeartAttackPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfba209a9020201e010a1ae268b16b3781f36145",
+      "size": 344,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/bfba209a9020201e010a1ae268b16b3781f36145"
+    },
+    {
+      "path": "Items/InvincibilityPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfafc7c05e97d6c43b890426efc0b341fa395f22",
+      "size": 1951,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/dfafc7c05e97d6c43b890426efc0b341fa395f22"
+    },
+    {
+      "path": "Items/InvincibilityPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db33bf95fb95c276797160438f134739b3469ed8",
+      "size": 854,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/db33bf95fb95c276797160438f134739b3469ed8"
+    },
+    {
+      "path": "Items/JungleTeleporterPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a75593890be56770f7fac45d639758d5230ffdd1",
+      "size": 1258,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a75593890be56770f7fac45d639758d5230ffdd1"
+    },
+    {
+      "path": "Items/JungleTeleporterPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a231fab60c0c484fde1d48d9804fa6582cdb7e13",
+      "size": 578,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a231fab60c0c484fde1d48d9804fa6582cdb7e13"
+    },
+    {
+      "path": "Items/MageCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "663b61ce3bade91792021d996848c701cf3f32fc",
+      "size": 1679,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/663b61ce3bade91792021d996848c701cf3f32fc"
+    },
+    {
+      "path": "Items/MageCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b2ccf7af759b9a98d06ff28dc5c759b4034b116",
+      "size": 635,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/6b2ccf7af759b9a98d06ff28dc5c759b4034b116"
+    },
+    {
+      "path": "Items/Misc",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "be76dc379784a5473fea0b64c857578e4e936dff",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/be76dc379784a5473fea0b64c857578e4e936dff"
+    },
+    {
+      "path": "Items/Misc/AlchemistCharmTier1.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d190cab0594d1ae2d2b54af2ca3b2e6f24c4885",
+      "size": 605,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4d190cab0594d1ae2d2b54af2ca3b2e6f24c4885"
+    },
+    {
+      "path": "Items/Misc/AlchemistCharmTier1.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62b9729d63ebb57bcf84357fed3a258ee1910d9f",
+      "size": 416,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/62b9729d63ebb57bcf84357fed3a258ee1910d9f"
+    },
+    {
+      "path": "Items/Misc/AlchemistCharmTier2.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48b311e3d16842dc2e0fb752556c4835c14ee17a",
+      "size": 1110,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/48b311e3d16842dc2e0fb752556c4835c14ee17a"
+    },
+    {
+      "path": "Items/Misc/AlchemistCharmTier2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32d2356f67493e64abf31076e4494ed6179492a2",
+      "size": 441,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/32d2356f67493e64abf31076e4494ed6179492a2"
+    },
+    {
+      "path": "Items/Misc/AlchemistCharmTier3.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44edb9bf78e2e715e8d11599f2e8011a522aef84",
+      "size": 1122,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/44edb9bf78e2e715e8d11599f2e8011a522aef84"
+    },
+    {
+      "path": "Items/Misc/AlchemistCharmTier3.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d439cf968abdf8e17f22969c92d40188910802b",
+      "size": 443,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/5d439cf968abdf8e17f22969c92d40188910802b"
+    },
+    {
+      "path": "Items/Misc/AlchemistCharmTier4.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1818de6a1c2110377500f311b02575d216734787",
+      "size": 1281,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/1818de6a1c2110377500f311b02575d216734787"
+    },
+    {
+      "path": "Items/Misc/AlchemistCharmTier4.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89c494f7af27588350f2cfb8f5f52138ca5327af",
+      "size": 443,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/89c494f7af27588350f2cfb8f5f52138ca5327af"
+    },
+    {
+      "path": "Items/Misc/GlobalTeleporter.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5249e640eb4085ca258e377985817867b8637bc",
+      "size": 931,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e5249e640eb4085ca258e377985817867b8637bc"
+    },
+    {
+      "path": "Items/Misc/GlobalTeleporter.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da84596e1b2b748e8c8d6b0f223ed50000806457",
+      "size": 448,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/da84596e1b2b748e8c8d6b0f223ed50000806457"
+    },
+    {
+      "path": "Items/Misc/GlobalTeleporterUp.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abd62da1ec829c01c72540efebea4476e08dea96",
+      "size": 892,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/abd62da1ec829c01c72540efebea4476e08dea96"
+    },
+    {
+      "path": "Items/Misc/GlobalTeleporterUp.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56f274fa2d71297dbc512d283971596e5458a8f7",
+      "size": 451,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/56f274fa2d71297dbc512d283971596e5458a8f7"
+    },
+    {
+      "path": "Items/Misc/LuckCharm.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f16c57ce9eead64af053851fdfbaa42d67cbdda9",
+      "size": 432,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f16c57ce9eead64af053851fdfbaa42d67cbdda9"
+    },
+    {
+      "path": "Items/Misc/LuckCharm.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8709fddfb9efdd9d61b3be94fe16e0347be633cf",
+      "size": 428,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/8709fddfb9efdd9d61b3be94fe16e0347be633cf"
+    },
+    {
+      "path": "Items/Misc/LuckCharmT2.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16b06092146114394f4ee0e49d61a007483e1270",
+      "size": 938,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/16b06092146114394f4ee0e49d61a007483e1270"
+    },
+    {
+      "path": "Items/Misc/LuckCharmT2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58074d5686aa54e343f3b2caacf778b9e04ea9dc",
+      "size": 448,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/58074d5686aa54e343f3b2caacf778b9e04ea9dc"
+    },
+    {
+      "path": "Items/Misc/WorldControlUnit.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c9810d12f65387521f2e58d4f2b6df12dc889e2",
+      "size": 4725,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/5c9810d12f65387521f2e58d4f2b6df12dc889e2"
+    },
+    {
+      "path": "Items/Misc/WorldControlUnit.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ef7fa7762bccfc04d678ef88fef46ceb05a8c60",
+      "size": 287,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/2ef7fa7762bccfc04d678ef88fef46ceb05a8c60"
+    },
+    {
+      "path": "Items/MorePotionsCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c148fc1bd5ba79292a729f8fde1b86c51deb7dd",
+      "size": 2682,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4c148fc1bd5ba79292a729f8fde1b86c51deb7dd"
+    },
+    {
+      "path": "Items/MorePotionsCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e37dec8d7a32d68a6ef3556c8178bf6d13a78e0",
+      "size": 620,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7e37dec8d7a32d68a6ef3556c8178bf6d13a78e0"
+    },
+    {
+      "path": "Items/NatureBlessingPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "070976bd67f76758748a73a901fc799a1753983f",
+      "size": 927,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/070976bd67f76758748a73a901fc799a1753983f"
+    },
+    {
+      "path": "Items/NatureBlessingPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6c84eb39a2a4f374bf617e72d2d86873e45eab6",
+      "size": 527,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a6c84eb39a2a4f374bf617e72d2d86873e45eab6"
+    },
+    {
+      "path": "Items/NinjaPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28d5181579478c13a1743016b012c2e09921b783",
+      "size": 2425,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/28d5181579478c13a1743016b012c2e09921b783"
+    },
+    {
+      "path": "Items/NinjaPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b70a3e989746f96a1900802c3b816ec99890682",
+      "size": 535,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4b70a3e989746f96a1900802c3b816ec99890682"
+    },
+    {
+      "path": "Items/Notes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d4b55f6a162ed7b4e4149d16254249e6dfbcd3e1",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/d4b55f6a162ed7b4e4149d16254249e6dfbcd3e1"
+    },
+    {
+      "path": "Items/Notes/InformatingNote.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5beeee186b36ab29999ee1b0eb2cd2031f877065",
+      "size": 394,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/5beeee186b36ab29999ee1b0eb2cd2031f877065"
+    },
+    {
+      "path": "Items/Notes/InformatingNote.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61660d2fa23e3082c060d9277de6d048e324dffa",
+      "size": 758,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/61660d2fa23e3082c060d9277de6d048e324dffa"
+    },
+    {
+      "path": "Items/OceanTeleporterPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "342baa2355f75570f468e10a3a7030a4b2a2fb0b",
+      "size": 1255,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/342baa2355f75570f468e10a3a7030a4b2a2fb0b"
+    },
+    {
+      "path": "Items/OceanTeleporterPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1778221923adf075fa82d80d0ca775014e12223f",
+      "size": 410,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/1778221923adf075fa82d80d0ca775014e12223f"
+    },
+    {
+      "path": "Items/PerfectDiscordPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9e559080d8fed6f405a27de2568c2ce27416f4c",
+      "size": 1315,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/d9e559080d8fed6f405a27de2568c2ce27416f4c"
+    },
+    {
+      "path": "Items/PerfectDiscordPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3a6122c70205521aa27fdb813eef7dbfd335386",
+      "size": 679,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b3a6122c70205521aa27fdb813eef7dbfd335386"
+    },
+    {
+      "path": "Items/Placeable",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d9e9891de6db4a331349d012f36e47a835a1ea05",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/d9e9891de6db4a331349d012f36e47a835a1ea05"
+    },
+    {
+      "path": "Items/Placeable/HMCraftPound.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93aa3fdde9653c2ea9a1132ab3b268869bb2dfa7",
+      "size": 1484,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/93aa3fdde9653c2ea9a1132ab3b268869bb2dfa7"
+    },
+    {
+      "path": "Items/Placeable/HMCraftPound.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e088b46c3ac721e489ed3e70f0615d5cb53d97d4",
+      "size": 327,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e088b46c3ac721e489ed3e70f0615d5cb53d97d4"
+    },
+    {
+      "path": "Items/Placeable/MateriaTransmutator.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a879eff979f2ada72849a1578e6e537b511a2ef",
+      "size": 1848,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/2a879eff979f2ada72849a1578e6e537b511a2ef"
+    },
+    {
+      "path": "Items/Placeable/MateriaTransmutator.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1111187543a626c8d989c3d646e6f2a3871d66c9",
+      "size": 840,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/1111187543a626c8d989c3d646e6f2a3871d66c9"
+    },
+    {
+      "path": "Items/Placeable/MateriaTransmutatorMK2.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dc60891fa7d87590756a9ee414e0a2433475517",
+      "size": 1365,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7dc60891fa7d87590756a9ee414e0a2433475517"
+    },
+    {
+      "path": "Items/Placeable/MateriaTransmutatorMK2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c8a540d012b4597a6b4bec399632fc292ec6bf0",
+      "size": 872,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4c8a540d012b4597a6b4bec399632fc292ec6bf0"
+    },
+    {
+      "path": "Items/Placeable/PreHMPenny.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "630a489c686f0d72a4eaa8e49273d4bc7df2d2f8",
+      "size": 1560,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/630a489c686f0d72a4eaa8e49273d4bc7df2d2f8"
+    },
+    {
+      "path": "Items/Placeable/PreHMPenny.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db32a90e649c534e49648c208d54f113e69a7f1a",
+      "size": 276,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/db32a90e649c534e49648c208d54f113e69a7f1a"
+    },
+    {
+      "path": "Items/Placeable/SpecCraftPoint.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b96c965a18db11278214938f203d674495378758",
+      "size": 1692,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b96c965a18db11278214938f203d674495378758"
+    },
+    {
+      "path": "Items/Placeable/SpecCraftPoint.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1b7b13c6bd6729e3e2e8f54ff95c4284126e765",
+      "size": 352,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e1b7b13c6bd6729e3e2e8f54ff95c4284126e765"
+    },
+    {
+      "path": "Items/RangerCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83ab46beab78e348dc5bffffdbb2326aff47a0f1",
+      "size": 1623,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/83ab46beab78e348dc5bffffdbb2326aff47a0f1"
+    },
+    {
+      "path": "Items/RangerCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abb97303de8907024e188d0e958811c5493d7dce",
+      "size": 629,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/abb97303de8907024e188d0e958811c5493d7dce"
+    },
+    {
+      "path": "Items/SpiritCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41f71c381c6de0b7f0c711e0c04387feb7f87de6",
+      "size": 2064,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/41f71c381c6de0b7f0c711e0c04387feb7f87de6"
+    },
+    {
+      "path": "Items/SpiritCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eec2bac763b0c9439dccbf9cb4eabf107fb8e17f",
+      "size": 655,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/eec2bac763b0c9439dccbf9cb4eabf107fb8e17f"
+    },
+    {
+      "path": "Items/SummonerCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d6556b7f0d732b88ff35b87496da83c90e5f175",
+      "size": 1570,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/6d6556b7f0d732b88ff35b87496da83c90e5f175"
+    },
+    {
+      "path": "Items/SummonerCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7af17ef5f336332100829990686181f5c22d5440",
+      "size": 1097,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7af17ef5f336332100829990686181f5c22d5440"
+    },
+    {
+      "path": "Items/Summoning",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "28b8ddfd5118d3198dd1f704eb58ab304c40b157",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/28b8ddfd5118d3198dd1f704eb58ab304c40b157"
+    },
+    {
+      "path": "Items/Summoning/APMC.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7efb9b47782c8c0c61b8e1f59c7056326c7e5879",
+      "size": 1364,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7efb9b47782c8c0c61b8e1f59c7056326c7e5879"
+    },
+    {
+      "path": "Items/Summoning/APMC.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7d6d2275ac95fab6fdd58b19eb43844fdb43e72",
+      "size": 286,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e7d6d2275ac95fab6fdd58b19eb43844fdb43e72"
+    },
+    {
+      "path": "Items/Summoning/AlchemistHorcrux.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79b2f6d552cb799367bf4e08fe922f78dfedbcfd",
+      "size": 1227,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/79b2f6d552cb799367bf4e08fe922f78dfedbcfd"
+    },
+    {
+      "path": "Items/Summoning/AlchemistHorcrux.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b018f64e33f6fc6613875f2b7c3ed90d0d561b21",
+      "size": 334,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b018f64e33f6fc6613875f2b7c3ed90d0d561b21"
+    },
+    {
+      "path": "Items/Summoning/ArchitectHorcrux.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b1046408ba7a7186b1f3a300df90c70ab9fe157",
+      "size": 1187,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/0b1046408ba7a7186b1f3a300df90c70ab9fe157"
+    },
+    {
+      "path": "Items/Summoning/ArchitectHorcrux.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06b38e3e743906717ceaaff041e6b2e076f783b4",
+      "size": 316,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/06b38e3e743906717ceaaff041e6b2e076f783b4"
+    },
+    {
+      "path": "Items/Summoning/BrewerHorcrux.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "575140366db09eb8bec3789a978e3a99069e1275",
+      "size": 1174,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/575140366db09eb8bec3789a978e3a99069e1275"
+    },
+    {
+      "path": "Items/Summoning/BrewerHorcrux.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8ed32935200379dd488bca9e763bb8c1940219e",
+      "size": 338,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a8ed32935200379dd488bca9e763bb8c1940219e"
+    },
+    {
+      "path": "Items/Summoning/HorrifyingSkull.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4357da0dd71e2cdd0211e7ce990b13cca1c10a9",
+      "size": 1267,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a4357da0dd71e2cdd0211e7ce990b13cca1c10a9"
+    },
+    {
+      "path": "Items/Summoning/HorrifyingSkull.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "880daa786e17a5a755dacadf3f1503aabdcdba34",
+      "size": 365,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/880daa786e17a5a755dacadf3f1503aabdcdba34"
+    },
+    {
+      "path": "Items/Summoning/JewelerHorcrux.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fcbfb97be52504790676cedfdf7133a447251cd",
+      "size": 1178,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/2fcbfb97be52504790676cedfdf7133a447251cd"
+    },
+    {
+      "path": "Items/Summoning/JewelerHorcrux.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b005445d2d95d6d5ebd731d86eda1aaacb11f9cf",
+      "size": 343,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b005445d2d95d6d5ebd731d86eda1aaacb11f9cf"
+    },
+    {
+      "path": "Items/Summoning/MusicianHorcrux.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fdaab9e230230e916760b2f67fe0bf13aa50a78",
+      "size": 1222,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/9fdaab9e230230e916760b2f67fe0bf13aa50a78"
+    },
+    {
+      "path": "Items/Summoning/MusicianHorcrux.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daa95e2cb4fee1dc4a00b49b5f0c16ace05d4400",
+      "size": 319,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/daa95e2cb4fee1dc4a00b49b5f0c16ace05d4400"
+    },
+    {
+      "path": "Items/Summoning/SingleUseCellphone.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec476faf2e59e3d52e2e5ec76d7afac247609dfa",
+      "size": 1814,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ec476faf2e59e3d52e2e5ec76d7afac247609dfa"
+    },
+    {
+      "path": "Items/Summoning/SingleUseCellphone.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4df692ba14e2aa9c527bab84561b1cf958dbf47",
+      "size": 550,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/c4df692ba14e2aa9c527bab84561b1cf958dbf47"
+    },
+    {
+      "path": "Items/Summoning/TinkererHorcrux.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cc07aba744cef4c5ada3e3f3c2b2156bfd96c7b",
+      "size": 1413,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/9cc07aba744cef4c5ada3e3f3c2b2156bfd96c7b"
+    },
+    {
+      "path": "Items/Summoning/TinkererHorcrux.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f50da3ae0381b072e1e82e92fadd120db0f01a63",
+      "size": 324,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f50da3ae0381b072e1e82e92fadd120db0f01a63"
+    },
+    {
+      "path": "Items/SunshinePotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bcafc154b28b67f6963a99ca8f9314349942230",
+      "size": 1772,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/9bcafc154b28b67f6963a99ca8f9314349942230"
+    },
+    {
+      "path": "Items/SunshinePotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61a758c3ac3942edbec9094d8654813905ae47bd",
+      "size": 652,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/61a758c3ac3942edbec9094d8654813905ae47bd"
+    },
+    {
+      "path": "Items/TankCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19f22c60f4d0e3f3f1b6b8c30d9e1bc6fb72a85d",
+      "size": 1997,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/19f22c60f4d0e3f3f1b6b8c30d9e1bc6fb72a85d"
+    },
+    {
+      "path": "Items/TankCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ca4c289a911d6a5b2ebe6b192d5fa1c8bc94412",
+      "size": 589,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/1ca4c289a911d6a5b2ebe6b192d5fa1c8bc94412"
+    },
+    {
+      "path": "Items/TeleportClass.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95ebb55699e8a3c8373b5cdd6a83d8f3419df643",
+      "size": 12193,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/95ebb55699e8a3c8373b5cdd6a83d8f3419df643"
+    },
+    {
+      "path": "Items/TempleTeleportationPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23f7d3f232ffd01bf2f0fa15187b186a05c33914",
+      "size": 738,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/23f7d3f232ffd01bf2f0fa15187b186a05c33914"
+    },
+    {
+      "path": "Items/TempleTeleportationPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f14df9c844d20e1de947f4d95ae3f9acda03955",
+      "size": 602,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4f14df9c844d20e1de947f4d95ae3f9acda03955"
+    },
+    {
+      "path": "Items/ThoriumCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fcfacf69252b3b19b65eb03eb4d7c70c08c8708",
+      "size": 2362,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/9fcfacf69252b3b19b65eb03eb4d7c70c08c8708"
+    },
+    {
+      "path": "Items/ThoriumCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed42ceb840864b18a3bcf8446dea0b6ec5eff997",
+      "size": 572,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ed42ceb840864b18a3bcf8446dea0b6ec5eff997"
+    },
+    {
+      "path": "Items/TitanSkinPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1291a672ee3d1f0557aa9c194c1ddb2abcd958c",
+      "size": 2359,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f1291a672ee3d1f0557aa9c194c1ddb2abcd958c"
+    },
+    {
+      "path": "Items/TitanSkinPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "792cc737e05f5e7e5939c6db8f77d41e3800ad6a",
+      "size": 526,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/792cc737e05f5e7e5939c6db8f77d41e3800ad6a"
+    },
+    {
+      "path": "Items/TrapsPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2c3f77f60621a4ef3ff2b4bb5390b1c8d58f991",
+      "size": 1300,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/c2c3f77f60621a4ef3ff2b4bb5390b1c8d58f991"
+    },
+    {
+      "path": "Items/TrapsPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d863aeca96c45bbcb27eb53e35bb278d77b8d3d9",
+      "size": 709,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/d863aeca96c45bbcb27eb53e35bb278d77b8d3d9"
+    },
+    {
+      "path": "Items/UltimaCake.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e72c7d5e583d8130bdae0a5a3ca6934d4297c58b",
+      "size": 1308,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/e72c7d5e583d8130bdae0a5a3ca6934d4297c58b"
+    },
+    {
+      "path": "Items/UltimaCake.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f4a4d4ac11d24e8e7bec06ad231acda51c7b280",
+      "size": 546,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/8f4a4d4ac11d24e8e7bec06ad231acda51c7b280"
+    },
+    {
+      "path": "Items/UnderworldTeleportationPotion.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9def20dabcccdf57001031654ca520ece62573b4",
+      "size": 1263,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/9def20dabcccdf57001031654ca520ece62573b4"
+    },
+    {
+      "path": "Items/UnderworldTeleportationPotion.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b2eb1bbb22d0df6304318aefee3a332c04a3304",
+      "size": 1061,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/9b2eb1bbb22d0df6304318aefee3a332c04a3304"
+    },
+    {
+      "path": "Items/UniversalCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "998cd969f5234702e19d5318f693fb464646ee23",
+      "size": 1194,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/998cd969f5234702e19d5318f693fb464646ee23"
+    },
+    {
+      "path": "Items/UniversalCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a86ce6572d53fc928bca6221620344fd5e71a572",
+      "size": 938,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a86ce6572d53fc928bca6221620344fd5e71a572"
+    },
+    {
+      "path": "Items/UniversalCombinationOld.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00ba21204033168dc03ea9a9ec6887e4a9f11d8a",
+      "size": 593,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/00ba21204033168dc03ea9a9ec6887e4a9f11d8a"
+    },
+    {
+      "path": "Items/VanTankCombination.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20c2e42f411ba31c4df76128bdd9abfe1f63205f",
+      "size": 1754,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/20c2e42f411ba31c4df76128bdd9abfe1f63205f"
+    },
+    {
+      "path": "Items/VanTankCombination.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7f529bb7bc995d79a20bee033750d09ac4802a6",
+      "size": 497,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/a7f529bb7bc995d79a20bee033750d09ac4802a6"
+    },
+    {
+      "path": "Localization",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c314b3ae227d259e87c1a9928b2a66bc4eefbe0f",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/c314b3ae227d259e87c1a9928b2a66bc4eefbe0f"
+    },
+    {
+      "path": "Localization/de-DE.hjson",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0044268c83a6236bbbbd765fc159baf746878e0b",
+      "size": 72239,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/0044268c83a6236bbbbd765fc159baf746878e0b"
+    },
+    {
+      "path": "Localization/en-US.hjson",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e528f03dc3e1a6ef95b88c66c378a7cc6897df0",
+      "size": 65463,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/5e528f03dc3e1a6ef95b88c66c378a7cc6897df0"
+    },
+    {
+      "path": "Localization/pt-BR.hjson",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc324dd83e3ee7626665e88323a21d2050642201",
+      "size": 77141,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/dc324dd83e3ee7626665e88323a21d2050642201"
+    },
+    {
+      "path": "Localization/ru-RU.hjson",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "119d97a5e01558e382e8df727f7b1206c2787939",
+      "size": 107523,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/119d97a5e01558e382e8df727f7b1206c2787939"
+    },
+    {
+      "path": "Localization/zh-Hans.hjson",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ef7524787f8edcc5cd2d19cb4a8721f1329adba",
+      "size": 62362,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/1ef7524787f8edcc5cd2d19cb4a8721f1329adba"
+    },
+    {
+      "path": "ModConfig.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd21389b012fdb6dfbfd049a994b749fe15fcac4",
+      "size": 5007,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/cd21389b012fdb6dfbfd049a994b749fe15fcac4"
+    },
+    {
+      "path": "NPCs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "349a2ef12b30ff0927a28ca2ac196dc1d29479e5",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/349a2ef12b30ff0927a28ca2ac196dc1d29479e5"
+    },
+    {
+      "path": "NPCs/Alchemist.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b7db441a1e8f66ad1cbde6143e55121f77fe725",
+      "size": 19787,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/8b7db441a1e8f66ad1cbde6143e55121f77fe725"
+    },
+    {
+      "path": "NPCs/Alchemist.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9b502c0b12b1e0dddfb0b4d2950b145cc93a845",
+      "size": 4067,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b9b502c0b12b1e0dddfb0b4d2950b145cc93a845"
+    },
+    {
+      "path": "NPCs/Alchemist_Head.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3f692323073ad59a0ae9b5bb637ce163c99abcf",
+      "size": 574,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/d3f692323073ad59a0ae9b5bb637ce163c99abcf"
+    },
+    {
+      "path": "NPCs/Architect.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99d623ea8cfa169d28bde662015f6617121b2270",
+      "size": 65529,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/99d623ea8cfa169d28bde662015f6617121b2270"
+    },
+    {
+      "path": "NPCs/Architect.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7c1286ce6735d6aaead9cb89e00d9c868cc460a",
+      "size": 5352,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b7c1286ce6735d6aaead9cb89e00d9c868cc460a"
+    },
+    {
+      "path": "NPCs/Architect_Head.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "356480009c24848d6ba420d9e6d4bc48702ec1df",
+      "size": 401,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/356480009c24848d6ba420d9e6d4bc48702ec1df"
+    },
+    {
+      "path": "NPCs/Brewer.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "134795a415c7cc0093e677178b4278a5b406893d",
+      "size": 21276,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/134795a415c7cc0093e677178b4278a5b406893d"
+    },
+    {
+      "path": "NPCs/Brewer.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4fb331804a986c1767f460d3278ac6f30fcc648",
+      "size": 5642,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f4fb331804a986c1767f460d3278ac6f30fcc648"
+    },
+    {
+      "path": "NPCs/Brewer_Head.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4491f6820565d2c380f526735b6b15c23244167",
+      "size": 539,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/c4491f6820565d2c380f526735b6b15c23244167"
+    },
+    {
+      "path": "NPCs/Jeweler.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a5516b515277aa73f37ad425f08311ec9963995",
+      "size": 14647,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/8a5516b515277aa73f37ad425f08311ec9963995"
+    },
+    {
+      "path": "NPCs/Jeweler.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18916644881708ba68b6a15e6d12e718ab00062c",
+      "size": 5882,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/18916644881708ba68b6a15e6d12e718ab00062c"
+    },
+    {
+      "path": "NPCs/Jeweler_Head.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49ca324b7c08029ea952a14781d2f1988c6e9915",
+      "size": 403,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/49ca324b7c08029ea952a14781d2f1988c6e9915"
+    },
+    {
+      "path": "NPCs/ModGlobalNPC.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f57a510ec1ab86a930cc751c308365c5d1c77b3",
+      "size": 18855,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/9f57a510ec1ab86a930cc751c308365c5d1c77b3"
+    },
+    {
+      "path": "NPCs/Musician.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b32617039a73c7789ebe9238d46ba721ed4c51d7",
+      "size": 46767,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b32617039a73c7789ebe9238d46ba721ed4c51d7"
+    },
+    {
+      "path": "NPCs/Musician.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7722f890ffbd189d61b2ef84bc19ce5e8dad9e1",
+      "size": 6130,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f7722f890ffbd189d61b2ef84bc19ce5e8dad9e1"
+    },
+    {
+      "path": "NPCs/Musician_Head.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c4b21de4331fa6621c82b38b84c6c89d9c199ea",
+      "size": 411,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/0c4b21de4331fa6621c82b38b84c6c89d9c199ea"
+    },
+    {
+      "path": "NPCs/Operator.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4030455f570eb6dcee06f5f80668d82b5804e751",
+      "size": 56475,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4030455f570eb6dcee06f5f80668d82b5804e751"
+    },
+    {
+      "path": "NPCs/Operator.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c1132345dd17de8ad33d5c74bd03e9fa3a00d0c",
+      "size": 5673,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/0c1132345dd17de8ad33d5c74bd03e9fa3a00d0c"
+    },
+    {
+      "path": "NPCs/Operator_Head.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebd2f77535ef4a61168eb2645f4fabd58a87bd87",
+      "size": 468,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ebd2f77535ef4a61168eb2645f4fabd58a87bd87"
+    },
+    {
+      "path": "NPCs/Tinkerer.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ece7cffd0ca29438d5f647c80d564df3c8d4c3b9",
+      "size": 16161,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ece7cffd0ca29438d5f647c80d564df3c8d4c3b9"
+    },
+    {
+      "path": "NPCs/Tinkerer.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c54441d7206bf52490628aea33a029869262f524",
+      "size": 5241,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/c54441d7206bf52490628aea33a029869262f524"
+    },
+    {
+      "path": "NPCs/Tinkerer_Head.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6abc5c8d51e03050d594de6649ad4b86197e0c45",
+      "size": 374,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/6abc5c8d51e03050d594de6649ad4b86197e0c45"
+    },
+    {
+      "path": "NPCs/YoungBrewer.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42922cb0b8ae9a8a795172dc1e9cc2a2cec788c0",
+      "size": 11862,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/42922cb0b8ae9a8a795172dc1e9cc2a2cec788c0"
+    },
+    {
+      "path": "NPCs/YoungBrewer.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a80f576e427dd70d05b907c7f9b88bf8ca6686e",
+      "size": 4102,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/0a80f576e427dd70d05b907c7f9b88bf8ca6686e"
+    },
+    {
+      "path": "NPCs/YoungBrewer_Head.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58fb1b38211ffa501aeb99a50af31344aad5d15e",
+      "size": 314,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/58fb1b38211ffa501aeb99a50af31344aad5d15e"
+    },
+    {
+      "path": "Projectiles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "986c701a4085a8f342468b9d18a75660310d3cb3",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/986c701a4085a8f342468b9d18a75660310d3cb3"
+    },
+    {
+      "path": "Projectiles/AlchemistGlobalProjectile.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bf26aa85385f2e2db4056f23bc2445e9509f0f6",
+      "size": 2843,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/0bf26aa85385f2e2db4056f23bc2445e9509f0f6"
+    },
+    {
+      "path": "Projectiles/CorrosiveFlask.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8efac6f15f5ebaf0ce2296a74bff81e754f4a34b",
+      "size": 1728,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/8efac6f15f5ebaf0ce2296a74bff81e754f4a34b"
+    },
+    {
+      "path": "Projectiles/CorrosiveFlask.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ced2a7ee5157196ea54593bfc8e20fa9e7479eb",
+      "size": 267,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/7ced2a7ee5157196ea54593bfc8e20fa9e7479eb"
+    },
+    {
+      "path": "Projectiles/CorrosiveFlaskCloud.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f00a90fecaba890a1fa3485044721dc081c96ef",
+      "size": 911,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/9f00a90fecaba890a1fa3485044721dc081c96ef"
+    },
+    {
+      "path": "Projectiles/CorrosiveFlaskCloud.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1fc97f5811e858ecb71597873eaadf7d57f6fc7",
+      "size": 325,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/d1fc97f5811e858ecb71597873eaadf7d57f6fc7"
+    },
+    {
+      "path": "Projectiles/Gemstone.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f29c71525ae3ea19fbf9568a31066bddb4c294a0",
+      "size": 1759,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f29c71525ae3ea19fbf9568a31066bddb4c294a0"
+    },
+    {
+      "path": "Projectiles/Gemstone.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b4af317b1786ce2fe74ffae4b1c55ff53364cda",
+      "size": 380,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/8b4af317b1786ce2fe74ffae4b1c55ff53364cda"
+    },
+    {
+      "path": "Projectiles/LocatorProjectile.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d69902ddefb2dd948ee40d27a4bf762a02f90cb",
+      "size": 1336,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/5d69902ddefb2dd948ee40d27a4bf762a02f90cb"
+    },
+    {
+      "path": "Projectiles/LocatorProjectile.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da2b694f8d6f83b0269e9233c67b12d150ef9113",
+      "size": 311,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/da2b694f8d6f83b0269e9233c67b12d150ef9113"
+    },
+    {
+      "path": "Projectiles/LocatorProjectileAlt.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "493ae564b65387f6ca207512b97ebe09b932cfd6",
+      "size": 320,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/493ae564b65387f6ca207512b97ebe09b932cfd6"
+    },
+    {
+      "path": "Properties",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dce9c03e7831bed00851557810580e4d3520eb56",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/dce9c03e7831bed00851557810580e4d3520eb56"
+    },
+    {
+      "path": "Properties/launchSettings.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8da89fff92af65f92faea70ae92b6d5d417c7c3d",
+      "size": 388,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/8da89fff92af65f92faea70ae92b6d5d417c7c3d"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f732cd1bbebea1a0043427edafa3cf1798f5b203",
+      "size": 102,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f732cd1bbebea1a0043427edafa3cf1798f5b203"
+    },
+    {
+      "path": "StarPrice.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ce4a17e31a2e90cd2bfd5fac62974365626f0e2",
+      "size": 1649,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/6ce4a17e31a2e90cd2bfd5fac62974365626f0e2"
+    },
+    {
+      "path": "Tiles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e3acf9618059bbebe00cdf80b4b5577a46b70364",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/e3acf9618059bbebe00cdf80b4b5577a46b70364"
+    },
+    {
+      "path": "Tiles/AlchemistGlobalTiles.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f11d8fd2146f3da8d563b5fe250203e572e1334",
+      "size": 1215,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3f11d8fd2146f3da8d563b5fe250203e572e1334"
+    },
+    {
+      "path": "Tiles/HMCraftPound.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2382823c6958e62712625c3ec86e6b037a1f5070",
+      "size": 2070,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/2382823c6958e62712625c3ec86e6b037a1f5070"
+    },
+    {
+      "path": "Tiles/HMCraftPound.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b236aa9caba621b3c0235547b956edd163dedc0c",
+      "size": 1405,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/b236aa9caba621b3c0235547b956edd163dedc0c"
+    },
+    {
+      "path": "Tiles/MateriaTransmutator.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c139aa24458dead1b048a1346b34c06359db927c",
+      "size": 3872,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/c139aa24458dead1b048a1346b34c06359db927c"
+    },
+    {
+      "path": "Tiles/MateriaTransmutator.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ec87fb13b85e3f4054962258bd452d8252bb48c",
+      "size": 2336,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/8ec87fb13b85e3f4054962258bd452d8252bb48c"
+    },
+    {
+      "path": "Tiles/MateriaTransmutatorMK2.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee1395cf77dcb06339a44db06a931f5282dc6916",
+      "size": 4711,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ee1395cf77dcb06339a44db06a931f5282dc6916"
+    },
+    {
+      "path": "Tiles/MateriaTransmutatorMK2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd74803c02ec78a094ddf8a2f9e1235b8bde1718",
+      "size": 2346,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/fd74803c02ec78a094ddf8a2f9e1235b8bde1718"
+    },
+    {
+      "path": "Tiles/PreHMPenny.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc4ef9477c6b28bab60fe5fcb5abfcd770e68340",
+      "size": 2061,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/bc4ef9477c6b28bab60fe5fcb5abfcd770e68340"
+    },
+    {
+      "path": "Tiles/PreHMPenny.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42c549f4740df27335cf762d0da3be02982fe155",
+      "size": 1354,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/42c549f4740df27335cf762d0da3be02982fe155"
+    },
+    {
+      "path": "Tiles/SpecCraftPoint.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca0b94c5dfe308c709909df6982ceb83c4c35e84",
+      "size": 1958,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ca0b94c5dfe308c709909df6982ceb83c4c35e84"
+    },
+    {
+      "path": "Tiles/SpecCraftPoint.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "733ba22c8883a680ce59819fce8b8b7a6e20c59b",
+      "size": 1517,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/733ba22c8883a680ce59819fce8b8b7a6e20c59b"
+    },
+    {
+      "path": "Utilities",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "42c3d64e46291daab8c24277389f56aa1c89a6d6",
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/trees/42c3d64e46291daab8c24277389f56aa1c89a6d6"
+    },
+    {
+      "path": "Utilities/AlchemistHelper.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d68a7fb806ebaf76c9297434aeafed3b70dec7b",
+      "size": 3797,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/4d68a7fb806ebaf76c9297434aeafed3b70dec7b"
+    },
+    {
+      "path": "Utilities/ShopPaginator.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85cbe467a3a24aa212634b936a753992ac917675",
+      "size": 6709,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/85cbe467a3a24aa212634b936a753992ac917675"
+    },
+    {
+      "path": "build.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60506d9d5230645a94dff9015c3a9aa5e85efaaa",
+      "size": 523,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/60506d9d5230645a94dff9015c3a9aa5e85efaaa"
+    },
+    {
+      "path": "description.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f71907ef98bdb32f4ea590afa3a4beaa32b03e9b",
+      "size": 9077,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/f71907ef98bdb32f4ea590afa3a4beaa32b03e9b"
+    },
+    {
+      "path": "icon.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59f05cdad2a9b530546466938ddf04089a9fe87a",
+      "size": 1771,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/59f05cdad2a9b530546466938ddf04089a9fe87a"
+    },
+    {
+      "path": "icon_small.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddb0f05ca78866864a4ac8ac01ed6a1c195a53c3",
+      "size": 681,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/ddb0f05ca78866864a4ac8ac01ed6a1c195a53c3"
+    },
+    {
+      "path": "icon_workshop.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86d4266c91099987783c45fa6773ff717a71afa2",
+      "size": 18792,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/86d4266c91099987783c45fa6773ff717a71afa2"
+    },
+    {
+      "path": "workshop.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b30df3328bd094277df3cfe26d10bc2e3f0d84d",
+      "size": 107,
+      "url": "https://api.github.com/repos/VVV101/AlchemistNPCLite/git/blobs/3b30df3328bd094277df3cfe26d10bc2e3f0d84d"
+    }
+  ],
+  "truncated": false
+}

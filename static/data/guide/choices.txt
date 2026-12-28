@@ -1,0 +1,43 @@
+trojan|Starfury;Blade of Grass;Enchanted Sword|Boomstick;Minishark;Demon Bow|Demon Scythe;Diamond Staff;Vilethorn|Vampire Frog Staff;Flinx Staff;Abigail's Flower|Amazon;Rally
+king|Starfury;Blade of Grass;TreeChainsaw|AcornCannon;Boomstick;Minishark|Demon Scythe;Diamond Staff;SnowballStaff|KamikazeSquirrelStaff;Vampire Frog Staff;Flinx Staff|Amazon;Rally
+eye|SlimeKingsSlasher;Starfury;Blade of Grass|AcornCannon;Boomstick;Minishark|Demon Scythe;Diamond Staff;SnowballStaff|KamikazeSquirrelStaff;Vampire Frog Staff;Flinx Staff|Amazon;Rally
+spirit|Eyeleash;SlimeKingsSlasher;Starfury|AcornCannon;Boomstick;Minishark|Demon Scythe;Diamond Staff;SnowballStaff|KamikazeSquirrelStaff;Vampire Frog Staff;Flinx Staff|Code 1;Amazon;Rally
+coffin|Eyeleash;SlimeKingsSlasher;Starfury|Boomstick;Minishark;AcornCannon|Demon Scythe;SnowballStaff;Ruby Staff|Vampire Frog Staff;Flinx Staff;KamikazeSquirrelStaff|Code 1;Amazon;Rally
+worm|Eyeleash;SlimeKingsSlasher;Thorn Chakram|Demon Bow;Blood Rain Bow;Boomstick|Vilethorn;Demon Scythe;Diamond Staff|Vampire Frog Staff;Flinx Staff;KamikazeSquirrelStaff|Code 1;Amazon;Malaise
+brain|Eyeleash;SlimeKingsSlasher;Starfury|Tendon Bow;Blood Rain Bow;Boomstick|Demon Scythe;Diamond Staff;Ruby Staff|Vampire Frog Staff;Flinx Staff;KamikazeSquirrelStaff|Code 1;Amazon;Artery
+shot|Flamarang;Volcano;Thorn Chakram|Molten Fury;Star Cannon;Minishark|Space Gun;Demon Scythe;Diamond Staff|Imp Staff;BrainStaff;Vampire Frog Staff|Code 1;Amazon
+bee|Flamarang;Volcano;Starfury|Molten Fury;Star Cannon;Minishark|Space Gun;Demon Scythe;Diamond Staff|Imp Staff;BrainStaff;Vampire Frog Staff|Code 1;Amazon
+menace|Bee Keeper;Flamarang;Volcano|The Bee's Knees;Molten Fury;Star Cannon|Bee Gun;Space Gun;Demon Scythe|Imp Staff;BrainStaff;Vampire Frog Staff|Hive-Five;Code 1;Amazon
+deer|Volcano;Bee Keeper;Flamarang|The Bee's Knees;Minishark;Star Cannon|Demon Scythe;Space Gun;Bee Gun|Imp Staff;BrainStaff;Vampire Frog Staff|Hive-Five;Code 1;Amazon
+skeletron|Flamarang;Bee Keeper;Volcano|The Bee's Knees;Molten Fury;Star Cannon|Space Gun;Bee Gun;Weather Pain|Imp Staff;BrainStaff;Vampire Frog Staff|Hive-Five;Code 1;Amazon
+devi|Night's Edge;Sunfury;Flamarang|Phoenix Blaster;Hellwing Bow;Star Cannon|Flamelash;Water Bolt;Demon Scythe|Imp Staff;Vampire Frog Staff;KamikazeSquirrelStaff|Cascade;Hive-Five;Valor
+wall|Night's Edge;Sunfury;Dark Lance|Hellwing Bow;Phoenix Blaster;Beenade|Demon Scythe;Water Bolt;Flamelash|Imp Staff;Vampire Frog Staff;KamikazeSquirrelStaff|Cascade;Hive-Five;Valor
+queen|Shadowflame Knife;Flying Knife;Ice Sickle|Onyx Blaster;Daedalus Stormbow;Shadowflame Bow|FleshHand;Sky Fracture;Crystal Serpent|Sanguine Staff;Spider Staff;Pirate Staff|Amarok;Hel-Fire;Chik
+paraffin|Flying Knife;Shadowflame Knife;Ice Sickle|Onyx Blaster;Shadowflame Bow;Dart Rifle|FleshHand;Sky Fracture;Crystal Serpent|SlimeQueenScepter;Blade Staff;Sanguine Staff|Amarok;Hel-Fire;Chik
+baron|Shadowflame Knife;Flying Knife;Bananarang|Onyx Blaster;Dart Rifle;Shadowflame Bow|FleshHand;Sky Fracture;Crystal Serpent|SlimeQueenScepter;Blade Staff;Sanguine Staff|Amarok;Hel-Fire;Chik
+destroyer|Drippler Crippler;Dao of Pow;Ice Sickle|Daedalus Stormbow;Dart Rifle;Onyx Blaster|Meteor Staff;Crystal Vile Shard;Demon Scythe|Blade Staff;Spider Staff;Sanguine Staff|Amarok;Hel-Fire;Chik
+twins|Light Disc;Shadowflame Knife;Flying Knife|Megashark;Daedalus Stormbow;Super Star Shooter|Sky Fracture;Spirit Flame;Crystal Serpent|Sanguine Staff;Blade Staff;Spider Staff|Yelets;Code 2;Amarok
+prime|TwinRangs;Light Disc;Shadowflame Knife|Megashark;Daedalus Stormbow;Super Star Shooter|Rainbow Rod;Sky Fracture;Meteor Staff|Optic Staff;Sanguine Staff;Blade Staff|Yelets;Code 2;Amarok
+mirage|TwinRangs;True Night's Edge;Shadowflame Knife|Megashark;Chlorophyte Shotbow;Onyx Blaster|Rainbow Rod;Sky Fracture;Crystal Storm|Sanguine Staff;Blade Staff;Optic Staff|Yelets;Code 2;Amarok
+light|TwinRangs;True Night's Edge;Shadowflame Knife|Chlorophyte Shotbow;Megashark;Daedalus Stormbow|Rainbow Rod;Sky Fracture;Crystal Serpent|Optic Staff;Sanguine Staff;Blade Staff|Yelets;Code 2;Amarok
+plant|EnchantedLifeblade;True Night's Edge;Chlorophyte Saber|Lightslinger;Megashark;Chlorophyte Shotbow|CrystallineCongregation;Rainbow Rod;Crystal Storm|KamikazePixieStaff;Blade Staff;Sanguine Staff|Yelets;Code 2;Amarok
+insurgent|Terra Blade;Death Sickle;EnchantedLifeblade|Tactical Shotgun;Venus Magnum;Chlorophyte Shotbow|RefractorBlaster;Inferno Fork;Spectre Staff|Deadly Sphere Staff;Raven Staff;Desert Tiger Staff|Dicer;The Eye of Cthulhu
+golem|Terra Blade;Death Sickle;Vampire Knives|Tactical Shotgun;Chlorophyte Shotbow;Venus Magnum|RefractorBlaster;Inferno Fork;Spectre Staff|Desert Tiger Staff;Deadly Sphere Staff;Raven Staff|Dicer;The Eye of Cthulhu
+betsy|Terra Blade;Influx Waver;Possessed Hatchet|Chain Gun;Tactical Shotgun;Chlorophyte Shotbow|Razorpine;RockSlide;Laser Machinegun|Xeno Staff;Raven Staff;Deadly Sphere Staff|Dicer;The Eye of Cthulhu
+duke|Possessed Hatchet;Terra Blade;Influx Waver|Chain Gun;Tactical Shotgun;Chlorophyte Shotbow|Razorpine;RockSlide;Laser Machinegun|Xeno Staff;Deadly Sphere Staff;Raven Staff|Dicer;The Eye of Cthulhu
+empress|Flairon;Possessed Hatchet;Terra Blade|Tsunami;FishStick;Chain Gun|Razorblade Typhoon;Razorpine;Spectre Staff|Xeno Staff;Deadly Sphere Staff;Raven Staff|Dicer;The Eye of Cthulhu
+seth|PrismaRegalia;Terra Blade;Flairon|Eventide;Tsunami;Chain Gun|Razorblade Typhoon;Nightglow;Razorpine|Terraprisma;Xeno Staff;Raven Staff|Dicer;The Eye of Cthulhu
+unchained|PrismaRegalia;Terra Blade;Flairon|Chain Gun;Eventide;Tsunami|Razorblade Typhoon;Nightglow;Laser Machinegun|Terraprisma;Xeno Staff;Raven Staff|Dicer;The Eye of Cthulhu
+cult|PrismaRegalia;Terra Blade;Flairon|Venus Magnum;Tsunami;Chain Gun|Razorpine;Laser Machinegun;Spectre Staff|Terraprisma;Xeno Staff;Raven Staff|Dicer;The Eye of Cthulhu
+moon|Daybreak;Solar Eruption;Terra Blade|Phantasm;Vortex Beater;Tsunami|Nebula Blaze;Nebula Arcanum;Razorblade Typhoon|Stardust Dragon Staff;Terraprisma;Stardust Cell Staff|The Eye of Cthulhu;Dicer
+timber|SlimeSlingingSlasher;Star Wrath|MoonBow;TheBigSting|Regurgitator;Last Prism|BigBrainBuster;Terraprisma|Terrarian
+terra|Solar Eruption;SlimeSlingingSlasher|EaterLauncher;MoonBow|Last Prism;TwilightTome|Stardust Dragon Staff;BigBrainBuster|Terrarian
+earth|LeashofCthulhu;SlimeSlingingSlasher|MoonBow;EaterLauncher|TwilightTome;Regurgitator|BigBrainBuster;Terraprisma|Terrarian
+nature|Solar Eruption;LeashofCthulhu|EaterLauncher;MoonBow;TheBigSting|TwilightTome;Last Prism|Stardust Dragon Staff;BigBrainBuster|Terrarian
+life|SlimeSlingingSlasher;Star Wrath|MoonBow;S.D.M.G.|Regurgitator;Last Prism|BigBrainBuster;Stardust Dragon Staff|Terrarian
+death|LeashofCthulhu;Solar Eruption|EaterLauncher;MoonBow|Last Prism;TwilightTome|Stardust Dragon Staff;BigBrainBuster|Terrarian
+soul|SlimeSlingingSlasher;LeashofCthulhu|MoonBow;EaterLauncher|TwilightTome;Regurgitator|BigBrainBuster;Terraprisma|Terrarian
+will|LeashofCthulhu;Star Wrath|MoonBow;S.D.M.G.|Regurgitator;TwilightTome|Terraprisma;BigBrainBuster|Terrarian
+cosmos|SlimeSlingingSlasher;LeashofCthulhu|MoonBow;TheBigSting|TwilightTome;Regurgitator;Last Prism|BigBrainBuster;Terraprisma|Terrarian
+abom|LeashofCthulhu;SlimeSlingingSlasher|MoonBow;S.D.M.G.|Regurgitator;TwilightTome|BigBrainBuster;Terraprisma|Terrarian
+mutant|UmbraRegalia;GeminiGlaives|NukeFishron;DragonsDemise|Landslide;Regurgitator|OmniscienceStaff;BigBrainBuster|Blender;Terrarian

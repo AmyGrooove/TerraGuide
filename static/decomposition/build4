@@ -1,0 +1,8 @@
+displayName = Luminance
+author = Lucille Karma
+version = 1.0.14
+homepage = https://github.com/LucilleKarma/Luminance
+buildIgnore = .vs\*, Properties\*, *.csproj, *.user, obj\*, bin\*, *.config, .git\*, .github\*, LICENSE, README.md, .editorconfig, .gitignore, .gitattributes, TODO.md
+hideCode = false
+hideResources = false
+includeSource = true
