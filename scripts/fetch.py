@@ -13,7 +13,7 @@ def source_path(name):
   raise ValueError('Expected a file name: '+name)
  if name in MOD_FILES or name.endswith(('.cs','.csproj','.hjson')) or re.fullmatch(r'(?:build|src)[0-9]+',name):
   return DECOMPOSITION/name
- if name in ('terraria-guide-base.html','terraria-guide-classes.html'):
+ if name in ('terraria-guide-base.html','index.html'):
   return ROOT/name
  if name.endswith('.py'):
   return (ROOT/'scripts' if name[:-3] in LOADERS else STATIC/'build')/name

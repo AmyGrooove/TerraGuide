@@ -68,7 +68,7 @@ def publish(data,template=False):
    for option in build.get('weapon',[]):
     option['label']=labels.get(option['label'],option['label'])
  html=read('ui.html').lstrip('\ufeff').replace('/*STYLE*/',read('role.css').lstrip('\ufeff')).replace('/*LOGIC*/',read('app.js')+'\n'+read('collection.js')+'\n'+read('panel.js').lstrip('\ufeff')).replace('/*DATA*/',json.dumps(db,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
- dest=source_path('terraria-guide-'+('base' if template else 'classes')+'.html')
+ dest=source_path('terraria-guide-base.html' if template else 'index.html')
  dest.write_text(html,encoding='utf8')
  print(dest.name,len(classes)*len(order),len(items))
 
