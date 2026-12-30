@@ -34,7 +34,7 @@ def publish(data,template=False):
   ids.update(x['id'] for x in part['entries'])
  for role,c in classes.items():
   if 'icon' in c:icons.add(c['icon'])
-  assert list(c['builds'])==order
+  assert list(c['builds'])==(order if template else order+['final'])
   for k,b in c['builds'].items():
    for opts in list(b.values())+[opts for change in links.get(role,{}).get(k,[]) for opts in change.values()]:
     assert 1<=len(opts)<=3

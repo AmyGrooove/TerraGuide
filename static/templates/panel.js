@@ -36,7 +36,7 @@ function parse(raw){
    if(v)out.checked[id]=true
   }
   for(const [k,obj] of entries(s.picks||{})){
-   if(!O.includes(k))fail()
+   if(!has(C[role].builds,k))fail()
    out.picks[k]={}
    for(const [g,j] of entries(obj)){
     if(g==='accessories'||g==='recovery')continue
@@ -86,7 +86,7 @@ async function upload(el){
  try{
   const next=parse(await f.text())
   if(!confirm('Заменить прогресс этого класса данными из файла?'))return
-  state=next;save();$('savebox').close();selected=now()||O.at(-1);query='';render(true)
+  state=next;save();$('savebox').close();selected=routeTarget();query='';render(true)
  }catch(e){alert(e.message)}
 }
 function resetProgress(){
@@ -96,23 +96,26 @@ function resetProgress(){
 const killed=k=>state.kills.includes(k)
 const lastVictory=()=>O.reduce((m,k,i)=>killed(k)?i:m,-1)
 function now(){return O[lastVictory()+1]}
+function routeTarget(){return now()||(db.template?O.at(-1):'final')}
 function tab(p){
  if(p==='classes'){if(page==='classes')p=lastPage;else lastPage=page}
- if(p==='route'&&page!=='route'&&page!=='classes'){selected=now()||O.at(-1);query=''}
+ if(p==='route'&&page!=='route'&&page!=='classes'){selected=routeTarget();query=''}
  page=p;render(true)
 }
 function changeClass(id){
  if(!has(C,id))return
  const target=page==='classes'?lastPage:page
  memory.set(role,state);role=id;state=load();save()
- if(target!=='route')selected=now()||O.at(-1)
+ if(target!=='route')selected=routeTarget()
  page=target;render(true)
 }
 function mark(k,on){
  state.kills=O.filter(id=>id===k?on:killed(id))
  save()
- if(page==='home')selected=now()||O.at(-1)
- render(page==='home')
+ const finished=on&&!db.template&&state.kills.length===O.length
+ if(page==='home'||finished)selected=routeTarget()
+ if(finished)query=''
+ render(page==='home'||finished)
 }
 function checkItem(id,on){
  if(on)state.checked[id]=true;else {delete state.checked[id];delete state.amounts[id]}
@@ -185,8 +188,8 @@ function kit(k){
   total+=slots.length;have+=ready
   return `<section class="panel"><div class="panelhead split"><div class="line">${icon('gem')}<h2>Аксессуары</h2></div><small>${ready} / ${slots.length}</small></div>
   ${slots.some(g=>b[g].length>1)?'<div class="priority">Слева — основной вариант</div>':''}
-  ${map(slots,(g,i)=>`<div class="gear-choice"><div class="gear-options" role="group" aria-label="Слот ${i+1}">
-  <small>Слот ${i+1}${i===7?' · Пакт':''}</small>
+  ${map(slots,(g,i)=>`<div class="gear-choice"><div class="gear-options" role="group" aria-label="Слот ${g.slice(4)}">
+  <small>Слот ${g.slice(4)}${g==='slot8'?' · Пакт':''}</small>
   ${map(b[g].length>1?b[g]:[],(o,j)=>{
    const x=o.items[0],a=I[x.id]
    return `<button id="pick-${g}-${j}" title="${esc(a.ru)}" aria-label="${esc(a.ru)}" aria-pressed="${x===selected[i]}" onclick="pick('${k}','${g}',${j})">${art(a.icon)}</button>`
@@ -212,16 +215,19 @@ function home(){
 function bossList(){
  const skipped=new Set(O.slice(0,Math.max(0,lastVictory())).filter(k=>!killed(k)))
  let stage='',q=query.toLowerCase().trim()
- return map(O.filter(k=>(B[k].ru+' '+B[k].en).toLowerCase().includes(q)),k=>{
+ const bosses=map(O.filter(k=>(B[k].ru+' '+B[k].en).toLowerCase().includes(q)),k=>{
   const b=B[k],newStage=stage!==b.stage;stage=b.stage
   return `${newStage?'<div class="stage">'+esc(db.stages[stage].name)+'</div>':''}<div class="step ${selected===k?'active':''}"><input type="checkbox" id="kill-${k}" title="Победа · ${esc(b.ru)}" aria-label="Победа · ${esc(b.ru)}" ${killed(k)?'checked':''} onchange="mark('${k}',this.checked)"><button data-boss="${k}" onclick="selected='${k}';render();document.querySelector('.detail').scrollTop=0">${art(b.icon)}${esc(b.ru)}${skipped.has(k)?'<span class="skipped" role="img" aria-label="Пропущен" title="Пропущен">!</span>':''}</button></div>`
- })||'<p class="empty muted">Ничего не найдено</p>'
+ })
+ const final=!db.template&&'финал final'.includes(q)?`<div class="stage">После всех боссов</div>
+ <div class="step ${selected==='final'?'active':''}"><button data-final onclick="selected='final';render();document.querySelector('.detail').scrollTop=0">${art(I.EternitySoul.icon)}Финал</button></div>`:''
+ return bosses+final||'<p class="empty muted">Ничего не найдено</p>'
 }
 function route(){
  const b=B[selected]
  return `<div class="section-head"><h1>Маршрут</h1><small>Победы · ${state.kills.length} / ${O.length}</small></div>
- <div class="route"><section class="panel rail" id="rail"><input type="search" placeholder="Найти босса" aria-label="Найти босса" value="${esc(query)}" oninput="query=this.value;$('steps').innerHTML=bossList()"><div id="steps">${bossList()}</div></section>
- <div class="detail"><div class="bosshead line">${art(b.icon)}<h2>${external(b.url,b.ru,esc(b.ru))}</h2></div>${kit(selected)}</div></div>`
+ <div class="route"><section class="panel rail" id="rail"><input type="search" placeholder="Поиск по маршруту" aria-label="Поиск по маршруту" value="${esc(query)}" oninput="query=this.value;$('steps').innerHTML=bossList()"><div id="steps">${bossList()}</div></section>
+ <div class="detail"><div class="bosshead line">${selected==='final'?`${art(I.EternitySoul.icon)}<h2>Финал · ${esc(C[role].name)}</h2>`:`${art(b.icon)}<h2>${external(b.url,b.ru,esc(b.ru))}</h2>`}</div>${kit(selected)}</div></div>`
 }
 const boostCount=()=>keys(U).filter(k=>state.used[k]===U[k].cap).length+' / '+keys(U).length
 function boost(){
@@ -267,7 +273,7 @@ function render(top=false){
  if(!top&&focus)$(focus)?.focus({preventScroll:true})
  landscape();$('view').scrollTop=top?0:y
 }
-state=load();selected=now()||O.at(-1)
+state=load();selected=routeTarget()
 window.addEventListener('resize',landscape)
 render(true)
 

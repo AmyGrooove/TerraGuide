@@ -201,6 +201,24 @@ def accessories_for(c,i,k,n):
  assert len(ids)==len(set(ids)),(c,k,n,slots)
  return {'slot'+str(j+1):[option('',[row(x,'0-Warding' if j<3 else '0-Menacing')]) for x in slot] for j,slot in enumerate(slots)}
 
+def final_build(role,b):
+ # Soul of Eternity combines the four souls used against Mutant.
+ gear={g:b[g] for g in ('weapon','support')}
+ for i in range(1,5):gear[f'slot{i}']=b[f'slot{i+3}']
+ emblem,specialty={
+  'warrior':('Warrior Emblem','Fire Gauntlet'),
+  'ranger':('Ranger Emblem','Destroyer Emblem'),
+  'mage':('Sorcerer Emblem','Celestial Emblem'),
+  'summoner':('Summoner Emblem','Papyrus Scarab'),
+  'yoyo':('Warrior Emblem','Destroyer Emblem'),
+ }[role]
+ for i,n in enumerate((emblem,specialty,'Avenger Emblem'),5):
+  gear[f'slot{i}']=[option('',[row(n,'0-Menacing')])]
+ parts=['EternalFlame','EternalCore','EternalLeggings']
+ gear['armor']=[option('Вечность',[row(n,x['prefix']) for n,x in zip(parts,b['armor'][0]['items'])])]
+ gear['slot8']=[option('',[row('EternitySoul','0-Menacing')])]
+ return gear
+
 def variants():
  classes=db['classes']={}
  for role,label,n in zip(['warrior','ranger','mage','summoner','yoyo'],['Воин','Стрелок','Маг','Призыватель','Воин йо-йо'],["Night's Edge",'Megashark','Rainbow Rod','Imp Staff','Terrarian']):
@@ -220,6 +238,10 @@ def variants():
     if not j:b.update(gear)
     links.append({g:opts for g,opts in gear.items() if opts!=b[g]})
    if any(links):db['linked'][role][k]=links
+  v['builds']['final']=final_build(role,v['builds']['mutant'])
+  links=db['linked'][role].get('mutant',[])
+  if links:
+   db['linked'][role]['final']=[{'support':x['support']} if 'support' in x else {} for x in links]
  return db
 
 
